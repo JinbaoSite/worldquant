@@ -1,0 +1,208 @@
+{
+  "name": "USA TOP3000 低相关 12 Alpha 等权组合",
+  "research_date": "2026-11-27",
+  "brain_payload": {
+    "type": "SUPER",
+    "settings": {
+      "instrumentType": "EQUITY",
+      "region": "USA",
+      "universe": "TOP3000",
+      "delay": 1,
+      "decay": 0,
+      "neutralization": "SUBINDUSTRY",
+      "truncation": 0.01,
+      "pasteurization": "ON",
+      "unitHandling": "VERIFY",
+      "nanHandling": "OFF",
+      "language": "FASTEXPR",
+      "visualization": false,
+      "testPeriod": "P2Y",
+      "selectionHandling": "POSITIVE",
+      "selectionLimit": 12
+    },
+    "selection": "(universe == \"TOP3000\") && (\n  (abs(turnover - 0.1391) < 0.00006 && abs(long_count - 953) < 0.6 && abs(short_count - 970) < 0.6 && operator_count == 57 && decay == 0) ||\n  (abs(turnover - 0.1262) < 0.00006 && abs(long_count - 1043) < 0.6 && abs(short_count - 1058) < 0.6 && operator_count == 61 && decay == 0) ||\n  (abs(turnover - 0.1848) < 0.00006 && abs(long_count - 839) < 0.6 && abs(short_count - 837) < 0.6 && operator_count == 32 && decay == 0) ||\n  (abs(turnover - 0.0813) < 0.00006 && abs(long_count - 1045) < 0.6 && abs(short_count - 1058) < 0.6 && operator_count == 54 && decay == 0) ||\n  (abs(turnover - 0.1437) < 0.00006 && abs(long_count - 1020) < 0.6 && abs(short_count - 1022) < 0.6 && operator_count == 31 && decay == 0) ||\n  (abs(turnover - 0.1859) < 0.00006 && abs(long_count - 968) < 0.6 && abs(short_count - 967) < 0.6 && operator_count == 29 && decay == 0) ||\n  (abs(turnover - 0.1459) < 0.00006 && abs(long_count - 1348) < 0.6 && abs(short_count - 1360) < 0.6 && operator_count == 57 && decay == 0) ||\n  (abs(turnover - 0.1487) < 0.00006 && abs(long_count - 1057) < 0.6 && abs(short_count - 1049) < 0.6 && operator_count == 45 && decay == 0) ||\n  (abs(turnover - 0.2125) < 0.00006 && abs(long_count - 1447) < 0.6 && abs(short_count - 1522) < 0.6 && operator_count == 63 && decay == 0) ||\n  (abs(turnover - 0.1914) < 0.00006 && abs(long_count - 843) < 0.6 && abs(short_count - 841) < 0.6 && operator_count == 38 && decay == 0) ||\n  (abs(turnover - 0.1376) < 0.00006 && abs(long_count - 1461) < 0.6 && abs(short_count - 1469) < 0.6 && operator_count == 15 && decay == 10) ||\n  (abs(turnover - 0.1723) < 0.00006 && abs(long_count - 1014) < 0.6 && abs(short_count - 1015) < 0.6 && operator_count == 43 && decay == 0)\n)",
+    "combo": "1"
+  },
+  "components": [
+    {
+      "id": "j2ebOrd5",
+      "train_sharpe": 3.6724470609251223,
+      "platform_is_sharpe": 3.3,
+      "platform_os_start": "2024-01-01"
+    },
+    {
+      "id": "VkNOJr3G",
+      "train_sharpe": 2.7316351561489283,
+      "platform_is_sharpe": 2.63,
+      "platform_os_start": "2024-01-01"
+    },
+    {
+      "id": "ZYmvAgw1",
+      "train_sharpe": 2.411298432941849,
+      "platform_is_sharpe": 1.9,
+      "platform_os_start": "2024-01-01"
+    },
+    {
+      "id": "KPg1bAKz",
+      "train_sharpe": 2.3221427401975596,
+      "platform_is_sharpe": 1.68,
+      "platform_os_start": "2024-01-01"
+    },
+    {
+      "id": "N1eVWERp",
+      "train_sharpe": 2.312038602815931,
+      "platform_is_sharpe": 2.13,
+      "platform_os_start": "2024-01-01"
+    },
+    {
+      "id": "xA1bwZ1g",
+      "train_sharpe": 2.080327009842234,
+      "platform_is_sharpe": 2.05,
+      "platform_os_start": "2024-01-01"
+    },
+    {
+      "id": "JjeQMpqE",
+      "train_sharpe": 2.0593318978155626,
+      "platform_is_sharpe": 1.69,
+      "platform_os_start": "2024-01-01"
+    },
+    {
+      "id": "Grg5OKe5",
+      "train_sharpe": 2.022041673123295,
+      "platform_is_sharpe": 1.88,
+      "platform_os_start": "2024-01-01"
+    },
+    {
+      "id": "A1Qz9zoX",
+      "train_sharpe": 1.999601388387506,
+      "platform_is_sharpe": 2.44,
+      "platform_os_start": "2024-01-01"
+    },
+    {
+      "id": "GrWbZjaP",
+      "train_sharpe": 1.9611162076159019,
+      "platform_is_sharpe": 2.07,
+      "platform_os_start": "2024-01-01"
+    },
+    {
+      "id": "JjPZd8GW",
+      "train_sharpe": 1.8826900135743536,
+      "platform_is_sharpe": 1.94,
+      "platform_os_start": "2024-01-01"
+    },
+    {
+      "id": "2r5YKWvw",
+      "train_sharpe": 1.736484601084966,
+      "platform_is_sharpe": 2.1,
+      "platform_os_start": "2024-01-01"
+    }
+  ],
+  "selection_method": {
+    "eligible_active_regular_alphas": 232,
+    "min_training_sharpe": 1.0,
+    "max_training_pairwise_abs_pearson": 0.4,
+    "ranking": "按筛选时段的年化夏普从高到低贪心选取，逐个确认与所有已入选成分的绝对 Pearson 相关性。",
+    "platform_expression": "选择表达式使用成分的换手率、多空股票数、算子数和衰减值匹配。在当前 232 个候选中，每个子句唯一匹配其目标 ID。指标随数据更新可能变化，平台可用时应核对 Run Selection 返回的 ID 与 components 完全一致。"
+  },
+  "local_pnl_replay": {
+    "method": "使用缓存中 BRAIN 成分累计 PnL 的逐交易日差分除以各自 book size，按共同交易日对齐后加权。夏普和收益以 252 个交易日年化，回撤以 book size 的比例表示。",
+    "source": "private/diverse50_20261127/pnl_<alpha_id>.json",
+    "training_dates": [
+      "2019-01-03",
+      "2021-12-31"
+    ],
+    "test_dates": [
+      "2022-01-03",
+      "2023-12-29"
+    ],
+    "training_pairwise_abs_pearson": {
+      "max_abs": 0.39616955405697496,
+      "mean_abs": 0.22716969971611656
+    },
+    "test_pairwise_abs_pearson": {
+      "max_abs": 0.6705822492729836,
+      "mean_abs": 0.3208667047269357
+    },
+    "equal_weight": {
+      "train": {
+        "intervals": 734,
+        "sharpe": 4.252200696107325,
+        "annualized_return": 0.042442270299727525,
+        "max_drawdown_book_fraction": 0.008934329166666657
+      },
+      "test": {
+        "intervals": 501,
+        "sharpe": 3.362034676507804,
+        "annualized_return": 0.040327115269461075,
+        "max_drawdown_book_fraction": 0.008919333333333331
+      }
+    },
+    "lagged_volatility_comparison": {
+      "combo": "stats = generate_stats(alpha);\nv = ts_delay(ts_std_dev(stats.returns, 63), 1);\nif_else(is_nan(v), 1, 0.5 + 0.5 / (1 + v / 0.001))",
+      "train": {
+        "intervals": 734,
+        "sharpe": 4.249197933667333,
+        "annualized_return": 0.04213718943289815,
+        "max_drawdown_book_fraction": 0.008939134351737342
+      },
+      "test": {
+        "intervals": 501,
+        "sharpe": 3.3687202868067554,
+        "annualized_return": 0.040095685412722175,
+        "max_drawdown_book_fraction": 0.008859716632069865
+      }
+    },
+    "decision": "两种加权的测试段夏普差约 0.007，采用等权以减少参数。",
+    "scope": "本地重放使用成分收益序列，未重算股票级中性化、截断和交易成本。测试段属于成分 Alpha 自身的样本内区间，所有成分的平台样本外起点均为 2024-01-01。"
+  },
+  "platform_verification": {
+    "checked_at": "2026-12-01T08:30:14.742896+00:00",
+    "status": "permission_denied",
+    "alpha_id": null,
+    "same_component_owner": true,
+    "allowed_simulation_types": [
+      "REGULAR",
+      "REGION_AGNOSTIC"
+    ],
+    "preview": {
+      "http_status": 403,
+      "response": {
+        "detail": "You do not have permission to perform this action."
+      }
+    },
+    "simulation": {
+      "http_status": 400,
+      "response": {
+        "type": [
+          "Not permissioned for super simulations"
+        ]
+      }
+    },
+    "existing_superalpha_counts": {
+      "UNSUBMITTED": 0,
+      "ACTIVE": 0
+    },
+    "submission_requested": false
+  },
+  "platform_verification_history": [
+    {
+      "date": "2026-11-27",
+      "status": "permission_denied",
+      "alpha_id": null,
+      "preview": {
+        "http_status": 403,
+        "response": {
+          "detail": "You do not have permission to perform this action."
+        }
+      },
+      "simulation": {
+        "http_status": 400,
+        "response": {
+          "type": [
+            "Not permissioned for super simulations"
+          ]
+        }
+      }
+    }
+  ]
+}

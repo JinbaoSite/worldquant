@@ -1,0 +1,294 @@
+﻿dataset_id,dataset_name,category,D1_field_count,D0_field_count
+acquisition_model,Corporate Acquisition Likelihood Model,Other,15,15
+ai_equity_alpha,AI Equity Alpha Forecasts,Model,1108,
+ai_factor_transfer,AI Enhanced Equity Factor Transfer,Model,20,
+ai_news_scores,AI News Sentiment Scores,Other,105,105
+analyst10,Performance-Weighted Analyst Estimates,Analyst,2258,1730
+analyst11,ESG scores,Analyst,445,218
+analyst14,Estimations of Key Fundamentals,Analyst,868,435
+analyst15,Earnings forecasts,Analyst,2567,
+analyst16,Real Time Estimates,Analyst,162,88
+analyst2,Analysts Estimates of Key Fundamentals,Analyst,29,29
+analyst21,Indicators of Interest Data,Analyst,16,
+analyst34,Dividend forecasts model,Analyst,6,3
+analyst4,Analyst Estimate Data for Equity,Analyst,1324,113
+analyst44,Integrated Broker Estimates,Analyst,797,
+analyst45,Analyst Trade Ideas,Analyst,181,61
+analyst46,Analyst Investment insight Data,Analyst,6,
+analyst49,Analyst Estimation Data,Analyst,324,
+analyst69,Fundamental Analyst Estimates,Analyst,646,
+analyst7,Broker Estimates,Analyst,1317,
+analyst82,Analyst estimate prediction data,Analyst,488,260
+analyst83,Smart Conference call transcript data,Analyst,383,383
+analyst92,"Linear, nonlinear, and region-specific models",Analyst,17,
+analyst_base_ref,Analyst Estimates Base Reference,Analyst,28,5
+analyst_chart_cnn,Deep Learning Analyst Chart Signals,Model,367,
+analyst_consensus,Standardized Analyst Consensus Forecasts,Analyst,3424,
+analyst_earnings_ibes,Global Analyst Earnings Forecasts,Model,42,
+analyst_factor_signals,Global Analyst Factor Signals,Analyst,922,
+analyst_revision_horizons,Multi Horizon Analyst Revision Signals,Model,1095,
+behavioral_signals,Behavioral Finance Signal Factors,Model,7,
+biasfree_analyst,Bias Adjusted Analyst Forecasts,Analyst,54,
+board_gov_stats,US Board Governance and Leadership Metrics,Insiders,46,
+board_network,Board Member Network Analysis,Model,17,
+chart_cnn_alpha,Deep Learning Chart-Based Alpha,Model,403,
+chart_model_alpha,Deep Learning Chart Returns Predictor,Price Volume,281,
+chart_return_model,Deep Learning Chart Return Prediction,Price Volume,248,
+continuation_score,Price Chart Continuation Pattern Similarity,Price Volume,560,
+cre_exposure_model,Commercial Real Estate Exposure Model,Other,2,2
+creator_signal_perf,Finance Creator Prediction Performance,Social Media,102,102
+dl_equity_signal,Deep Learning Equity Signal Estimates,Model,,1
+dl_riskfree_returns,Deep Learning Risk Free Returns,Other,285,
+dl_volume_pred,Deep Learning Volume Prediction,Price Volume,8,
+earnings2,Financial Event Calendar Data,Earnings,12,
+earnings27,Earnings Update Emails Data,Earnings,14,
+earnings3,Earnings Date Data,Earnings,5,
+earnings4,Effect of earnings announcement model,Earnings,375,125
+earnings5,Earnings Date Breaks,Earnings,5,5
+earnings6,International Findings Data,Earnings,52,68
+earnings7,Horizon Earnings and Calendar North America,Earnings,40,20
+earnings_chart_dl,Deep Learning Earnings Chart Predictions,Earnings,100,
+earnings_risk,Earnings Event Risk Model,Other,9,
+earnings_sent_matrix,Global Earnings Call Sentiment Matrix,Earnings,7,7
+earningscall_embed,Earnings Call Text Embedding Analytics,Other,515,
+earningscall_sentiment,Multi Aspect Earnings Call Sentiment,Other,226,
+equity_forum_data,International Equity Forum Activity,Other,8,
+equity_kpi_forecast,US Equity KPI Forecasts,Other,22,
+event_relation,Text-Based Event Relationship Analysis,Other,9,
+event_return_model,Deep Learning Event Return Prediction,News,59,
+event_sentiment_signals,Corporate Event Sentiment Signals,Other,26,26
+event_stock_model,Corporate Event Driven Stock Model,Model,6,6
+expected_move,Equity Expected Move Metrics,Model,110,
+filing_sentiment,Regulatory Filing Sentiment Analytics,Other,21,21
+finnews_nlp_scores,Transformer Based Financial News Scores,Other,105,105
+forum_sentiment,Global Stock Forum Sentiment Signals,Other,13,
+forward_beta_risk,Forward Beta Risk Prediction Model,Model,42,28
+fund_holdings_panel,Global Institutional Fund Holdings,Institutions,30,30
+fundamental1,Management and Executive Data,Fundamental,205,
+fundamental110,Press Release Data,Fundamental,26,13
+fundamental13,Comprehensive Fundamentals Dataset,Fundamental,87,
+fundamental14,Audit Analytics Directors Data,Fundamental,248,208
+fundamental17,Direct Fundamental Data,Fundamental,402,
+fundamental2,Report Footnotes,Fundamental,766,766
+fundamental22,Environmental and Social Governance Data,Fundamental,14,
+fundamental23,Fundamental Point in Time Data,Fundamental,1637,10
+fundamental25,Company Operating Metrics,Fundamental,8,
+fundamental28,Global Fundamental Data,Fundamental,2209,
+fundamental3,Fundamentals Data for US Equities,Fundamental,788,2
+fundamental44,Accounting Quality Models,Fundamental,11,
+fundamental6,Company Fundamental Data for Equity,Fundamental,886,342
+fundamental69,Quarterly Fundamental Data,Fundamental,12,
+fundamental7,Comprehensive Fundamentals Data,Fundamental,311,
+fundamental72,Comprehensive Fundamental Data,Fundamental,1852,
+fundamental76,Standardized Fundamental SEC Data,Fundamental,128,
+fundamental92,Quantify text part in financial reports data,Fundamental,3,
+fundamental94,Aggregated Fundamental Data,Fundamental,571,
+global_seasonal_model,Global Seasonal Regime Return Signals,Model,366,
+hiring_trends,Global Corporate Hiring Trends,Other,3,3
+imbalance5,Oil Price Resilience Scores,Imbalance,2,
+insider_agg_matrix,Smart Insider Transaction Aggregates,Insiders,17,34
+insider_feats,Global Insider Transaction Features,Other,118,
+insider_matrix,Aggregated Insider Transaction Matrix,Other,33,16
+insider_trx_matrix,Global Insider Transaction Aggregates,Other,29,16
+insiders1,Global Insider Trading Data,Insiders,45,9
+insiders3,SEC Report Data,Insiders,61,
+insiders4,Edgar forms data,Insiders,16,
+institutions18,Ownership Model Data,Institutions,17,
+institutions20,Short Sale Volume Data,Institutions,17,
+institutions6,Institutions and Beneficial Stake Ownership,Institutions,22,11
+intraday_pv_feats,Daily Intraday Price Volume Features,Price Volume,582,
+macro63,Index Reconstitution Data,Macro,3,
+mfm_model_output,Multi Factor Model Universal Output,Risk,117,
+mmp_nlp_sentiment,Multilingual NLP News Sentiment Signals,Other,1650,
+model10,Research Indicators,Model,1224,
+model109,Fundamentals and Technical Indicators Model,Model,544,
+model113,ML/AI-Estimates for Research Indicators,Model,48,
+model12,Stock Selection Model,Model,5,
+model127,Corporate Patent Innovation Activity Dataset,Model,14,
+model135,Alternative technical factor models,Model,273,
+model138,Stock Selection from Accounting-based Factors,Model,120,
+model139,Inflation based stock selection model,Model,4,
+model140,Sensitivity to the Inflation Change,Model,3,
+model141,Interest Rate Sensitivity Measures,Model,11,
+model144,Stock Selection DL model,Model,2,
+model16,Fundamental Scores,Model,24,
+model165,Time-series prediction of alpha models,Model,343,
+model176,Non-Financial Metric Models,Model,84,105
+model211,Analyst estimate prediction data,Analyst,488,260
+model227,Generalized Feature Transformer Dataset,Model,173,
+model23,Scorings Data,Model,157,156
+model237,ETF Risk Data,Model,234,234
+model240,Qualitative Alpha Model Data,Model,105,53
+model243,Combined Alpha Model,Model,4,4
+model25,Earnings Quality,Model,430,
+model252,Systematic Hedging for Investors to Evade Large Drawdowns,Model,3,3
+model259,Accounting governance indicator models,Model,2,
+model26,Analyst Revisions,Model,839,
+model262,DNN prediction of fundamentals,Model,1208,958
+model264,Predictive data using Deep Learning models,Model,2083,
+model267,8-K based NLP model,Model,140,10
+model27,Credit Risk Model,Model,20,6
+model28,Structural Credit Risk Model,Model,104,20
+model30,EPS Estimate Model,Model,48,
+model307,Global Sales Allocation Model Data,Model,15,
+model31,Earnings Quality Model,Model,235,
+model313,Intangible Asset Factors,Model,13,
+model354,Comprehensive Factor Analytics Data,Model,310,
+model36,SmartRatios Model,Model,32,
+model37,Text Mining Data,Model,95,31
+model39,Valuation Momentum Data,Model,40,
+model51,Systematic Risk Metrics,Model,16,
+model53,Creditworthiness Risk Measure Model,Model,138,
+model59,Credit Analytics Data,Model,1,
+model68,Risk-Alleviated Momentum Scores,Model,12,4
+multi_source_model,Multi-Source Market Return Prediction,Model,62,
+multifactor_return_pred,Multi Factor Market Return Predictions,Model,669,
+news104,Archive News Data,News,32,11
+news12,US News Data,News,875,737
+news17,PR Edition Data,News,45,24
+news18,Ravenpack News Data,News,121,24
+news21,Macro Economic Event Data,News,260,34
+news23,MnA Deals Data,News,129,
+news29,Significant Developments Data,News,12,7
+news3,Dow Jones News Analytics Data,News,19,19
+news31,News Analytics on Equities,News,60,18
+news36,News Analytics Data,News,29,15
+news38,News Analytic Model Data,News,63,14
+news42,US/AMR news data,News,9,5
+news46,Relevant News Analytics Data,News,91,20
+news48,Global Media News Data,News,22,22
+news5,News Feed Analytics Data,News,145,145
+news50,Web News Analytics Data,News,83,37
+news51,Aggregated News Data,News,15,
+news52,Conference call data,News,42,
+news55,Intermediate News Data,News,6,
+news59,Corporate Events Data,News,71,2
+news7,Real Time News Feed Data,News,162,41
+news73,Story by Story Sentiment,News,22,22
+news76,Textual News Feed Data,News,6,
+news82,Sentiment Analysis from DNN,News,23,23
+news84,Headline Sentiment Analysis using DNN,News,23,23
+news85,News Sentiment Analysis using DNN,News,23,23
+news87,Smart Conference call transcript data,Analyst,214,214
+news92,Standardized Financial News Categorization,News,48,48
+news94,Intraday Post News Price Volume,News,54,54
+news97,Web News Sentiment Scores,News,105,
+news_sentiment_dl,Deep Learning News Sentiment Signals,Other,88,
+news_sentiment_nlp,News Sentiment Signal Features,Other,23,23
+news_sentiment_transfer,Transferred News Sentiment Analytics,Sentiment,23,23
+news_transformer_scores,Transformer Based News Sentiment Scores,Sentiment,315,
+nlp_news_scores,Transformer-Based News Sentiment Analytics,Other,84,
+option3,Equity Options Moneyness Aggregates,Option,20,
+option40,Options Analytics Data,Option,208,
+option6,Forecasted Volatility for Equity Options,Option,133,131
+option8,Volatility Data,Option,64,64
+option9,Options Analytics,Option,74,
+option_chart_model,Option Chart Image Return Prediction,Model,439,
+option_horizon_decomp,US Equity Option Horizon Decomposition,Model,501,
+options_composite,Options Derived Composite Signals,Model,143,60
+order_book_imbalance,Order Book Liquidity and Imbalance Analytics,Other,198,198
+order_flow_imb,Institutional Order Flow Imbalance,Option,120,
+other128,Global Executive Performance Factors,Other,12,
+other143,Transaction Volume Data for Equity,Other,126,168
+other17,Flow into Equities Data,Other,4,4
+other176,Nonlinear adaptive model,Model,20,
+other193,Systematic Hedging for Investors to Evade Large Drawdowns,Model,3,
+other250,details data,Other,10,
+other296,Corporate Earnings Call Sentiment Data,Other,47,10
+other315,Equity Swap Data,Other,32,
+other326,Intermediate Data from Events,Other,53,
+other327,Sensitivity to Interest Rates Model,Other,3,
+other33,Qualitative Alpha Model Data,Model,51,51
+other335,Multi-Region Dividend Alpha Model Dataset,Other,10,
+other359,Web Comments & Reaction Data,Other,10,
+other378,Accounting governance indicator models,Model,2,
+other384,NLP on conference conversation,Other,66,33
+other411,"Linear, nonlinear, and region-specific models",Analyst,17,
+other424,Dividend prediction model,Other,3,
+other427,Quantify text part in financial reports data,Fundamental,3,
+other432,DNN prediction of fundamentals,Model,1139,889
+other436,Dividend model,Other,3,
+other455,Relationship enhanced with AI/ML,Other,1425,
+other460,Predictive data using Deep Learning models,Model,2038,
+other466,Aggregated Fundamental Data ,Fundamental,565,
+other476,Intraday Risk Model data,Other,,125
+other510,8-K based NLP model,Model,10,10
+other545,Linked Firms Momentum Data,Other,4,4
+other546,Institutional Network Analysis Dataset,Other,13,
+other551,Alpha Toolkit Dataset,Macro,33,
+other553,Financial Opinion Mining,Sentiment,74,33
+other566,Image-Based Financial Prediction Dataset,Other,51,
+other567,Employee Review Data,Other,223,
+other571,Wikipedia Viewing Data,Other,30,
+other580,Standardized Daily ETF Holdings,Other,403,
+other596,Sentiment Scores Data,Other,420,420
+other623,Text Blob News data,Other,6,6
+other635,Thomson Reuters News Analytics Equities,Other,9,
+other685,Enhanced Financial Indicators,Other,72,
+other696,Hybrid NLP Model,Other,498,294
+other699,Individual Investor Transactions Data,Other,19,12
+other7,Archive News Data,News,10,10
+pattern_scores,Chart Pattern Similarity Scores,Price Volume,504,
+predictive_starmine,Predictive Analyst-Company Signal Set,Model,1196,
+price_signal_dl,Deep Learning Price Signal Dataset,Model,28,
+pv1,Price Volume Data for Equity,Price Volume,24,21
+pv103,Interval and MOO&MOC statistics,Price Volume,79,
+pv104,Market Microstructure Data,Price Volume,46,
+pv106,Microstructure Spread Data,Price Volume,6,
+pv109,Bond Yield Data,Price Volume,34,
+pv115,Trading Data,Price Volume,12,
+pv13,Relationship Data for Equity,Price Volume,165,37
+pv141,VWAP Tick Data,Price Volume,6,6
+pv149,Holidays and Trading Hours Calendar,Price Volume,6,
+pv173,Corporate Bond Pricing Data,Price Volume,51,51
+pv20,Daily Spot and Cross Rate Data,Price Volume,1552,1813
+pv29,Derived Industry Classification,Price Volume,199,24
+pv30,Alternate Industry Classification,Price Volume,833,100
+pv47,Specific Return Dataset,Price Volume,2,1
+pv48,US Market Index Data,Price Volume,147,
+pv52,Order Excecution Summary,Price Volume,176,
+pv53,Index Market Data,Price Volume,5,
+pv63,Order Book Dataset,Price Volume,16,
+pv64,Fund Holding Data,Price Volume,245,
+pv73,Custom Relationship Data,Price Volume,69,
+pv87,Aggregated dataset,Price Volume,6666,2364
+pv96,Corporate Action Dataset,Price Volume,32,
+pv98,Intraday Tick Data and Statistics,Price Volume,352,
+pv_tech_indicators,Price Volume Technical Indicators,Model,56,
+quant_factor_lib,Multi-Domain Quantitative Factor Library,Model,224,130
+risk59,Securities Lending and Short Market Dynamics Dataset,Risk,16,16
+risk60,Securities Lending Insight Data,Risk,5,5
+risk62,Beta Risk Factors,Risk,636,
+risk65,ETF Risk Model Data,Risk,6,
+risk70,Multi-Factor Model,Risk,158,
+risk72,Specific return of extended factors,Risk,3,
+risk82,ETF Risk Data,Model,234,234
+search_interest,Rapid Search Interest Signals,Other,11,3
+sentiment1,Research Sentiment Data,Sentiment,19,
+sentiment21,AI Sentiment Score Data,Sentiment,258,210
+sentiment22,News Sentiment Scores,Sentiment,210,210
+sentiment23,Textual Sentiment Analysis Data,Sentiment,210,210
+sentiment26,Website Popularity Ranking Dataset,Sentiment,36,20
+sentiment27,Website Popularity Rankings,Sentiment,17,
+sentiment7,Webpage Views  Data,Sentiment,45,45
+short_interest_pred,Short Interest Forecast Signals,Short Interest,10,
+shortinterest24,Short Sale Circuit Breaker Data,Short Interest,1,1
+shortinterest29,Group Short Sale Data,Short Interest,32,
+shortinterest3,Securities Lending Files Data,Short Interest,31,41
+shortinterest43,Short Sell Dataset,Short Interest,32,
+shortinterest7,Short Selling Model,Model,16,
+social_sent_score,Equity Social Sentiment Scores,Other,3,3
+socialmedia12,Sentiment Data for Equity,Social Media,18,9
+socialmedia8,Social Media Data for Equity,Social Media,4,2
+stock_cluster_dl,Deep Learning Stock Clusters,Other,4,
+stock_search_trends,US Stock Search Trend Matrix,Other,12,
+sustainable_profit,Sustainable Profitability Factor Library,Other,122,
+tech_chart_model,Technical Indicator Chart Prediction,Model,384,
+techindi_model,Deep Learning Technical Indicator Returns,Other,1830,
+twitter_sentiment_l2,Twitter Sentiment Signal Aggregation,Social Media,95,
+univ1,Universe Dataset,Price Volume,6,6
+univ2,Universe Dataset,Price Volume,1,1
+us_equity_news,US Equity Quantitative News Sentiment,Other,8,8
+us_short_sale,US Equity Short Sale Volume,Short Interest,4,
+web_traffic_engage,Web Traffic Engagement Signals,Other,105,
+workforce_flow_skills,Global Workforce Flow and Skills Analytics,Other,26,

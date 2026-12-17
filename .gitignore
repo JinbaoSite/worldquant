@@ -1,0 +1,10 @@
+.env
+credential.txt
+private/
+__pycache__/
+*.pyc
+.venv/
+
+.aws/
+.env.*
+!.env.example

@@ -1,0 +1,3490 @@
+{
+  "date": "2026-12-05",
+  "timezone": "America/New_York",
+  "final_status": "ACTIVE",
+  "success_id": "N1L1wgpg",
+  "platform_submission_time": "2026-12-05T20:02:55-05:00",
+  "submission_attempts": [
+    {
+      "id": "N1L1wgpg",
+      "requested_at": "2026-12-06T01:02:54.919128+00:00",
+      "result": "ACTIVE",
+      "post_http": 201,
+      "response": ""
+    }
+  ],
+  "candidates": {
+    "0mGxa0Ap": {
+      "selection": {
+        "code": "(universe == \"TOP3000\") && ((abs(turnover - 0.1391) < 0.00006) || (abs(turnover - 0.1262) < 0.00006) || (abs(turnover - 0.1848) < 0.00006) || (abs(turnover - 0.0813) < 0.00006) || (abs(turnover - 0.1437) < 0.00006) || (abs(turnover - 0.1859) < 0.00006) || (abs(turnover - 0.1459) < 0.00006) || (abs(turnover - 0.1487) < 0.00006) || (abs(turnover - 0.2125) < 0.00006) || (abs(turnover - 0.1914) < 0.00006) || ((abs(turnover - 0.1376) < 0.00006) && operator_count == 15) || (abs(turnover - 0.1723) < 0.00006))",
+        "description": "Select the twelve USA TOP3000 delay-one signals identified by screening historical daily PnL for complementary behavior. Their absolute pairwise training correlations were capped at 0.40. The selection conditions identify the roster verified by Run Selection.",
+        "operatorCount": null
+      },
+      "combo": {
+        "code": "1",
+        "description": "Assign each selected Alpha an equal positive coefficient on each trading day so that independently motivated signals contribute without fitting portfolio weights to historical returns.",
+        "operatorCount": null
+      },
+      "settings": {
+        "instrumentType": "EQUITY",
+        "region": "USA",
+        "universe": "TOP3000",
+        "delay": 1,
+        "decay": 0,
+        "neutralization": "SUBINDUSTRY",
+        "truncation": 0.01,
+        "pasteurization": "ON",
+        "unitHandling": "VERIFY",
+        "nanHandling": "OFF",
+        "selectionHandling": "POSITIVE",
+        "selectionLimit": 12,
+        "maxTrade": "OFF",
+        "maxPosition": "OFF",
+        "language": "FASTEXPR",
+        "visualization": false,
+        "startDate": "2014-01-01",
+        "endDate": "2023-12-31",
+        "componentActivation": "IS",
+        "testPeriod": "P2Y",
+        "simulationMode": "FULL"
+      },
+      "is": {
+        "pnl": 6927033,
+        "bookSize": 20000000,
+        "longCount": 1474,
+        "shortCount": 1499,
+        "turnover": 0.1698,
+        "returns": 0.1401,
+        "drawdown": 0.0305,
+        "margin": 0.00165,
+        "sharpe": 3.82,
+        "fitness": 3.47,
+        "startDate": "2014-01-01",
+        "investabilityConstrained": {
+          "pnl": 6388559,
+          "bookSize": 20000000,
+          "longCount": 1497,
+          "shortCount": 1551,
+          "turnover": 0.1388,
+          "returns": 0.1292,
+          "drawdown": 0.0285,
+          "margin": 0.001862,
+          "fitness": 3.5,
+          "sharpe": 3.63
+        },
+        "riskNeutralized": {
+          "pnl": 3253827,
+          "bookSize": 20000000,
+          "longCount": 1474,
+          "shortCount": 1499,
+          "turnover": 0.1698,
+          "returns": 0.0658,
+          "drawdown": 0.0259,
+          "margin": 0.000775,
+          "fitness": 1.96,
+          "sharpe": 3.15
+        },
+        "checks": [
+          {
+            "name": "LOW_SHARPE",
+            "result": "PASS",
+            "limit": 1.58,
+            "value": 3.82
+          },
+          {
+            "name": "LOW_FITNESS",
+            "result": "PASS",
+            "limit": 1.0,
+            "value": 3.47
+          },
+          {
+            "name": "LOW_TURNOVER",
+            "result": "PASS",
+            "limit": 0.02,
+            "value": 0.1698
+          },
+          {
+            "name": "HIGH_TURNOVER",
+            "result": "PASS",
+            "limit": 0.4,
+            "value": 0.1698
+          },
+          {
+            "name": "CONCENTRATED_WEIGHT",
+            "result": "PASS"
+          },
+          {
+            "name": "LOW_SUB_UNIVERSE_SHARPE",
+            "result": "PASS",
+            "limit": 1.65,
+            "value": 2.87
+          },
+          {
+            "name": "IS_LADDER_SHARPE",
+            "result": "PASS",
+            "year": 2,
+            "startDate": "2024-01-02",
+            "endDate": "2022-01-03",
+            "limit": 2.02,
+            "value": 3.32
+          },
+          {
+            "name": "CLUSTER_TEST",
+            "result": "PASS",
+            "limit": 1.58,
+            "value": 3.04
+          },
+          {
+            "name": "SELF_CORRELATION",
+            "result": "PENDING"
+          },
+          {
+            "name": "PROD_CORRELATION",
+            "result": "PENDING"
+          },
+          {
+            "name": "SUPER_SUBMISSION",
+            "result": "PENDING"
+          },
+          {
+            "name": "NON_SELF_SUPER_ALPHA",
+            "result": "PENDING"
+          },
+          {
+            "name": "OSMOSIS_ALLOCATION",
+            "result": "WARNING"
+          }
+        ]
+      },
+      "test": {
+        "pnl": 2676067,
+        "bookSize": 20000000,
+        "longCount": 1490,
+        "shortCount": 1518,
+        "turnover": 0.1642,
+        "returns": 0.133,
+        "drawdown": 0.029,
+        "margin": 0.00162,
+        "fitness": 3.01,
+        "sharpe": 3.34,
+        "startDate": "2021-12-31",
+        "investabilityConstrained": {
+          "pnl": 2230707,
+          "bookSize": 20000000,
+          "longCount": 1512,
+          "shortCount": 1568,
+          "turnover": 0.1334,
+          "returns": 0.1109,
+          "drawdown": 0.0285,
+          "margin": 0.001662,
+          "fitness": 2.6,
+          "sharpe": 2.85
+        },
+        "riskNeutralized": {
+          "pnl": 1307113,
+          "bookSize": 20000000,
+          "longCount": 1490,
+          "shortCount": 1518,
+          "turnover": 0.1642,
+          "returns": 0.065,
+          "drawdown": 0.0117,
+          "margin": 0.000791,
+          "fitness": 1.96,
+          "sharpe": 3.12
+        }
+      },
+      "train": {
+        "pnl": 4267071,
+        "bookSize": 20000000,
+        "longCount": 1463,
+        "shortCount": 1486,
+        "turnover": 0.1735,
+        "returns": 0.1453,
+        "drawdown": 0.0305,
+        "margin": 0.001675,
+        "fitness": 3.87,
+        "sharpe": 4.23,
+        "startDate": "2014-01-01",
+        "investabilityConstrained": {
+          "pnl": 4176963,
+          "bookSize": 20000000,
+          "longCount": 1486,
+          "shortCount": 1539,
+          "turnover": 0.1424,
+          "returns": 0.1423,
+          "drawdown": 0.025,
+          "margin": 0.001998,
+          "fitness": 4.3,
+          "sharpe": 4.3
+        },
+        "riskNeutralized": {
+          "pnl": 1961235,
+          "bookSize": 20000000,
+          "longCount": 1463,
+          "shortCount": 1486,
+          "turnover": 0.1735,
+          "returns": 0.0668,
+          "drawdown": 0.0259,
+          "margin": 0.00077,
+          "fitness": 1.98,
+          "sharpe": 3.19
+        }
+      },
+      "os": null,
+      "checks": [
+        {
+          "name": "LOW_SHARPE",
+          "result": "PASS",
+          "limit": 1.58,
+          "value": 3.82
+        },
+        {
+          "name": "LOW_FITNESS",
+          "result": "PASS",
+          "limit": 1.0,
+          "value": 3.47
+        },
+        {
+          "name": "LOW_TURNOVER",
+          "result": "PASS",
+          "limit": 0.02,
+          "value": 0.1698
+        },
+        {
+          "name": "HIGH_TURNOVER",
+          "result": "PASS",
+          "limit": 0.4,
+          "value": 0.1698
+        },
+        {
+          "name": "CONCENTRATED_WEIGHT",
+          "result": "PASS"
+        },
+        {
+          "name": "LOW_SUB_UNIVERSE_SHARPE",
+          "result": "PASS",
+          "limit": 1.65,
+          "value": 2.87
+        },
+        {
+          "name": "IS_LADDER_SHARPE",
+          "result": "PASS",
+          "year": 2,
+          "startDate": "2024-01-02",
+          "endDate": "2022-01-03",
+          "limit": 2.02,
+          "value": 3.32
+        },
+        {
+          "name": "CLUSTER_TEST",
+          "result": "PASS",
+          "limit": 1.58,
+          "value": 3.04
+        },
+        {
+          "name": "SELF_CORRELATION",
+          "result": "PASS",
+          "limit": 0.7,
+          "value": 0.813
+        },
+        {
+          "name": "PROD_CORRELATION",
+          "result": "FAIL",
+          "limit": 0.7,
+          "value": 0.8019
+        },
+        {
+          "name": "SUPER_SUBMISSION",
+          "result": "PASS",
+          "limit": 1,
+          "value": 0
+        },
+        {
+          "name": "SELF_SUPER_ALPHA",
+          "result": "PASS"
+        },
+        {
+          "name": "OSMOSIS_ALLOCATION",
+          "result": "WARNING"
+        }
+      ]
+    },
+    "58Gr2OzX": {
+      "selection": {
+        "code": "(universe == \"TOP3000\") && ((abs(turnover - 0.1391) < 0.00006) || (abs(turnover - 0.1262) < 0.00006) || (abs(turnover - 0.1848) < 0.00006) || (abs(turnover - 0.0813) < 0.00006) || (abs(turnover - 0.1437) < 0.00006) || (abs(turnover - 0.1859) < 0.00006) || (abs(turnover - 0.1459) < 0.00006) || (abs(turnover - 0.1487) < 0.00006) || (abs(turnover - 0.2125) < 0.00006) || (abs(turnover - 0.1914) < 0.00006) || ((abs(turnover - 0.1376) < 0.00006) && operator_count == 15) || (abs(turnover - 0.1723) < 0.00006))",
+        "description": "Select the twelve USA TOP3000 delay-one signals identified by screening historical daily PnL for complementary behavior. Their absolute pairwise training correlations were capped at 0.40. The selection conditions identify the roster verified by Run Selection.",
+        "operatorCount": null
+      },
+      "combo": {
+        "code": "stats = generate_stats(alpha);\nv = ts_delay(ts_std_dev(stats.returns, 63), 1);\nif_else(is_nan(v), 1, 0.5 + 0.5 / (1 + v / 0.001))",
+        "description": "Use the prior trading day’s trailing 63-day volatility for each component to reduce the influence of volatile signals with a bounded positive weight. Compare this allocation with equal weights on the same component set.",
+        "operatorCount": null
+      },
+      "settings": {
+        "instrumentType": "EQUITY",
+        "region": "USA",
+        "universe": "TOP3000",
+        "delay": 1,
+        "decay": 0,
+        "neutralization": "SUBINDUSTRY",
+        "truncation": 0.01,
+        "pasteurization": "ON",
+        "unitHandling": "VERIFY",
+        "nanHandling": "OFF",
+        "selectionHandling": "POSITIVE",
+        "selectionLimit": 12,
+        "maxTrade": "OFF",
+        "maxPosition": "OFF",
+        "language": "FASTEXPR",
+        "visualization": false,
+        "startDate": "2014-01-01",
+        "endDate": "2023-12-31",
+        "componentActivation": "IS",
+        "testPeriod": "P2Y",
+        "simulationMode": "FULL"
+      },
+      "is": {
+        "pnl": 6895320,
+        "bookSize": 20000000,
+        "longCount": 1474,
+        "shortCount": 1499,
+        "turnover": 0.1688,
+        "returns": 0.1395,
+        "drawdown": 0.0306,
+        "margin": 0.001653,
+        "sharpe": 3.83,
+        "fitness": 3.48,
+        "startDate": "2014-01-01",
+        "investabilityConstrained": {
+          "pnl": 6355033,
+          "bookSize": 20000000,
+          "longCount": 1497,
+          "shortCount": 1551,
+          "turnover": 0.1382,
+          "returns": 0.1285,
+          "drawdown": 0.0284,
+          "margin": 0.001861,
+          "fitness": 3.51,
+          "sharpe": 3.64
+        },
+        "riskNeutralized": {
+          "pnl": 3239571,
+          "bookSize": 20000000,
+          "longCount": 1474,
+          "shortCount": 1499,
+          "turnover": 0.1688,
+          "returns": 0.0655,
+          "drawdown": 0.0258,
+          "margin": 0.000776,
+          "fitness": 1.96,
+          "sharpe": 3.15
+        },
+        "checks": [
+          {
+            "name": "LOW_SHARPE",
+            "result": "PASS",
+            "limit": 1.58,
+            "value": 3.83
+          },
+          {
+            "name": "LOW_FITNESS",
+            "result": "PASS",
+            "limit": 1.0,
+            "value": 3.48
+          },
+          {
+            "name": "LOW_TURNOVER",
+            "result": "PASS",
+            "limit": 0.02,
+            "value": 0.1688
+          },
+          {
+            "name": "HIGH_TURNOVER",
+            "result": "PASS",
+            "limit": 0.4,
+            "value": 0.1688
+          },
+          {
+            "name": "CONCENTRATED_WEIGHT",
+            "result": "PASS"
+          },
+          {
+            "name": "LOW_SUB_UNIVERSE_SHARPE",
+            "result": "PASS",
+            "limit": 1.66,
+            "value": 2.87
+          },
+          {
+            "name": "IS_LADDER_SHARPE",
+            "result": "PASS",
+            "year": 2,
+            "startDate": "2024-01-02",
+            "endDate": "2022-01-03",
+            "limit": 2.02,
+            "value": 3.33
+          },
+          {
+            "name": "CLUSTER_TEST",
+            "result": "PASS",
+            "limit": 1.58,
+            "value": 3.04
+          },
+          {
+            "name": "SELF_CORRELATION",
+            "result": "PENDING"
+          },
+          {
+            "name": "PROD_CORRELATION",
+            "result": "PENDING"
+          },
+          {
+            "name": "SUPER_SUBMISSION",
+            "result": "PENDING"
+          },
+          {
+            "name": "NON_SELF_SUPER_ALPHA",
+            "result": "PENDING"
+          },
+          {
+            "name": "OSMOSIS_ALLOCATION",
+            "result": "WARNING"
+          }
+        ]
+      },
+      "test": {
+        "pnl": 2663690,
+        "bookSize": 20000000,
+        "longCount": 1490,
+        "shortCount": 1518,
+        "turnover": 0.1634,
+        "returns": 0.1324,
+        "drawdown": 0.0289,
+        "margin": 0.00162,
+        "fitness": 3.01,
+        "sharpe": 3.34,
+        "startDate": "2021-12-31",
+        "investabilityConstrained": {
+          "pnl": 2221067,
+          "bookSize": 20000000,
+          "longCount": 1513,
+          "shortCount": 1567,
+          "turnover": 0.133,
+          "returns": 0.1104,
+          "drawdown": 0.0284,
+          "margin": 0.00166,
+          "fitness": 2.6,
+          "sharpe": 2.85
+        },
+        "riskNeutralized": {
+          "pnl": 1304232,
+          "bookSize": 20000000,
+          "longCount": 1490,
+          "shortCount": 1518,
+          "turnover": 0.1634,
+          "returns": 0.0648,
+          "drawdown": 0.0116,
+          "margin": 0.000793,
+          "fitness": 1.96,
+          "sharpe": 3.12
+        }
+      },
+      "train": {
+        "pnl": 4247659,
+        "bookSize": 20000000,
+        "longCount": 1463,
+        "shortCount": 1486,
+        "turnover": 0.1724,
+        "returns": 0.1447,
+        "drawdown": 0.0306,
+        "margin": 0.001678,
+        "fitness": 3.88,
+        "sharpe": 4.24,
+        "startDate": "2014-01-01",
+        "investabilityConstrained": {
+          "pnl": 4152937,
+          "bookSize": 20000000,
+          "longCount": 1486,
+          "shortCount": 1539,
+          "turnover": 0.1417,
+          "returns": 0.1414,
+          "drawdown": 0.0257,
+          "margin": 0.001996,
+          "fitness": 4.31,
+          "sharpe": 4.31
+        },
+        "riskNeutralized": {
+          "pnl": 1949799,
+          "bookSize": 20000000,
+          "longCount": 1463,
+          "shortCount": 1486,
+          "turnover": 0.1724,
+          "returns": 0.0664,
+          "drawdown": 0.0258,
+          "margin": 0.00077,
+          "fitness": 1.97,
+          "sharpe": 3.18
+        }
+      },
+      "os": null,
+      "checks": [
+        {
+          "name": "LOW_SHARPE",
+          "result": "PASS",
+          "limit": 1.58,
+          "value": 3.83
+        },
+        {
+          "name": "LOW_FITNESS",
+          "result": "PASS",
+          "limit": 1.0,
+          "value": 3.48
+        },
+        {
+          "name": "LOW_TURNOVER",
+          "result": "PASS",
+          "limit": 0.02,
+          "value": 0.1688
+        },
+        {
+          "name": "HIGH_TURNOVER",
+          "result": "PASS",
+          "limit": 0.4,
+          "value": 0.1688
+        },
+        {
+          "name": "CONCENTRATED_WEIGHT",
+          "result": "PASS"
+        },
+        {
+          "name": "LOW_SUB_UNIVERSE_SHARPE",
+          "result": "PASS",
+          "limit": 1.66,
+          "value": 2.87
+        },
+        {
+          "name": "IS_LADDER_SHARPE",
+          "result": "PASS",
+          "year": 2,
+          "startDate": "2024-01-02",
+          "endDate": "2022-01-03",
+          "limit": 2.02,
+          "value": 3.33
+        },
+        {
+          "name": "CLUSTER_TEST",
+          "result": "PASS",
+          "limit": 1.58,
+          "value": 3.04
+        },
+        {
+          "name": "SELF_CORRELATION",
+          "result": "PASS",
+          "limit": 0.7,
+          "value": 0.8119
+        },
+        {
+          "name": "PROD_CORRELATION",
+          "result": "FAIL",
+          "limit": 0.7,
+          "value": 0.8013
+        },
+        {
+          "name": "SUPER_SUBMISSION",
+          "result": "PASS",
+          "limit": 1,
+          "value": 0
+        },
+        {
+          "name": "SELF_SUPER_ALPHA",
+          "result": "PASS"
+        },
+        {
+          "name": "OSMOSIS_ALLOCATION",
+          "result": "WARNING"
+        }
+      ]
+    },
+    "N1L1wgpg": {
+      "selection": {
+        "code": "(universe == \"TOP3000\") && ((abs(turnover - 0.0590) < 0.00004 && operator_count == 9) || (abs(turnover - 0.1048) < 0.00004 && operator_count == 40) || (abs(turnover - 0.1247) < 0.00004 && operator_count == 46) || (abs(turnover - 0.1700) < 0.00004 && operator_count == 56) || (abs(turnover - 0.0988) < 0.00004 && operator_count == 49) || (abs(turnover - 0.1470) < 0.00004 && operator_count == 46) || (abs(turnover - 0.0457) < 0.00004 && operator_count == 9) || (abs(turnover - 0.2205) < 0.00004 && operator_count == 36) || (abs(turnover - 0.1459) < 0.00004 && operator_count == 57) || (abs(turnover - 0.1509) < 0.00004 && operator_count == 37))",
+        "description": "Select ten eligible regular signals with training Sharpe above one, ranked by their worst absolute daily PnL correlation with the two active SuperAlphas and two portfolios that failed production correlation over matched pre-2022 dates. Test whether equal weighting retains distinct returns.",
+        "operatorCount": null
+      },
+      "combo": {
+        "code": "1",
+        "description": "Apply a constant equal coefficient to each selected component each day to test diversification without estimating portfolio weights.",
+        "operatorCount": null
+      },
+      "settings": {
+        "instrumentType": "EQUITY",
+        "region": "USA",
+        "universe": "TOP3000",
+        "delay": 1,
+        "decay": 0,
+        "neutralization": "STATISTICAL",
+        "truncation": 0.01,
+        "pasteurization": "ON",
+        "unitHandling": "VERIFY",
+        "nanHandling": "OFF",
+        "selectionHandling": "POSITIVE",
+        "selectionLimit": 10,
+        "maxTrade": "OFF",
+        "maxPosition": "OFF",
+        "language": "FASTEXPR",
+        "visualization": false,
+        "startDate": "2014-01-01",
+        "endDate": "2023-12-31",
+        "componentActivation": "IS",
+        "testPeriod": "P2Y",
+        "simulationMode": "FULL"
+      },
+      "is": {
+        "pnl": 3309842,
+        "bookSize": 20000000,
+        "longCount": 1585,
+        "shortCount": 1550,
+        "turnover": 0.1332,
+        "returns": 0.0669,
+        "drawdown": 0.0156,
+        "margin": 0.001005,
+        "sharpe": 3.14,
+        "fitness": 2.23,
+        "startDate": "2014-01-01",
+        "investabilityConstrained": {
+          "pnl": 2893572,
+          "bookSize": 20000000,
+          "longCount": 1580,
+          "shortCount": 1559,
+          "turnover": 0.112,
+          "returns": 0.0585,
+          "drawdown": 0.0195,
+          "margin": 0.001045,
+          "fitness": 1.89,
+          "sharpe": 2.77
+        },
+        "checks": [
+          {
+            "name": "LOW_SHARPE",
+            "result": "PASS",
+            "limit": 1.58,
+            "value": 3.14
+          },
+          {
+            "name": "LOW_FITNESS",
+            "result": "PASS",
+            "limit": 1.0,
+            "value": 2.23
+          },
+          {
+            "name": "LOW_TURNOVER",
+            "result": "PASS",
+            "limit": 0.02,
+            "value": 0.1332
+          },
+          {
+            "name": "HIGH_TURNOVER",
+            "result": "PASS",
+            "limit": 0.4,
+            "value": 0.1332
+          },
+          {
+            "name": "CONCENTRATED_WEIGHT",
+            "result": "PASS"
+          },
+          {
+            "name": "LOW_SUB_UNIVERSE_SHARPE",
+            "result": "PASS",
+            "limit": 1.36,
+            "value": 1.49
+          },
+          {
+            "name": "IS_LADDER_SHARPE",
+            "result": "PASS",
+            "year": 2,
+            "startDate": "2024-01-02",
+            "endDate": "2022-01-03",
+            "limit": 2.02,
+            "value": 2.72
+          },
+          {
+            "name": "CLUSTER_TEST",
+            "result": "WARNING",
+            "limit": 1.58,
+            "value": 0.67
+          },
+          {
+            "name": "SELF_CORRELATION",
+            "result": "PENDING"
+          },
+          {
+            "name": "PROD_CORRELATION",
+            "result": "PENDING"
+          },
+          {
+            "name": "SUPER_SUBMISSION",
+            "result": "PENDING"
+          },
+          {
+            "name": "NON_SELF_SUPER_ALPHA",
+            "result": "PENDING"
+          },
+          {
+            "name": "OSMOSIS_ALLOCATION",
+            "result": "WARNING"
+          }
+        ]
+      },
+      "test": {
+        "pnl": 1198890,
+        "bookSize": 20000000,
+        "longCount": 1590,
+        "shortCount": 1569,
+        "turnover": 0.1379,
+        "returns": 0.0596,
+        "drawdown": 0.0156,
+        "margin": 0.000864,
+        "fitness": 1.79,
+        "sharpe": 2.73,
+        "startDate": "2021-12-31",
+        "investabilityConstrained": {
+          "pnl": 813357,
+          "bookSize": 20000000,
+          "longCount": 1585,
+          "shortCount": 1578,
+          "turnover": 0.1142,
+          "returns": 0.0404,
+          "drawdown": 0.0195,
+          "margin": 0.000708,
+          "fitness": 1.06,
+          "sharpe": 1.86
+        }
+      },
+      "train": {
+        "pnl": 2116927,
+        "bookSize": 20000000,
+        "longCount": 1582,
+        "shortCount": 1537,
+        "turnover": 0.1299,
+        "returns": 0.0721,
+        "drawdown": 0.0108,
+        "margin": 0.00111,
+        "fitness": 2.56,
+        "sharpe": 3.43,
+        "startDate": "2014-01-01",
+        "investabilityConstrained": {
+          "pnl": 2084298,
+          "bookSize": 20000000,
+          "longCount": 1577,
+          "shortCount": 1546,
+          "turnover": 0.1105,
+          "returns": 0.071,
+          "drawdown": 0.0092,
+          "margin": 0.001285,
+          "fitness": 2.58,
+          "sharpe": 3.42
+        }
+      },
+      "os": null,
+      "checks": [
+        {
+          "name": "LOW_SHARPE",
+          "result": "PASS",
+          "limit": 1.58,
+          "value": 3.14
+        },
+        {
+          "name": "LOW_FITNESS",
+          "result": "PASS",
+          "limit": 1.0,
+          "value": 2.23
+        },
+        {
+          "name": "LOW_TURNOVER",
+          "result": "PASS",
+          "limit": 0.02,
+          "value": 0.1332
+        },
+        {
+          "name": "HIGH_TURNOVER",
+          "result": "PASS",
+          "limit": 0.4,
+          "value": 0.1332
+        },
+        {
+          "name": "CONCENTRATED_WEIGHT",
+          "result": "PASS"
+        },
+        {
+          "name": "LOW_SUB_UNIVERSE_SHARPE",
+          "result": "PASS",
+          "limit": 1.36,
+          "value": 1.49
+        },
+        {
+          "name": "IS_LADDER_SHARPE",
+          "result": "PASS",
+          "year": 2,
+          "startDate": "2024-01-02",
+          "endDate": "2022-01-03",
+          "limit": 2.02,
+          "value": 2.72
+        },
+        {
+          "name": "CLUSTER_TEST",
+          "result": "WARNING",
+          "limit": 1.58,
+          "value": 0.67
+        },
+        {
+          "name": "SELF_CORRELATION",
+          "result": "PASS",
+          "limit": 0.7,
+          "value": 0.7642
+        },
+        {
+          "name": "PROD_CORRELATION",
+          "result": "PASS",
+          "limit": 0.7,
+          "value": 0.7642
+        },
+        {
+          "name": "SUPER_SUBMISSION",
+          "result": "PASS",
+          "limit": 1,
+          "value": 0
+        },
+        {
+          "name": "SELF_SUPER_ALPHA",
+          "result": "PASS"
+        },
+        {
+          "name": "OSMOSIS_ALLOCATION",
+          "result": "WARNING"
+        }
+      ],
+      "component_ids": [
+        "pwvAaGRb",
+        "qMEq25kj",
+        "MPYMWLP9",
+        "P0oQWgzw",
+        "P0oaY0KL",
+        "RREQzm6j",
+        "KPJbYYdj",
+        "JjeQMpqE",
+        "A1xZmzYX",
+        "0mPJ7Rg2"
+      ]
+    },
+    "wp3pmwGQ": {
+      "selection": {
+        "code": "(universe == \"TOP3000\") && ((abs(turnover - 0.1307) < 0.00004 && operator_count == 3) || (abs(turnover - 0.1349) < 0.00004 && operator_count == 35) || (abs(turnover - 0.0590) < 0.00004 && operator_count == 9) || (abs(turnover - 0.1511) < 0.00004 && operator_count == 44) || (abs(turnover - 0.1554) < 0.00004 && operator_count == 10) || (abs(turnover - 0.1421) < 0.00004 && operator_count == 9) || (abs(turnover - 0.1596) < 0.00004 && operator_count == 46) || (abs(turnover - 0.1888) < 0.00004 && operator_count == 36) || (abs(turnover - 0.1203) < 0.00004 && operator_count == 31) || (abs(turnover - 0.1311) < 0.00004 && operator_count == 9))",
+        "description": "Select ten eligible regular signals with training Sharpe above one, ranked by their worst absolute daily PnL correlation with the two active SuperAlphas over matched pre-2022 dates. Restrict trading to the most liquid thousand names to test whether distinct returns survive there.",
+        "operatorCount": null
+      },
+      "combo": {
+        "code": "1",
+        "description": "Apply a constant equal coefficient to each selected component each day to test diversification without estimating portfolio weights.",
+        "operatorCount": null
+      },
+      "settings": {
+        "instrumentType": "EQUITY",
+        "region": "USA",
+        "universe": "TOP1000",
+        "delay": 1,
+        "decay": 0,
+        "neutralization": "STATISTICAL",
+        "truncation": 0.01,
+        "pasteurization": "ON",
+        "unitHandling": "VERIFY",
+        "nanHandling": "OFF",
+        "selectionHandling": "POSITIVE",
+        "selectionLimit": 10,
+        "maxTrade": "OFF",
+        "maxPosition": "OFF",
+        "language": "FASTEXPR",
+        "visualization": false,
+        "startDate": "2014-01-01",
+        "endDate": "2023-12-31",
+        "componentActivation": "IS",
+        "testPeriod": "P2Y",
+        "simulationMode": "FULL"
+      },
+      "is": {
+        "pnl": 3608280,
+        "bookSize": 20000000,
+        "longCount": 517,
+        "shortCount": 519,
+        "turnover": 0.1994,
+        "returns": 0.073,
+        "drawdown": 0.0347,
+        "margin": 0.000732,
+        "sharpe": 2.51,
+        "fitness": 1.52,
+        "startDate": "2014-01-01",
+        "investabilityConstrained": {
+          "pnl": 3286156,
+          "bookSize": 20000000,
+          "longCount": 518,
+          "shortCount": 520,
+          "turnover": 0.1883,
+          "returns": 0.0665,
+          "drawdown": 0.034,
+          "margin": 0.000706,
+          "fitness": 1.36,
+          "sharpe": 2.29
+        },
+        "checks": [
+          {
+            "name": "LOW_SHARPE",
+            "result": "PASS",
+            "limit": 1.58,
+            "value": 2.51
+          },
+          {
+            "name": "LOW_FITNESS",
+            "result": "PASS",
+            "limit": 1.0,
+            "value": 1.52
+          },
+          {
+            "name": "LOW_TURNOVER",
+            "result": "PASS",
+            "limit": 0.02,
+            "value": 0.1994
+          },
+          {
+            "name": "HIGH_TURNOVER",
+            "result": "PASS",
+            "limit": 0.4,
+            "value": 0.1994
+          },
+          {
+            "name": "CONCENTRATED_WEIGHT",
+            "result": "PASS"
+          },
+          {
+            "name": "LOW_SUB_UNIVERSE_SHARPE",
+            "result": "FAIL",
+            "limit": 1.33,
+            "value": 1.32
+          },
+          {
+            "name": "IS_LADDER_SHARPE",
+            "result": "PASS",
+            "year": 2,
+            "startDate": "2024-01-02",
+            "endDate": "2022-01-03",
+            "limit": 2.02,
+            "value": 2.5
+          },
+          {
+            "name": "CLUSTER_TEST",
+            "result": "WARNING",
+            "limit": 1.58,
+            "value": 0.98
+          },
+          {
+            "name": "SELF_CORRELATION",
+            "result": "PENDING"
+          },
+          {
+            "name": "PROD_CORRELATION",
+            "result": "PENDING"
+          },
+          {
+            "name": "SUPER_SUBMISSION",
+            "result": "PENDING"
+          },
+          {
+            "name": "NON_SELF_SUPER_ALPHA",
+            "result": "PENDING"
+          },
+          {
+            "name": "OSMOSIS_ALLOCATION",
+            "result": "WARNING"
+          }
+        ]
+      },
+      "test": {
+        "pnl": 1470221,
+        "bookSize": 20000000,
+        "longCount": 519,
+        "shortCount": 523,
+        "turnover": 0.1968,
+        "returns": 0.0731,
+        "drawdown": 0.0182,
+        "margin": 0.000742,
+        "fitness": 1.52,
+        "sharpe": 2.5,
+        "startDate": "2021-12-31",
+        "investabilityConstrained": {
+          "pnl": 1227323,
+          "bookSize": 20000000,
+          "longCount": 520,
+          "shortCount": 524,
+          "turnover": 0.187,
+          "returns": 0.061,
+          "drawdown": 0.0199,
+          "margin": 0.000652,
+          "fitness": 1.19,
+          "sharpe": 2.09
+        }
+      },
+      "train": {
+        "pnl": 2138475,
+        "bookSize": 20000000,
+        "longCount": 515,
+        "shortCount": 517,
+        "turnover": 0.2011,
+        "returns": 0.0728,
+        "drawdown": 0.0347,
+        "margin": 0.000724,
+        "fitness": 1.52,
+        "sharpe": 2.52,
+        "startDate": "2014-01-01",
+        "investabilityConstrained": {
+          "pnl": 2057247,
+          "bookSize": 20000000,
+          "longCount": 516,
+          "shortCount": 518,
+          "turnover": 0.1891,
+          "returns": 0.0701,
+          "drawdown": 0.034,
+          "margin": 0.000741,
+          "fitness": 1.47,
+          "sharpe": 2.42
+        }
+      },
+      "os": null,
+      "checks": [
+        {
+          "name": "LOW_SHARPE",
+          "result": "PASS",
+          "limit": 1.58,
+          "value": 2.51
+        },
+        {
+          "name": "LOW_FITNESS",
+          "result": "PASS",
+          "limit": 1.0,
+          "value": 1.52
+        },
+        {
+          "name": "LOW_TURNOVER",
+          "result": "PASS",
+          "limit": 0.02,
+          "value": 0.1994
+        },
+        {
+          "name": "HIGH_TURNOVER",
+          "result": "PASS",
+          "limit": 0.4,
+          "value": 0.1994
+        },
+        {
+          "name": "CONCENTRATED_WEIGHT",
+          "result": "PASS"
+        },
+        {
+          "name": "LOW_SUB_UNIVERSE_SHARPE",
+          "result": "FAIL",
+          "limit": 1.33,
+          "value": 1.32
+        },
+        {
+          "name": "IS_LADDER_SHARPE",
+          "result": "PASS",
+          "year": 2,
+          "startDate": "2024-01-02",
+          "endDate": "2022-01-03",
+          "limit": 2.02,
+          "value": 2.5
+        },
+        {
+          "name": "CLUSTER_TEST",
+          "result": "WARNING",
+          "limit": 1.58,
+          "value": 0.98
+        },
+        {
+          "name": "SELF_CORRELATION",
+          "result": "PENDING"
+        },
+        {
+          "name": "PROD_CORRELATION",
+          "result": "PENDING"
+        },
+        {
+          "name": "SUPER_SUBMISSION",
+          "result": "PASS",
+          "limit": 1,
+          "value": 0
+        },
+        {
+          "name": "SELF_SUPER_ALPHA",
+          "result": "PASS"
+        },
+        {
+          "name": "OSMOSIS_ALLOCATION",
+          "result": "WARNING"
+        }
+      ]
+    },
+    "vRZR873r": {
+      "selection": {
+        "code": "(universe == \"TOP3000\") * (1 / (abs(turnover - 0.38) + 0.01))",
+        "description": "Select the ten TOP3000 signals closest to 38% turnover to test whether a distinct holding horizon diversifies the submitted low-turnover portfolio under SUBINDUSTRY neutralization.",
+        "operatorCount": null
+      },
+      "combo": {
+        "code": "1",
+        "description": "Apply equal positive coefficients to the ten selected components each day so that the holding horizon can be evaluated without fitting portfolio weights.",
+        "operatorCount": null
+      },
+      "settings": {
+        "instrumentType": "EQUITY",
+        "region": "USA",
+        "universe": "TOP3000",
+        "delay": 1,
+        "decay": 0,
+        "neutralization": "SUBINDUSTRY",
+        "truncation": 0.01,
+        "pasteurization": "ON",
+        "unitHandling": "VERIFY",
+        "nanHandling": "OFF",
+        "selectionHandling": "POSITIVE",
+        "selectionLimit": 10,
+        "maxTrade": "OFF",
+        "maxPosition": "OFF",
+        "language": "FASTEXPR",
+        "visualization": false,
+        "startDate": "2014-01-01",
+        "endDate": "2023-12-31",
+        "componentActivation": "IS",
+        "testPeriod": "P2Y",
+        "simulationMode": "FULL"
+      },
+      "is": {
+        "pnl": 9428368,
+        "bookSize": 20000000,
+        "longCount": 1476,
+        "shortCount": 1489,
+        "turnover": 0.4195,
+        "returns": 0.1907,
+        "drawdown": 0.0424,
+        "margin": 0.000909,
+        "sharpe": 3.47,
+        "fitness": 2.34,
+        "startDate": "2014-01-01",
+        "investabilityConstrained": {
+          "pnl": 7802588,
+          "bookSize": 20000000,
+          "longCount": 1504,
+          "shortCount": 1537,
+          "turnover": 0.2737,
+          "returns": 0.1578,
+          "drawdown": 0.0381,
+          "margin": 0.001153,
+          "fitness": 2.37,
+          "sharpe": 3.12
+        },
+        "riskNeutralized": {
+          "pnl": 4853406,
+          "bookSize": 20000000,
+          "longCount": 1476,
+          "shortCount": 1489,
+          "turnover": 0.4195,
+          "returns": 0.0982,
+          "drawdown": 0.0132,
+          "margin": 0.000468,
+          "fitness": 1.87,
+          "sharpe": 3.86
+        },
+        "checks": [
+          {
+            "name": "LOW_SHARPE",
+            "result": "PASS",
+            "limit": 1.58,
+            "value": 3.47
+          },
+          {
+            "name": "LOW_FITNESS",
+            "result": "PASS",
+            "limit": 1.0,
+            "value": 2.34
+          },
+          {
+            "name": "LOW_TURNOVER",
+            "result": "PASS",
+            "limit": 0.02,
+            "value": 0.4195
+          },
+          {
+            "name": "HIGH_TURNOVER",
+            "result": "FAIL",
+            "limit": 0.4,
+            "value": 0.4195
+          },
+          {
+            "name": "CONCENTRATED_WEIGHT",
+            "result": "PASS"
+          },
+          {
+            "name": "LOW_SUB_UNIVERSE_SHARPE",
+            "result": "PASS",
+            "limit": 1.5,
+            "value": 2.4
+          },
+          {
+            "name": "IS_LADDER_SHARPE",
+            "result": "PASS",
+            "year": 2,
+            "startDate": "2024-01-02",
+            "endDate": "2022-01-03",
+            "limit": 2.37,
+            "value": 3.27
+          },
+          {
+            "name": "CLUSTER_TEST",
+            "result": "PASS",
+            "limit": 1.58,
+            "value": 3.13
+          },
+          {
+            "name": "SELF_CORRELATION",
+            "result": "PENDING"
+          },
+          {
+            "name": "PROD_CORRELATION",
+            "result": "PENDING"
+          },
+          {
+            "name": "SUPER_SUBMISSION",
+            "result": "PENDING"
+          },
+          {
+            "name": "NON_SELF_SUPER_ALPHA",
+            "result": "PENDING"
+          },
+          {
+            "name": "OSMOSIS_ALLOCATION",
+            "result": "WARNING"
+          }
+        ]
+      },
+      "test": {
+        "pnl": 3890006,
+        "bookSize": 20000000,
+        "longCount": 1494,
+        "shortCount": 1507,
+        "turnover": 0.419,
+        "returns": 0.1933,
+        "drawdown": 0.0424,
+        "margin": 0.000923,
+        "fitness": 2.21,
+        "sharpe": 3.26,
+        "startDate": "2021-12-31",
+        "investabilityConstrained": {
+          "pnl": 2928481,
+          "bookSize": 20000000,
+          "longCount": 1520,
+          "shortCount": 1554,
+          "turnover": 0.2705,
+          "returns": 0.1456,
+          "drawdown": 0.0381,
+          "margin": 0.001076,
+          "fitness": 1.99,
+          "sharpe": 2.71
+        },
+        "riskNeutralized": {
+          "pnl": 1941719,
+          "bookSize": 20000000,
+          "longCount": 1494,
+          "shortCount": 1507,
+          "turnover": 0.419,
+          "returns": 0.0965,
+          "drawdown": 0.0122,
+          "margin": 0.000461,
+          "fitness": 1.78,
+          "sharpe": 3.71
+        }
+      },
+      "train": {
+        "pnl": 5528883,
+        "bookSize": 20000000,
+        "longCount": 1464,
+        "shortCount": 1477,
+        "turnover": 0.4199,
+        "returns": 0.1883,
+        "drawdown": 0.0263,
+        "margin": 0.000897,
+        "fitness": 2.43,
+        "sharpe": 3.63,
+        "startDate": "2014-01-01",
+        "investabilityConstrained": {
+          "pnl": 4879929,
+          "bookSize": 20000000,
+          "longCount": 1494,
+          "shortCount": 1525,
+          "turnover": 0.2759,
+          "returns": 0.1662,
+          "drawdown": 0.0278,
+          "margin": 0.001205,
+          "fitness": 2.67,
+          "sharpe": 3.44
+        },
+        "riskNeutralized": {
+          "pnl": 2925789,
+          "bookSize": 20000000,
+          "longCount": 1464,
+          "shortCount": 1477,
+          "turnover": 0.4199,
+          "returns": 0.0997,
+          "drawdown": 0.0132,
+          "margin": 0.000475,
+          "fitness": 1.94,
+          "sharpe": 3.99
+        }
+      },
+      "os": null,
+      "checks": [
+        {
+          "name": "LOW_SHARPE",
+          "result": "PASS",
+          "limit": 1.58,
+          "value": 3.47
+        },
+        {
+          "name": "LOW_FITNESS",
+          "result": "PASS",
+          "limit": 1.0,
+          "value": 2.34
+        },
+        {
+          "name": "LOW_TURNOVER",
+          "result": "PASS",
+          "limit": 0.02,
+          "value": 0.4195
+        },
+        {
+          "name": "HIGH_TURNOVER",
+          "result": "FAIL",
+          "limit": 0.4,
+          "value": 0.4195
+        },
+        {
+          "name": "CONCENTRATED_WEIGHT",
+          "result": "PASS"
+        },
+        {
+          "name": "LOW_SUB_UNIVERSE_SHARPE",
+          "result": "PASS",
+          "limit": 1.5,
+          "value": 2.4
+        },
+        {
+          "name": "IS_LADDER_SHARPE",
+          "result": "PASS",
+          "year": 2,
+          "startDate": "2024-01-02",
+          "endDate": "2022-01-03",
+          "limit": 2.37,
+          "value": 3.27
+        },
+        {
+          "name": "CLUSTER_TEST",
+          "result": "PASS",
+          "limit": 1.58,
+          "value": 3.13
+        },
+        {
+          "name": "SELF_CORRELATION",
+          "result": "PENDING"
+        },
+        {
+          "name": "PROD_CORRELATION",
+          "result": "PENDING"
+        },
+        {
+          "name": "SUPER_SUBMISSION",
+          "result": "PASS",
+          "limit": 1,
+          "value": 0
+        },
+        {
+          "name": "SELF_SUPER_ALPHA",
+          "result": "PASS"
+        },
+        {
+          "name": "OSMOSIS_ALLOCATION",
+          "result": "WARNING"
+        }
+      ]
+    },
+    "XgVgGO7l": {
+      "selection": {
+        "code": "(universe == \"TOP3000\") && ((abs(turnover - 0.1307) < 0.00004 && operator_count == 3) || (abs(turnover - 0.1349) < 0.00004 && operator_count == 35) || (abs(turnover - 0.0590) < 0.00004 && operator_count == 9) || (abs(turnover - 0.1511) < 0.00004 && operator_count == 44) || (abs(turnover - 0.1554) < 0.00004 && operator_count == 10) || (abs(turnover - 0.1421) < 0.00004 && operator_count == 9) || (abs(turnover - 0.1596) < 0.00004 && operator_count == 46) || (abs(turnover - 0.1888) < 0.00004 && operator_count == 36) || (abs(turnover - 0.1203) < 0.00004 && operator_count == 31) || (abs(turnover - 0.1311) < 0.00004 && operator_count == 9))",
+        "description": "Select ten eligible regular signals with training Sharpe above one, ranked by their worst absolute daily PnL correlation with the two active SuperAlphas over matched pre-2022 dates. Test whether equal weighting retains distinct returns.",
+        "operatorCount": null
+      },
+      "combo": {
+        "code": "1",
+        "description": "Apply constant equal coefficients to the ten components each day to evaluate the diversification hypothesis without fitting portfolio weights.",
+        "operatorCount": null
+      },
+      "settings": {
+        "instrumentType": "EQUITY",
+        "region": "USA",
+        "universe": "TOP3000",
+        "delay": 1,
+        "decay": 0,
+        "neutralization": "STATISTICAL",
+        "truncation": 0.01,
+        "pasteurization": "ON",
+        "unitHandling": "VERIFY",
+        "nanHandling": "OFF",
+        "selectionHandling": "POSITIVE",
+        "selectionLimit": 10,
+        "maxTrade": "OFF",
+        "maxPosition": "OFF",
+        "language": "FASTEXPR",
+        "visualization": false,
+        "startDate": "2014-01-01",
+        "endDate": "2023-12-31",
+        "componentActivation": "IS",
+        "testPeriod": "P2Y",
+        "simulationMode": "FULL"
+      },
+      "is": {
+        "pnl": 4418643,
+        "bookSize": 20000000,
+        "longCount": 1567,
+        "shortCount": 1568,
+        "turnover": 0.1929,
+        "returns": 0.0894,
+        "drawdown": 0.0288,
+        "margin": 0.000927,
+        "sharpe": 3.3,
+        "fitness": 2.25,
+        "startDate": "2014-01-01",
+        "investabilityConstrained": {
+          "pnl": 3758096,
+          "bookSize": 20000000,
+          "longCount": 1568,
+          "shortCount": 1571,
+          "turnover": 0.1524,
+          "returns": 0.076,
+          "drawdown": 0.0295,
+          "margin": 0.000997,
+          "fitness": 2.03,
+          "sharpe": 2.87
+        },
+        "checks": [
+          {
+            "name": "LOW_SHARPE",
+            "result": "PASS",
+            "limit": 1.58,
+            "value": 3.3
+          },
+          {
+            "name": "LOW_FITNESS",
+            "result": "PASS",
+            "limit": 1.0,
+            "value": 2.25
+          },
+          {
+            "name": "LOW_TURNOVER",
+            "result": "PASS",
+            "limit": 0.02,
+            "value": 0.1929
+          },
+          {
+            "name": "HIGH_TURNOVER",
+            "result": "PASS",
+            "limit": 0.4,
+            "value": 0.1929
+          },
+          {
+            "name": "CONCENTRATED_WEIGHT",
+            "result": "PASS"
+          },
+          {
+            "name": "LOW_SUB_UNIVERSE_SHARPE",
+            "result": "PASS",
+            "limit": 1.43,
+            "value": 1.89
+          },
+          {
+            "name": "IS_LADDER_SHARPE",
+            "result": "PASS",
+            "year": 2,
+            "startDate": "2024-01-02",
+            "endDate": "2022-01-03",
+            "limit": 2.02,
+            "value": 2.41
+          },
+          {
+            "name": "CLUSTER_TEST",
+            "result": "WARNING",
+            "limit": 1.58,
+            "value": 1.45
+          },
+          {
+            "name": "SELF_CORRELATION",
+            "result": "PENDING"
+          },
+          {
+            "name": "PROD_CORRELATION",
+            "result": "PENDING"
+          },
+          {
+            "name": "SUPER_SUBMISSION",
+            "result": "PENDING"
+          },
+          {
+            "name": "NON_SELF_SUPER_ALPHA",
+            "result": "PENDING"
+          },
+          {
+            "name": "OSMOSIS_ALLOCATION",
+            "result": "WARNING"
+          }
+        ]
+      },
+      "test": {
+        "pnl": 1313632,
+        "bookSize": 20000000,
+        "longCount": 1577,
+        "shortCount": 1583,
+        "turnover": 0.1899,
+        "returns": 0.0653,
+        "drawdown": 0.017,
+        "margin": 0.000688,
+        "fitness": 1.42,
+        "sharpe": 2.42,
+        "startDate": "2021-12-31",
+        "investabilityConstrained": {
+          "pnl": 837496,
+          "bookSize": 20000000,
+          "longCount": 1574,
+          "shortCount": 1589,
+          "turnover": 0.1486,
+          "returns": 0.0416,
+          "drawdown": 0.0239,
+          "margin": 0.00056,
+          "fitness": 0.83,
+          "sharpe": 1.57
+        }
+      },
+      "train": {
+        "pnl": 3106888,
+        "bookSize": 20000000,
+        "longCount": 1561,
+        "shortCount": 1558,
+        "turnover": 0.1949,
+        "returns": 0.1058,
+        "drawdown": 0.0288,
+        "margin": 0.001086,
+        "fitness": 2.87,
+        "sharpe": 3.9,
+        "startDate": "2014-01-01",
+        "investabilityConstrained": {
+          "pnl": 2921071,
+          "bookSize": 20000000,
+          "longCount": 1564,
+          "shortCount": 1558,
+          "turnover": 0.155,
+          "returns": 0.0995,
+          "drawdown": 0.0295,
+          "margin": 0.001283,
+          "fitness": 3.02,
+          "sharpe": 3.77
+        }
+      },
+      "os": null,
+      "checks": [
+        {
+          "name": "LOW_SHARPE",
+          "result": "PASS",
+          "limit": 1.58,
+          "value": 3.3
+        },
+        {
+          "name": "LOW_FITNESS",
+          "result": "PASS",
+          "limit": 1.0,
+          "value": 2.25
+        },
+        {
+          "name": "LOW_TURNOVER",
+          "result": "PASS",
+          "limit": 0.02,
+          "value": 0.1929
+        },
+        {
+          "name": "HIGH_TURNOVER",
+          "result": "PASS",
+          "limit": 0.4,
+          "value": 0.1929
+        },
+        {
+          "name": "CONCENTRATED_WEIGHT",
+          "result": "PASS"
+        },
+        {
+          "name": "LOW_SUB_UNIVERSE_SHARPE",
+          "result": "PASS",
+          "limit": 1.43,
+          "value": 1.89
+        },
+        {
+          "name": "IS_LADDER_SHARPE",
+          "result": "PASS",
+          "year": 2,
+          "startDate": "2024-01-02",
+          "endDate": "2022-01-03",
+          "limit": 2.02,
+          "value": 2.41
+        },
+        {
+          "name": "CLUSTER_TEST",
+          "result": "WARNING",
+          "limit": 1.58,
+          "value": 1.45
+        },
+        {
+          "name": "SELF_CORRELATION",
+          "result": "PASS",
+          "limit": 0.7,
+          "value": 0.6493
+        },
+        {
+          "name": "PROD_CORRELATION",
+          "result": "FAIL",
+          "limit": 0.7,
+          "value": 0.7165
+        },
+        {
+          "name": "SUPER_SUBMISSION",
+          "result": "PASS",
+          "limit": 1,
+          "value": 0
+        },
+        {
+          "name": "SELF_SUPER_ALPHA",
+          "result": "PASS"
+        },
+        {
+          "name": "OSMOSIS_ALLOCATION",
+          "result": "WARNING"
+        }
+      ]
+    },
+    "N1L103pg": {
+      "selection": {
+        "code": "(universe == \"TOP3000\") * (1 / (abs(turnover - 0.38) + 0.01))",
+        "description": "Select the ten TOP3000 signals closest to 38% turnover to test whether a distinct holding horizon diversifies the submitted low-turnover portfolio under STATISTICAL neutralization.",
+        "operatorCount": null
+      },
+      "combo": {
+        "code": "1",
+        "description": "Apply equal positive coefficients to the ten selected components each day so that the holding horizon can be evaluated without fitting portfolio weights.",
+        "operatorCount": null
+      },
+      "settings": {
+        "instrumentType": "EQUITY",
+        "region": "USA",
+        "universe": "TOP3000",
+        "delay": 1,
+        "decay": 0,
+        "neutralization": "STATISTICAL",
+        "truncation": 0.01,
+        "pasteurization": "ON",
+        "unitHandling": "VERIFY",
+        "nanHandling": "OFF",
+        "selectionHandling": "POSITIVE",
+        "selectionLimit": 10,
+        "maxTrade": "OFF",
+        "maxPosition": "OFF",
+        "language": "FASTEXPR",
+        "visualization": false,
+        "startDate": "2014-01-01",
+        "endDate": "2023-12-31",
+        "componentActivation": "IS",
+        "testPeriod": "P2Y",
+        "simulationMode": "FULL"
+      },
+      "is": {
+        "pnl": 5711820,
+        "bookSize": 20000000,
+        "longCount": 1571,
+        "shortCount": 1565,
+        "turnover": 0.4117,
+        "returns": 0.1155,
+        "drawdown": 0.0198,
+        "margin": 0.000561,
+        "sharpe": 3.8,
+        "fitness": 2.01,
+        "startDate": "2014-01-01",
+        "investabilityConstrained": {
+          "pnl": 4216790,
+          "bookSize": 20000000,
+          "longCount": 1570,
+          "shortCount": 1569,
+          "turnover": 0.2729,
+          "returns": 0.0853,
+          "drawdown": 0.0243,
+          "margin": 0.000625,
+          "fitness": 1.71,
+          "sharpe": 3.05
+        },
+        "checks": [
+          {
+            "name": "LOW_SHARPE",
+            "result": "PASS",
+            "limit": 1.58,
+            "value": 3.8
+          },
+          {
+            "name": "LOW_FITNESS",
+            "result": "PASS",
+            "limit": 1.0,
+            "value": 2.01
+          },
+          {
+            "name": "LOW_TURNOVER",
+            "result": "PASS",
+            "limit": 0.02,
+            "value": 0.4117
+          },
+          {
+            "name": "HIGH_TURNOVER",
+            "result": "FAIL",
+            "limit": 0.4,
+            "value": 0.4117
+          },
+          {
+            "name": "CONCENTRATED_WEIGHT",
+            "result": "PASS"
+          },
+          {
+            "name": "LOW_SUB_UNIVERSE_SHARPE",
+            "result": "PASS",
+            "limit": 1.65,
+            "value": 2.25
+          },
+          {
+            "name": "IS_LADDER_SHARPE",
+            "result": "PASS",
+            "year": 2,
+            "startDate": "2024-01-02",
+            "endDate": "2022-01-03",
+            "limit": 2.37,
+            "value": 3.28
+          },
+          {
+            "name": "CLUSTER_TEST",
+            "result": "PASS",
+            "limit": 1.58,
+            "value": 1.69
+          },
+          {
+            "name": "SELF_CORRELATION",
+            "result": "PENDING"
+          },
+          {
+            "name": "PROD_CORRELATION",
+            "result": "PENDING"
+          },
+          {
+            "name": "SUPER_SUBMISSION",
+            "result": "PENDING"
+          },
+          {
+            "name": "NON_SELF_SUPER_ALPHA",
+            "result": "PENDING"
+          },
+          {
+            "name": "OSMOSIS_ALLOCATION",
+            "result": "WARNING"
+          }
+        ]
+      },
+      "test": {
+        "pnl": 2054343,
+        "bookSize": 20000000,
+        "longCount": 1569,
+        "shortCount": 1590,
+        "turnover": 0.4108,
+        "returns": 0.1021,
+        "drawdown": 0.0196,
+        "margin": 0.000497,
+        "fitness": 1.62,
+        "sharpe": 3.25,
+        "startDate": "2021-12-31",
+        "investabilityConstrained": {
+          "pnl": 1441448,
+          "bookSize": 20000000,
+          "longCount": 1568,
+          "shortCount": 1595,
+          "turnover": 0.2701,
+          "returns": 0.0716,
+          "drawdown": 0.0243,
+          "margin": 0.00053,
+          "fitness": 1.32,
+          "sharpe": 2.56
+        }
+      },
+      "train": {
+        "pnl": 3646741,
+        "bookSize": 20000000,
+        "longCount": 1572,
+        "shortCount": 1547,
+        "turnover": 0.4123,
+        "returns": 0.1242,
+        "drawdown": 0.0198,
+        "margin": 0.000603,
+        "fitness": 2.29,
+        "sharpe": 4.18,
+        "startDate": "2014-01-01",
+        "investabilityConstrained": {
+          "pnl": 2775155,
+          "bookSize": 20000000,
+          "longCount": 1571,
+          "shortCount": 1552,
+          "turnover": 0.2749,
+          "returns": 0.0945,
+          "drawdown": 0.0241,
+          "margin": 0.000688,
+          "fitness": 1.98,
+          "sharpe": 3.38
+        }
+      },
+      "os": null,
+      "checks": [
+        {
+          "name": "LOW_SHARPE",
+          "result": "PASS",
+          "limit": 1.58,
+          "value": 3.8
+        },
+        {
+          "name": "LOW_FITNESS",
+          "result": "PASS",
+          "limit": 1.0,
+          "value": 2.01
+        },
+        {
+          "name": "LOW_TURNOVER",
+          "result": "PASS",
+          "limit": 0.02,
+          "value": 0.4117
+        },
+        {
+          "name": "HIGH_TURNOVER",
+          "result": "FAIL",
+          "limit": 0.4,
+          "value": 0.4117
+        },
+        {
+          "name": "CONCENTRATED_WEIGHT",
+          "result": "PASS"
+        },
+        {
+          "name": "LOW_SUB_UNIVERSE_SHARPE",
+          "result": "PASS",
+          "limit": 1.65,
+          "value": 2.25
+        },
+        {
+          "name": "IS_LADDER_SHARPE",
+          "result": "PASS",
+          "year": 2,
+          "startDate": "2024-01-02",
+          "endDate": "2022-01-03",
+          "limit": 2.37,
+          "value": 3.28
+        },
+        {
+          "name": "CLUSTER_TEST",
+          "result": "PASS",
+          "limit": 1.58,
+          "value": 1.69
+        },
+        {
+          "name": "SELF_CORRELATION",
+          "result": "PENDING"
+        },
+        {
+          "name": "PROD_CORRELATION",
+          "result": "PENDING"
+        },
+        {
+          "name": "SUPER_SUBMISSION",
+          "result": "PASS",
+          "limit": 1,
+          "value": 0
+        },
+        {
+          "name": "SELF_SUPER_ALPHA",
+          "result": "PASS"
+        },
+        {
+          "name": "OSMOSIS_ALLOCATION",
+          "result": "WARNING"
+        }
+      ]
+    },
+    "XgVgGaXx": {
+      "selection": {
+        "code": "(universe == \"TOP3000\") * (1 / (abs(turnover - 0.38) + 0.01))",
+        "description": "Select the ten TOP3000 signals closest to 38% turnover to test whether a distinct holding horizon diversifies the submitted low-turnover portfolio under REVERSION_AND_MOMENTUM neutralization.",
+        "operatorCount": null
+      },
+      "combo": {
+        "code": "1",
+        "description": "Apply equal positive coefficients to the ten selected components each day so that the holding horizon can be evaluated without fitting portfolio weights.",
+        "operatorCount": null
+      },
+      "settings": {
+        "instrumentType": "EQUITY",
+        "region": "USA",
+        "universe": "TOP3000",
+        "delay": 1,
+        "decay": 0,
+        "neutralization": "REVERSION_AND_MOMENTUM",
+        "truncation": 0.01,
+        "pasteurization": "ON",
+        "unitHandling": "VERIFY",
+        "nanHandling": "OFF",
+        "selectionHandling": "POSITIVE",
+        "selectionLimit": 10,
+        "maxTrade": "OFF",
+        "maxPosition": "OFF",
+        "language": "FASTEXPR",
+        "visualization": false,
+        "startDate": "2014-01-01",
+        "endDate": "2023-12-31",
+        "componentActivation": "IS",
+        "testPeriod": "P2Y",
+        "simulationMode": "FULL"
+      },
+      "is": {
+        "pnl": 5906049,
+        "bookSize": 20000000,
+        "longCount": 1558,
+        "shortCount": 1577,
+        "turnover": 0.424,
+        "returns": 0.1195,
+        "drawdown": 0.0206,
+        "margin": 0.000563,
+        "sharpe": 3.46,
+        "fitness": 1.84,
+        "startDate": "2014-01-01",
+        "investabilityConstrained": {
+          "pnl": 4767276,
+          "bookSize": 20000000,
+          "longCount": 1557,
+          "shortCount": 1582,
+          "turnover": 0.2765,
+          "returns": 0.0964,
+          "drawdown": 0.0245,
+          "margin": 0.000698,
+          "fitness": 1.75,
+          "sharpe": 2.96
+        },
+        "checks": [
+          {
+            "name": "LOW_SHARPE",
+            "result": "PASS",
+            "limit": 1.58,
+            "value": 3.46
+          },
+          {
+            "name": "LOW_FITNESS",
+            "result": "PASS",
+            "limit": 1.0,
+            "value": 1.84
+          },
+          {
+            "name": "LOW_TURNOVER",
+            "result": "PASS",
+            "limit": 0.02,
+            "value": 0.424
+          },
+          {
+            "name": "HIGH_TURNOVER",
+            "result": "FAIL",
+            "limit": 0.4,
+            "value": 0.424
+          },
+          {
+            "name": "CONCENTRATED_WEIGHT",
+            "result": "PASS"
+          },
+          {
+            "name": "LOW_SUB_UNIVERSE_SHARPE",
+            "result": "PASS",
+            "limit": 1.5,
+            "value": 2.01
+          },
+          {
+            "name": "IS_LADDER_SHARPE",
+            "result": "PASS",
+            "year": 2,
+            "startDate": "2024-01-02",
+            "endDate": "2022-01-03",
+            "limit": 2.37,
+            "value": 3.39
+          },
+          {
+            "name": "CLUSTER_TEST",
+            "result": "WARNING",
+            "limit": 1.58,
+            "value": 0.88
+          },
+          {
+            "name": "SELF_CORRELATION",
+            "result": "PENDING"
+          },
+          {
+            "name": "PROD_CORRELATION",
+            "result": "PENDING"
+          },
+          {
+            "name": "SUPER_SUBMISSION",
+            "result": "PENDING"
+          },
+          {
+            "name": "NON_SELF_SUPER_ALPHA",
+            "result": "PENDING"
+          },
+          {
+            "name": "OSMOSIS_ALLOCATION",
+            "result": "WARNING"
+          }
+        ]
+      },
+      "test": {
+        "pnl": 2401863,
+        "bookSize": 20000000,
+        "longCount": 1562,
+        "shortCount": 1597,
+        "turnover": 0.4241,
+        "returns": 0.1194,
+        "drawdown": 0.0206,
+        "margin": 0.000563,
+        "fitness": 1.8,
+        "sharpe": 3.39,
+        "startDate": "2021-12-31",
+        "investabilityConstrained": {
+          "pnl": 1708019,
+          "bookSize": 20000000,
+          "longCount": 1561,
+          "shortCount": 1602,
+          "turnover": 0.2738,
+          "returns": 0.0849,
+          "drawdown": 0.0245,
+          "margin": 0.00062,
+          "fitness": 1.44,
+          "sharpe": 2.59
+        }
+      },
+      "train": {
+        "pnl": 3507603,
+        "bookSize": 20000000,
+        "longCount": 1555,
+        "shortCount": 1564,
+        "turnover": 0.424,
+        "returns": 0.1195,
+        "drawdown": 0.0179,
+        "margin": 0.000564,
+        "fitness": 1.86,
+        "sharpe": 3.51,
+        "startDate": "2014-01-01",
+        "investabilityConstrained": {
+          "pnl": 3073750,
+          "bookSize": 20000000,
+          "longCount": 1555,
+          "shortCount": 1568,
+          "turnover": 0.2783,
+          "returns": 0.1047,
+          "drawdown": 0.0218,
+          "margin": 0.000752,
+          "fitness": 1.98,
+          "sharpe": 3.23
+        }
+      },
+      "os": null,
+      "checks": [
+        {
+          "name": "LOW_SHARPE",
+          "result": "PASS",
+          "limit": 1.58,
+          "value": 3.46
+        },
+        {
+          "name": "LOW_FITNESS",
+          "result": "PASS",
+          "limit": 1.0,
+          "value": 1.84
+        },
+        {
+          "name": "LOW_TURNOVER",
+          "result": "PASS",
+          "limit": 0.02,
+          "value": 0.424
+        },
+        {
+          "name": "HIGH_TURNOVER",
+          "result": "FAIL",
+          "limit": 0.4,
+          "value": 0.424
+        },
+        {
+          "name": "CONCENTRATED_WEIGHT",
+          "result": "PASS"
+        },
+        {
+          "name": "LOW_SUB_UNIVERSE_SHARPE",
+          "result": "PASS",
+          "limit": 1.5,
+          "value": 2.01
+        },
+        {
+          "name": "IS_LADDER_SHARPE",
+          "result": "PASS",
+          "year": 2,
+          "startDate": "2024-01-02",
+          "endDate": "2022-01-03",
+          "limit": 2.37,
+          "value": 3.39
+        },
+        {
+          "name": "CLUSTER_TEST",
+          "result": "WARNING",
+          "limit": 1.58,
+          "value": 0.88
+        },
+        {
+          "name": "SELF_CORRELATION",
+          "result": "PENDING"
+        },
+        {
+          "name": "PROD_CORRELATION",
+          "result": "PENDING"
+        },
+        {
+          "name": "SUPER_SUBMISSION",
+          "result": "PASS",
+          "limit": 1,
+          "value": 0
+        },
+        {
+          "name": "SELF_SUPER_ALPHA",
+          "result": "PASS"
+        },
+        {
+          "name": "OSMOSIS_ALLOCATION",
+          "result": "WARNING"
+        }
+      ]
+    },
+    "QPWxe2j5": {
+      "selection": {
+        "code": "(universe == \"TOP3000\") * (1 / (abs(turnover - 0.25) + 0.01))",
+        "description": "Select the ten eligible TOP3000 signals nearest 25% turnover. Test whether a different holding horizon from the existing low-turnover portfolio provides complementary returns after STATISTICAL neutralization.",
+        "operatorCount": null
+      },
+      "combo": {
+        "code": "1",
+        "description": "Assign each selected signal a constant coefficient of one throughout the test so the portfolio can be evaluated without fitting weights to historical returns.",
+        "operatorCount": null
+      },
+      "settings": {
+        "instrumentType": "EQUITY",
+        "region": "USA",
+        "universe": "TOP3000",
+        "delay": 1,
+        "decay": 0,
+        "neutralization": "STATISTICAL",
+        "truncation": 0.01,
+        "pasteurization": "ON",
+        "unitHandling": "VERIFY",
+        "nanHandling": "OFF",
+        "selectionHandling": "POSITIVE",
+        "selectionLimit": 10,
+        "maxTrade": "OFF",
+        "maxPosition": "OFF",
+        "language": "FASTEXPR",
+        "visualization": false,
+        "startDate": "2014-01-01",
+        "endDate": "2023-12-31",
+        "componentActivation": "IS",
+        "testPeriod": "P2Y",
+        "simulationMode": "FULL"
+      },
+      "is": {
+        "pnl": 4827072,
+        "bookSize": 20000000,
+        "longCount": 1561,
+        "shortCount": 1574,
+        "turnover": 0.2798,
+        "returns": 0.0976,
+        "drawdown": 0.0208,
+        "margin": 0.000698,
+        "sharpe": 3.5,
+        "fitness": 2.07,
+        "startDate": "2014-01-01",
+        "investabilityConstrained": {
+          "pnl": 4013754,
+          "bookSize": 20000000,
+          "longCount": 1553,
+          "shortCount": 1586,
+          "turnover": 0.2133,
+          "returns": 0.0812,
+          "drawdown": 0.0195,
+          "margin": 0.000761,
+          "fitness": 1.89,
+          "sharpe": 3.07
+        },
+        "checks": [
+          {
+            "name": "LOW_SHARPE",
+            "result": "PASS",
+            "limit": 1.58,
+            "value": 3.5
+          },
+          {
+            "name": "LOW_FITNESS",
+            "result": "PASS",
+            "limit": 1.0,
+            "value": 2.07
+          },
+          {
+            "name": "LOW_TURNOVER",
+            "result": "PASS",
+            "limit": 0.02,
+            "value": 0.2798
+          },
+          {
+            "name": "HIGH_TURNOVER",
+            "result": "PASS",
+            "limit": 0.4,
+            "value": 0.2798
+          },
+          {
+            "name": "CONCENTRATED_WEIGHT",
+            "result": "PASS"
+          },
+          {
+            "name": "LOW_SUB_UNIVERSE_SHARPE",
+            "result": "PASS",
+            "limit": 1.52,
+            "value": 1.87
+          },
+          {
+            "name": "IS_LADDER_SHARPE",
+            "result": "PASS",
+            "year": 2,
+            "startDate": "2024-01-02",
+            "endDate": "2022-01-03",
+            "limit": 2.02,
+            "value": 3.33
+          },
+          {
+            "name": "CLUSTER_TEST",
+            "result": "WARNING",
+            "limit": 1.58,
+            "value": 1.53
+          },
+          {
+            "name": "SELF_CORRELATION",
+            "result": "PENDING"
+          },
+          {
+            "name": "PROD_CORRELATION",
+            "result": "PENDING"
+          },
+          {
+            "name": "SUPER_SUBMISSION",
+            "result": "PENDING"
+          },
+          {
+            "name": "NON_SELF_SUPER_ALPHA",
+            "result": "PENDING"
+          },
+          {
+            "name": "OSMOSIS_ALLOCATION",
+            "result": "WARNING"
+          }
+        ]
+      },
+      "test": {
+        "pnl": 1843469,
+        "bookSize": 20000000,
+        "longCount": 1571,
+        "shortCount": 1588,
+        "turnover": 0.2788,
+        "returns": 0.0916,
+        "drawdown": 0.014,
+        "margin": 0.000657,
+        "fitness": 1.9,
+        "sharpe": 3.32,
+        "startDate": "2021-12-31",
+        "investabilityConstrained": {
+          "pnl": 1514102,
+          "bookSize": 20000000,
+          "longCount": 1561,
+          "shortCount": 1602,
+          "turnover": 0.2101,
+          "returns": 0.0753,
+          "drawdown": 0.0136,
+          "margin": 0.000716,
+          "fitness": 1.76,
+          "sharpe": 2.94
+        }
+      },
+      "train": {
+        "pnl": 2981933,
+        "bookSize": 20000000,
+        "longCount": 1554,
+        "shortCount": 1565,
+        "turnover": 0.2805,
+        "returns": 0.1016,
+        "drawdown": 0.0208,
+        "margin": 0.000724,
+        "fitness": 2.18,
+        "sharpe": 3.62,
+        "startDate": "2014-01-01",
+        "investabilityConstrained": {
+          "pnl": 2501757,
+          "bookSize": 20000000,
+          "longCount": 1549,
+          "shortCount": 1574,
+          "turnover": 0.2155,
+          "returns": 0.0852,
+          "drawdown": 0.0195,
+          "margin": 0.000791,
+          "fitness": 1.99,
+          "sharpe": 3.16
+        }
+      },
+      "os": null,
+      "checks": [
+        {
+          "name": "LOW_SHARPE",
+          "result": "PASS",
+          "limit": 1.58,
+          "value": 3.5
+        },
+        {
+          "name": "LOW_FITNESS",
+          "result": "PASS",
+          "limit": 1.0,
+          "value": 2.07
+        },
+        {
+          "name": "LOW_TURNOVER",
+          "result": "PASS",
+          "limit": 0.02,
+          "value": 0.2798
+        },
+        {
+          "name": "HIGH_TURNOVER",
+          "result": "PASS",
+          "limit": 0.4,
+          "value": 0.2798
+        },
+        {
+          "name": "CONCENTRATED_WEIGHT",
+          "result": "PASS"
+        },
+        {
+          "name": "LOW_SUB_UNIVERSE_SHARPE",
+          "result": "PASS",
+          "limit": 1.52,
+          "value": 1.87
+        },
+        {
+          "name": "IS_LADDER_SHARPE",
+          "result": "PASS",
+          "year": 2,
+          "startDate": "2024-01-02",
+          "endDate": "2022-01-03",
+          "limit": 2.02,
+          "value": 3.33
+        },
+        {
+          "name": "CLUSTER_TEST",
+          "result": "WARNING",
+          "limit": 1.58,
+          "value": 1.53
+        },
+        {
+          "name": "SELF_CORRELATION",
+          "result": "FAIL",
+          "limit": 0.7,
+          "value": 0.7179
+        },
+        {
+          "name": "PROD_CORRELATION",
+          "result": "PENDING",
+          "limit": 0.7
+        },
+        {
+          "name": "SUPER_SUBMISSION",
+          "result": "PASS",
+          "limit": 1,
+          "value": 0
+        },
+        {
+          "name": "SELF_SUPER_ALPHA",
+          "result": "PASS"
+        },
+        {
+          "name": "OSMOSIS_ALLOCATION",
+          "result": "WARNING"
+        }
+      ]
+    },
+    "WjYoK9Mo": {
+      "selection": {
+        "code": "(universe == \"TOP3000\") && ((abs(turnover - 0.1376) < 0.00004 && operator_count == 15) || (abs(turnover - 0.0590) < 0.00004 && operator_count == 9) || (abs(turnover - 0.1431) < 0.00004 && operator_count == 46) || (abs(turnover - 0.1383) < 0.00004 && operator_count == 29) || (abs(turnover - 0.1118) < 0.00004 && operator_count == 31) || (abs(turnover - 0.1363) < 0.00004 && operator_count == 44) || (abs(turnover - 0.1682) < 0.00004 && operator_count == 49) || (abs(turnover - 0.1569) < 0.00004 && operator_count == 40) || (abs(turnover - 0.1976) < 0.00004 && operator_count == 44) || (abs(turnover - 0.2125) < 0.00004 && operator_count == 63))",
+        "description": "Identify the ten TOP3000 components by their paired turnover and operator-count conditions to evaluate the roster in the more liquid TOP1000 trading universe.",
+        "operatorCount": null
+      },
+      "combo": {
+        "code": "1",
+        "description": "Assign an equal positive coefficient to each selected component every day and measure the combined return after CROWDING neutralization in TOP1000.",
+        "operatorCount": null
+      },
+      "settings": {
+        "instrumentType": "EQUITY",
+        "region": "USA",
+        "universe": "TOP1000",
+        "delay": 1,
+        "decay": 0,
+        "neutralization": "CROWDING",
+        "truncation": 0.01,
+        "pasteurization": "ON",
+        "unitHandling": "VERIFY",
+        "nanHandling": "OFF",
+        "selectionHandling": "POSITIVE",
+        "selectionLimit": 10,
+        "maxTrade": "OFF",
+        "maxPosition": "OFF",
+        "language": "FASTEXPR",
+        "visualization": false,
+        "startDate": "2014-01-01",
+        "endDate": "2023-12-31",
+        "componentActivation": "IS",
+        "testPeriod": "P2Y",
+        "simulationMode": "FULL"
+      },
+      "is": {
+        "pnl": 4378349,
+        "bookSize": 20000000,
+        "longCount": 513,
+        "shortCount": 523,
+        "turnover": 0.1652,
+        "returns": 0.0886,
+        "drawdown": 0.0246,
+        "margin": 0.001072,
+        "sharpe": 2.3,
+        "fitness": 1.68,
+        "startDate": "2014-01-01",
+        "investabilityConstrained": {
+          "pnl": 4197030,
+          "bookSize": 20000000,
+          "longCount": 514,
+          "shortCount": 524,
+          "turnover": 0.1588,
+          "returns": 0.0849,
+          "drawdown": 0.0258,
+          "margin": 0.001069,
+          "fitness": 1.63,
+          "sharpe": 2.23
+        },
+        "checks": [
+          {
+            "name": "LOW_SHARPE",
+            "result": "PASS",
+            "limit": 1.58,
+            "value": 2.3
+          },
+          {
+            "name": "LOW_FITNESS",
+            "result": "PASS",
+            "limit": 1.0,
+            "value": 1.68
+          },
+          {
+            "name": "LOW_TURNOVER",
+            "result": "PASS",
+            "limit": 0.02,
+            "value": 0.1652
+          },
+          {
+            "name": "HIGH_TURNOVER",
+            "result": "PASS",
+            "limit": 0.4,
+            "value": 0.1652
+          },
+          {
+            "name": "CONCENTRATED_WEIGHT",
+            "result": "PASS"
+          },
+          {
+            "name": "LOW_SUB_UNIVERSE_SHARPE",
+            "result": "FAIL",
+            "limit": 1.22,
+            "value": 1.11
+          },
+          {
+            "name": "IS_LADDER_SHARPE",
+            "result": "PASS",
+            "year": 2,
+            "startDate": "2024-01-02",
+            "endDate": "2022-01-03",
+            "limit": 2.02,
+            "value": 2.4
+          },
+          {
+            "name": "CLUSTER_TEST",
+            "result": "WARNING",
+            "limit": 1.58,
+            "value": 0.87
+          },
+          {
+            "name": "SELF_CORRELATION",
+            "result": "PENDING"
+          },
+          {
+            "name": "PROD_CORRELATION",
+            "result": "PENDING"
+          },
+          {
+            "name": "SUPER_SUBMISSION",
+            "result": "PENDING"
+          },
+          {
+            "name": "NON_SELF_SUPER_ALPHA",
+            "result": "PENDING"
+          },
+          {
+            "name": "OSMOSIS_ALLOCATION",
+            "result": "WARNING"
+          }
+        ]
+      },
+      "test": {
+        "pnl": 2036078,
+        "bookSize": 20000000,
+        "longCount": 514,
+        "shortCount": 528,
+        "turnover": 0.1606,
+        "returns": 0.1012,
+        "drawdown": 0.0246,
+        "margin": 0.00126,
+        "fitness": 1.91,
+        "sharpe": 2.41,
+        "startDate": "2021-12-31",
+        "investabilityConstrained": {
+          "pnl": 1885135,
+          "bookSize": 20000000,
+          "longCount": 515,
+          "shortCount": 529,
+          "turnover": 0.1554,
+          "returns": 0.0937,
+          "drawdown": 0.0258,
+          "margin": 0.001206,
+          "fitness": 1.74,
+          "sharpe": 2.24
+        }
+      },
+      "train": {
+        "pnl": 2347730,
+        "bookSize": 20000000,
+        "longCount": 512,
+        "shortCount": 520,
+        "turnover": 0.1683,
+        "returns": 0.08,
+        "drawdown": 0.0183,
+        "margin": 0.00095,
+        "fitness": 1.54,
+        "sharpe": 2.23,
+        "startDate": "2014-01-01",
+        "investabilityConstrained": {
+          "pnl": 2315317,
+          "bookSize": 20000000,
+          "longCount": 514,
+          "shortCount": 520,
+          "turnover": 0.1612,
+          "returns": 0.0789,
+          "drawdown": 0.019,
+          "margin": 0.000979,
+          "fitness": 1.56,
+          "sharpe": 2.23
+        }
+      },
+      "os": null,
+      "checks": [
+        {
+          "name": "LOW_SHARPE",
+          "result": "PASS",
+          "limit": 1.58,
+          "value": 2.3
+        },
+        {
+          "name": "LOW_FITNESS",
+          "result": "PASS",
+          "limit": 1.0,
+          "value": 1.68
+        },
+        {
+          "name": "LOW_TURNOVER",
+          "result": "PASS",
+          "limit": 0.02,
+          "value": 0.1652
+        },
+        {
+          "name": "HIGH_TURNOVER",
+          "result": "PASS",
+          "limit": 0.4,
+          "value": 0.1652
+        },
+        {
+          "name": "CONCENTRATED_WEIGHT",
+          "result": "PASS"
+        },
+        {
+          "name": "LOW_SUB_UNIVERSE_SHARPE",
+          "result": "FAIL",
+          "limit": 1.22,
+          "value": 1.11
+        },
+        {
+          "name": "IS_LADDER_SHARPE",
+          "result": "PASS",
+          "year": 2,
+          "startDate": "2024-01-02",
+          "endDate": "2022-01-03",
+          "limit": 2.02,
+          "value": 2.4
+        },
+        {
+          "name": "CLUSTER_TEST",
+          "result": "WARNING",
+          "limit": 1.58,
+          "value": 0.87
+        },
+        {
+          "name": "SELF_CORRELATION",
+          "result": "PENDING"
+        },
+        {
+          "name": "PROD_CORRELATION",
+          "result": "PENDING"
+        },
+        {
+          "name": "SUPER_SUBMISSION",
+          "result": "PASS",
+          "limit": 1,
+          "value": 0
+        },
+        {
+          "name": "SELF_SUPER_ALPHA",
+          "result": "PASS"
+        },
+        {
+          "name": "OSMOSIS_ALLOCATION",
+          "result": "WARNING"
+        }
+      ]
+    },
+    "GrQKpj5J": {
+      "selection": {
+        "code": "(universe == \"TOP3000\") && ((abs(turnover - 0.0434) < 0.00004 && operator_count == 9) || (abs(turnover - 0.1410) < 0.00004 && operator_count == 9) || (abs(turnover - 0.0581) < 0.00004 && operator_count == 12) || (abs(turnover - 0.1435) < 0.00004 && operator_count == 9) || (abs(turnover - 0.1145) < 0.00004 && operator_count == 54) || (abs(turnover - 0.1973) < 0.00004 && operator_count == 40) || (abs(turnover - 0.1604) < 0.00004 && operator_count == 37) || (abs(turnover - 0.1174) < 0.00004 && operator_count == 43) || (abs(turnover - 0.1727) < 0.00004 && operator_count == 37) || (abs(turnover - 0.2342) < 0.00004 && operator_count == 36))",
+        "description": "Select the 10 active regular signals matched by the stored universe, turnover and operator-count criteria to combine complementary component exposures.",
+        "operatorCount": null
+      },
+      "combo": {
+        "code": "1",
+        "description": "Assign an equal coefficient of one to each selected signal and apply SUBINDUSTRY neutralization in the TOP3000 simulation universe.",
+        "operatorCount": null
+      },
+      "settings": {
+        "instrumentType": "EQUITY",
+        "region": "USA",
+        "universe": "TOP3000",
+        "delay": 1,
+        "decay": 0,
+        "neutralization": "SUBINDUSTRY",
+        "truncation": 0.01,
+        "pasteurization": "ON",
+        "unitHandling": "VERIFY",
+        "nanHandling": "OFF",
+        "selectionHandling": "POSITIVE",
+        "selectionLimit": 10,
+        "maxTrade": "OFF",
+        "maxPosition": "OFF",
+        "language": "FASTEXPR",
+        "visualization": false,
+        "startDate": "2014-01-01",
+        "endDate": "2023-12-31",
+        "componentActivation": "IS",
+        "testPeriod": "P2Y",
+        "simulationMode": "FULL"
+      },
+      "is": {
+        "pnl": 6630397,
+        "bookSize": 20000000,
+        "longCount": 1515,
+        "shortCount": 1532,
+        "turnover": 0.1634,
+        "returns": 0.1341,
+        "drawdown": 0.0315,
+        "margin": 0.001642,
+        "sharpe": 3.05,
+        "fitness": 2.76,
+        "startDate": "2014-01-01",
+        "investabilityConstrained": {
+          "pnl": 6015790,
+          "bookSize": 20000000,
+          "longCount": 1522,
+          "shortCount": 1594,
+          "turnover": 0.1323,
+          "returns": 0.1217,
+          "drawdown": 0.0309,
+          "margin": 0.00184,
+          "fitness": 2.71,
+          "sharpe": 2.83
+        },
+        "riskNeutralized": {
+          "pnl": 2745646,
+          "bookSize": 20000000,
+          "longCount": 1515,
+          "shortCount": 1532,
+          "turnover": 0.1634,
+          "returns": 0.0555,
+          "drawdown": 0.0193,
+          "margin": 0.00068,
+          "fitness": 1.64,
+          "sharpe": 2.81
+        },
+        "checks": [
+          {
+            "name": "LOW_SHARPE",
+            "result": "PASS",
+            "limit": 1.58,
+            "value": 3.05
+          },
+          {
+            "name": "LOW_FITNESS",
+            "result": "PASS",
+            "limit": 1.0,
+            "value": 2.76
+          },
+          {
+            "name": "LOW_TURNOVER",
+            "result": "PASS",
+            "limit": 0.02,
+            "value": 0.1634
+          },
+          {
+            "name": "HIGH_TURNOVER",
+            "result": "PASS",
+            "limit": 0.4,
+            "value": 0.1634
+          },
+          {
+            "name": "CONCENTRATED_WEIGHT",
+            "result": "PASS"
+          },
+          {
+            "name": "LOW_SUB_UNIVERSE_SHARPE",
+            "result": "PASS",
+            "limit": 1.32,
+            "value": 2.79
+          },
+          {
+            "name": "IS_LADDER_SHARPE",
+            "result": "PASS",
+            "year": 2,
+            "startDate": "2024-01-02",
+            "endDate": "2022-01-03",
+            "limit": 2.02,
+            "value": 2.96
+          },
+          {
+            "name": "CLUSTER_TEST",
+            "result": "PASS",
+            "limit": 1.58,
+            "value": 2.55
+          },
+          {
+            "name": "SELF_CORRELATION",
+            "result": "PENDING"
+          },
+          {
+            "name": "PROD_CORRELATION",
+            "result": "PENDING"
+          },
+          {
+            "name": "SUPER_SUBMISSION",
+            "result": "PENDING"
+          },
+          {
+            "name": "NON_SELF_SUPER_ALPHA",
+            "result": "PENDING"
+          },
+          {
+            "name": "OSMOSIS_ALLOCATION",
+            "result": "WARNING"
+          }
+        ]
+      },
+      "test": {
+        "pnl": 3129603,
+        "bookSize": 20000000,
+        "longCount": 1542,
+        "shortCount": 1539,
+        "turnover": 0.1602,
+        "returns": 0.1555,
+        "drawdown": 0.0315,
+        "margin": 0.001942,
+        "fitness": 2.93,
+        "sharpe": 2.97,
+        "startDate": "2021-12-31",
+        "investabilityConstrained": {
+          "pnl": 2711647,
+          "bookSize": 20000000,
+          "longCount": 1543,
+          "shortCount": 1604,
+          "turnover": 0.1283,
+          "returns": 0.1348,
+          "drawdown": 0.0309,
+          "margin": 0.002102,
+          "fitness": 2.72,
+          "sharpe": 2.65
+        },
+        "riskNeutralized": {
+          "pnl": 1284620,
+          "bookSize": 20000000,
+          "longCount": 1542,
+          "shortCount": 1539,
+          "turnover": 0.1602,
+          "returns": 0.0638,
+          "drawdown": 0.0107,
+          "margin": 0.000797,
+          "fitness": 2.03,
+          "sharpe": 3.21
+        }
+      },
+      "train": {
+        "pnl": 3514702,
+        "bookSize": 20000000,
+        "longCount": 1496,
+        "shortCount": 1527,
+        "turnover": 0.1656,
+        "returns": 0.1197,
+        "drawdown": 0.0237,
+        "margin": 0.001446,
+        "fitness": 2.74,
+        "sharpe": 3.22,
+        "startDate": "2014-01-01",
+        "investabilityConstrained": {
+          "pnl": 3318375,
+          "bookSize": 20000000,
+          "longCount": 1507,
+          "shortCount": 1587,
+          "turnover": 0.135,
+          "returns": 0.113,
+          "drawdown": 0.0224,
+          "margin": 0.001674,
+          "fitness": 2.83,
+          "sharpe": 3.09
+        },
+        "riskNeutralized": {
+          "pnl": 1468991,
+          "bookSize": 20000000,
+          "longCount": 1496,
+          "shortCount": 1527,
+          "turnover": 0.1656,
+          "returns": 0.05,
+          "drawdown": 0.0193,
+          "margin": 0.000604,
+          "fitness": 1.4,
+          "sharpe": 2.54
+        }
+      },
+      "os": null,
+      "checks": [
+        {
+          "name": "LOW_SHARPE",
+          "result": "PASS",
+          "limit": 1.58,
+          "value": 3.05
+        },
+        {
+          "name": "LOW_FITNESS",
+          "result": "PASS",
+          "limit": 1.0,
+          "value": 2.76
+        },
+        {
+          "name": "LOW_TURNOVER",
+          "result": "PASS",
+          "limit": 0.02,
+          "value": 0.1634
+        },
+        {
+          "name": "HIGH_TURNOVER",
+          "result": "PASS",
+          "limit": 0.4,
+          "value": 0.1634
+        },
+        {
+          "name": "CONCENTRATED_WEIGHT",
+          "result": "PASS"
+        },
+        {
+          "name": "LOW_SUB_UNIVERSE_SHARPE",
+          "result": "PASS",
+          "limit": 1.32,
+          "value": 2.79
+        },
+        {
+          "name": "IS_LADDER_SHARPE",
+          "result": "PASS",
+          "year": 2,
+          "startDate": "2024-01-02",
+          "endDate": "2022-01-03",
+          "limit": 2.02,
+          "value": 2.96
+        },
+        {
+          "name": "CLUSTER_TEST",
+          "result": "PASS",
+          "limit": 1.58,
+          "value": 2.55
+        },
+        {
+          "name": "SELF_CORRELATION",
+          "result": "FAIL",
+          "limit": 0.7,
+          "value": 0.8261
+        },
+        {
+          "name": "PROD_CORRELATION",
+          "result": "PENDING",
+          "limit": 0.7
+        },
+        {
+          "name": "SUPER_SUBMISSION",
+          "result": "PASS",
+          "limit": 1,
+          "value": 0
+        },
+        {
+          "name": "SELF_SUPER_ALPHA",
+          "result": "PASS"
+        },
+        {
+          "name": "OSMOSIS_ALLOCATION",
+          "result": "WARNING"
+        }
+      ]
+    }
+  },
+  "initial_account": [
+    {
+      "id": "N1L1wgpg",
+      "type": "SUPER",
+      "status": "UNSUBMITTED",
+      "dateSubmitted": null
+    },
+    {
+      "id": "wp3pmwGQ",
+      "type": "SUPER",
+      "status": "UNSUBMITTED",
+      "dateSubmitted": null
+    },
+    {
+      "id": "npmpJpOd",
+      "type": "SUPER",
+      "status": "ACTIVE",
+      "dateSubmitted": "2026-12-04T20:10:36-05:00"
+    },
+    {
+      "id": "vRZR873r",
+      "type": "SUPER",
+      "status": "UNSUBMITTED",
+      "dateSubmitted": null
+    },
+    {
+      "id": "XgVgGO7l",
+      "type": "SUPER",
+      "status": "UNSUBMITTED",
+      "dateSubmitted": null
+    },
+    {
+      "id": "N1L103pg",
+      "type": "SUPER",
+      "status": "UNSUBMITTED",
+      "dateSubmitted": null
+    },
+    {
+      "id": "XgVgGaXx",
+      "type": "SUPER",
+      "status": "UNSUBMITTED",
+      "dateSubmitted": null
+    },
+    {
+      "id": "QPWxe2j5",
+      "type": "SUPER",
+      "status": "UNSUBMITTED",
+      "dateSubmitted": null
+    },
+    {
+      "id": "MPgvnbZr",
+      "type": "SUPER",
+      "status": "ACTIVE",
+      "dateSubmitted": "2026-12-03T20:06:21-05:00"
+    },
+    {
+      "id": "WjYoK9Mo",
+      "type": "SUPER",
+      "status": "UNSUBMITTED",
+      "dateSubmitted": null
+    },
+    {
+      "id": "GrQKpj5J",
+      "type": "SUPER",
+      "status": "UNSUBMITTED",
+      "dateSubmitted": null
+    },
+    {
+      "id": "zqA21ZQG",
+      "type": "SUPER",
+      "status": "ACTIVE",
+      "dateSubmitted": "2026-12-02T03:05:33-05:00"
+    },
+    {
+      "id": "mLK0RQaW",
+      "type": "SUPER",
+      "status": "UNSUBMITTED",
+      "dateSubmitted": null
+    },
+    {
+      "id": "d593VO8Y",
+      "type": "SUPER",
+      "status": "UNSUBMITTED",
+      "dateSubmitted": null
+    },
+    {
+      "id": "wpN2moVd",
+      "type": "SUPER",
+      "status": "UNSUBMITTED",
+      "dateSubmitted": null
+    },
+    {
+      "id": "YPlEPo1o",
+      "type": "SUPER",
+      "status": "UNSUBMITTED",
+      "dateSubmitted": null
+    },
+    {
+      "id": "78G3eL8Q",
+      "type": "SUPER",
+      "status": "UNSUBMITTED",
+      "dateSubmitted": null
+    },
+    {
+      "id": "58Gr2OzX",
+      "type": "SUPER",
+      "status": "UNSUBMITTED",
+      "dateSubmitted": null
+    },
+    {
+      "id": "0mGxa0Ap",
+      "type": "SUPER",
+      "status": "UNSUBMITTED",
+      "dateSubmitted": null
+    }
+  ],
+  "last_account_check": [
+    {
+      "type": "SUPER",
+      "id": "N1L1wgpg",
+      "dateSubmitted": "2026-12-05T20:02:55-05:00",
+      "status": "ACTIVE"
+    },
+    {
+      "type": "SUPER",
+      "id": "wp3pmwGQ",
+      "dateSubmitted": null,
+      "status": "UNSUBMITTED"
+    },
+    {
+      "type": "SUPER",
+      "id": "npmpJpOd",
+      "dateSubmitted": "2026-12-04T20:10:36-05:00",
+      "status": "ACTIVE"
+    },
+    {
+      "type": "SUPER",
+      "id": "vRZR873r",
+      "dateSubmitted": null,
+      "status": "UNSUBMITTED"
+    },
+    {
+      "type": "SUPER",
+      "id": "XgVgGO7l",
+      "dateSubmitted": null,
+      "status": "UNSUBMITTED"
+    },
+    {
+      "type": "SUPER",
+      "id": "N1L103pg",
+      "dateSubmitted": null,
+      "status": "UNSUBMITTED"
+    },
+    {
+      "type": "SUPER",
+      "id": "XgVgGaXx",
+      "dateSubmitted": null,
+      "status": "UNSUBMITTED"
+    },
+    {
+      "type": "SUPER",
+      "id": "QPWxe2j5",
+      "dateSubmitted": null,
+      "status": "UNSUBMITTED"
+    },
+    {
+      "type": "SUPER",
+      "id": "MPgvnbZr",
+      "dateSubmitted": "2026-12-03T20:06:21-05:00",
+      "status": "ACTIVE"
+    },
+    {
+      "type": "SUPER",
+      "id": "WjYoK9Mo",
+      "dateSubmitted": null,
+      "status": "UNSUBMITTED"
+    },
+    {
+      "type": "SUPER",
+      "id": "GrQKpj5J",
+      "dateSubmitted": null,
+      "status": "UNSUBMITTED"
+    },
+    {
+      "type": "SUPER",
+      "id": "zqA21ZQG",
+      "dateSubmitted": "2026-12-02T03:05:33-05:00",
+      "status": "ACTIVE"
+    },
+    {
+      "type": "SUPER",
+      "id": "mLK0RQaW",
+      "dateSubmitted": null,
+      "status": "UNSUBMITTED"
+    },
+    {
+      "type": "SUPER",
+      "id": "d593VO8Y",
+      "dateSubmitted": null,
+      "status": "UNSUBMITTED"
+    },
+    {
+      "type": "SUPER",
+      "id": "wpN2moVd",
+      "dateSubmitted": null,
+      "status": "UNSUBMITTED"
+    },
+    {
+      "type": "SUPER",
+      "id": "YPlEPo1o",
+      "dateSubmitted": null,
+      "status": "UNSUBMITTED"
+    },
+    {
+      "type": "SUPER",
+      "id": "78G3eL8Q",
+      "dateSubmitted": null,
+      "status": "UNSUBMITTED"
+    },
+    {
+      "type": "SUPER",
+      "id": "58Gr2OzX",
+      "dateSubmitted": null,
+      "status": "UNSUBMITTED"
+    },
+    {
+      "type": "SUPER",
+      "id": "0mGxa0Ap",
+      "dateSubmitted": null,
+      "status": "UNSUBMITTED"
+    }
+  ],
+  "component_ids": [
+    "pwvAaGRb",
+    "qMEq25kj",
+    "MPYMWLP9",
+    "P0oQWgzw",
+    "P0oaY0KL",
+    "RREQzm6j",
+    "KPJbYYdj",
+    "JjeQMpqE",
+    "A1xZmzYX",
+    "0mPJ7Rg2"
+  ],
+  "selection": {
+    "code": "(universe == \"TOP3000\") && ((abs(turnover - 0.0590) < 0.00004 && operator_count == 9) || (abs(turnover - 0.1048) < 0.00004 && operator_count == 40) || (abs(turnover - 0.1247) < 0.00004 && operator_count == 46) || (abs(turnover - 0.1700) < 0.00004 && operator_count == 56) || (abs(turnover - 0.0988) < 0.00004 && operator_count == 49) || (abs(turnover - 0.1470) < 0.00004 && operator_count == 46) || (abs(turnover - 0.0457) < 0.00004 && operator_count == 9) || (abs(turnover - 0.2205) < 0.00004 && operator_count == 36) || (abs(turnover - 0.1459) < 0.00004 && operator_count == 57) || (abs(turnover - 0.1509) < 0.00004 && operator_count == 37))",
+    "description": "Select ten eligible regular signals with training Sharpe above one, ranked by their worst absolute daily PnL correlation with the two active SuperAlphas and two portfolios that failed production correlation over matched pre-2022 dates. Test whether equal weighting retains distinct returns.",
+    "operatorCount": null
+  },
+  "combo": {
+    "code": "1",
+    "description": "Apply a constant equal coefficient to each selected component each day to test diversification without estimating portfolio weights.",
+    "operatorCount": null
+  },
+  "metrics": {
+    "is": {
+      "pnl": 3309842,
+      "bookSize": 20000000,
+      "longCount": 1585,
+      "shortCount": 1550,
+      "turnover": 0.1332,
+      "returns": 0.0669,
+      "drawdown": 0.0156,
+      "margin": 0.001005,
+      "sharpe": 3.14,
+      "fitness": 2.23,
+      "startDate": "2014-01-01",
+      "investabilityConstrained": {
+        "pnl": 2893572,
+        "bookSize": 20000000,
+        "longCount": 1580,
+        "shortCount": 1559,
+        "turnover": 0.112,
+        "returns": 0.0585,
+        "drawdown": 0.0195,
+        "margin": 0.001045,
+        "fitness": 1.89,
+        "sharpe": 2.77
+      },
+      "checks": [
+        {
+          "name": "LOW_SHARPE",
+          "result": "PASS",
+          "limit": 1.58,
+          "value": 3.14
+        },
+        {
+          "name": "LOW_FITNESS",
+          "result": "PASS",
+          "limit": 1.0,
+          "value": 2.23
+        },
+        {
+          "name": "LOW_TURNOVER",
+          "result": "PASS",
+          "limit": 0.02,
+          "value": 0.1332
+        },
+        {
+          "name": "HIGH_TURNOVER",
+          "result": "PASS",
+          "limit": 0.4,
+          "value": 0.1332
+        },
+        {
+          "name": "CONCENTRATED_WEIGHT",
+          "result": "PASS"
+        },
+        {
+          "name": "LOW_SUB_UNIVERSE_SHARPE",
+          "result": "PASS",
+          "limit": 1.36,
+          "value": 1.49
+        },
+        {
+          "name": "IS_LADDER_SHARPE",
+          "result": "PASS",
+          "year": 2,
+          "startDate": "2024-01-02",
+          "endDate": "2022-01-03",
+          "limit": 2.02,
+          "value": 2.72
+        },
+        {
+          "name": "CLUSTER_TEST",
+          "result": "WARNING",
+          "limit": 1.58,
+          "value": 0.67
+        },
+        {
+          "name": "SELF_CORRELATION",
+          "result": "PENDING"
+        },
+        {
+          "name": "PROD_CORRELATION",
+          "result": "PENDING"
+        },
+        {
+          "name": "SUPER_SUBMISSION",
+          "result": "PENDING"
+        },
+        {
+          "name": "NON_SELF_SUPER_ALPHA",
+          "result": "PENDING"
+        },
+        {
+          "name": "OSMOSIS_ALLOCATION",
+          "result": "WARNING"
+        }
+      ]
+    },
+    "test": {
+      "pnl": 1198890,
+      "bookSize": 20000000,
+      "longCount": 1590,
+      "shortCount": 1569,
+      "turnover": 0.1379,
+      "returns": 0.0596,
+      "drawdown": 0.0156,
+      "margin": 0.000864,
+      "fitness": 1.79,
+      "sharpe": 2.73,
+      "startDate": "2021-12-31",
+      "investabilityConstrained": {
+        "pnl": 813357,
+        "bookSize": 20000000,
+        "longCount": 1585,
+        "shortCount": 1578,
+        "turnover": 0.1142,
+        "returns": 0.0404,
+        "drawdown": 0.0195,
+        "margin": 0.000708,
+        "fitness": 1.06,
+        "sharpe": 1.86
+      }
+    },
+    "train": {
+      "pnl": 2116927,
+      "bookSize": 20000000,
+      "longCount": 1582,
+      "shortCount": 1537,
+      "turnover": 0.1299,
+      "returns": 0.0721,
+      "drawdown": 0.0108,
+      "margin": 0.00111,
+      "fitness": 2.56,
+      "sharpe": 3.43,
+      "startDate": "2014-01-01",
+      "investabilityConstrained": {
+        "pnl": 2084298,
+        "bookSize": 20000000,
+        "longCount": 1577,
+        "shortCount": 1546,
+        "turnover": 0.1105,
+        "returns": 0.071,
+        "drawdown": 0.0092,
+        "margin": 0.001285,
+        "fitness": 2.58,
+        "sharpe": 3.42
+      }
+    },
+    "os": null
+  },
+  "checks": [
+    {
+      "name": "LOW_SHARPE",
+      "result": "PASS",
+      "limit": 1.58,
+      "value": 3.14
+    },
+    {
+      "name": "LOW_FITNESS",
+      "result": "PASS",
+      "limit": 1.0,
+      "value": 2.23
+    },
+    {
+      "name": "LOW_TURNOVER",
+      "result": "PASS",
+      "limit": 0.02,
+      "value": 0.1332
+    },
+    {
+      "name": "HIGH_TURNOVER",
+      "result": "PASS",
+      "limit": 0.4,
+      "value": 0.1332
+    },
+    {
+      "name": "CONCENTRATED_WEIGHT",
+      "result": "PASS"
+    },
+    {
+      "name": "LOW_SUB_UNIVERSE_SHARPE",
+      "result": "PASS",
+      "limit": 1.36,
+      "value": 1.49
+    },
+    {
+      "name": "IS_LADDER_SHARPE",
+      "result": "PASS",
+      "year": 2,
+      "startDate": "2024-01-02",
+      "endDate": "2022-01-03",
+      "limit": 2.02,
+      "value": 2.72
+    },
+    {
+      "name": "CLUSTER_TEST",
+      "result": "WARNING",
+      "limit": 1.58,
+      "value": 0.67
+    },
+    {
+      "name": "SELF_CORRELATION",
+      "result": "PASS",
+      "limit": 0.7,
+      "value": 0.7642
+    },
+    {
+      "name": "PROD_CORRELATION",
+      "result": "PASS",
+      "limit": 0.7,
+      "value": 0.7642
+    },
+    {
+      "name": "SUPER_SUBMISSION",
+      "result": "PASS",
+      "limit": 1,
+      "value": 0
+    },
+    {
+      "name": "SELF_SUPER_ALPHA",
+      "result": "PASS"
+    },
+    {
+      "name": "OSMOSIS_ALLOCATION",
+      "result": "WARNING"
+    }
+  ],
+  "resume_id": null,
+  "verified_at": "2026-12-06T01:03:19.710009+00:00",
+  "stop_reason": "平台详情和全账号记录均已核实当日 ACTIVE",
+  "final_verification": {
+    "type": "SUPER",
+    "id": "N1L1wgpg",
+    "dateSubmitted": "2026-12-05T20:02:55-05:00",
+    "status": "ACTIVE"
+  }
+}
