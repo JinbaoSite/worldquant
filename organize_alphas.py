@@ -155,8 +155,41 @@ def write_csv(path, rows, keys):
     path.write_bytes(stream.getvalue().encode('utf-8-sig'))
 
 
+def classification_labels(record_ids, data):
+    # Keep a portable extract so the index can also be rebuilt from a Git checkout.
+    evidence = data / 'alpha_classifications.csv'
+    columns = ['alpha_id', 'classification_ids', 'snapshot_date']
+    known = {}
+    if evidence.exists():
+        with evidence.open(encoding='utf-8-sig') as stream:
+            known = {r['alpha_id']: r for r in csv.DictReader(stream)}
+    ids_to_labels = {'DATA_USAGE:SINGLE_DATA_SET': 'ATOM',
+                     'POWER_POOL:POWER_POOL_ELIGIBLE': 'Power Pool'}
+    for path in sorted((ROOT / 'private').glob('*_[0-9]*/[A-Z]*.json')):
+        date = path.parent.name.rsplit('_', 1)[-1]
+        if path.name not in ('ACTIVE.json', 'UNSUBMITTED.json') or not re.fullmatch(r'\d{8}', date):
+            continue
+        payload = json.loads(path.read_text())
+        for alpha in payload.values() if isinstance(payload, dict) else payload:
+            aid = alpha.get('id')
+            classes = alpha.get('classifications')
+            if aid not in record_ids or not isinstance(classes, list):
+                continue
+            if date < known.get(aid, {}).get('snapshot_date', ''):
+                continue
+            codes = {c['id'] for c in classes}
+            known[aid] = dict(alpha_id=aid, classification_ids=','.join(
+                code for code in ids_to_labels if code in codes), snapshot_date=date)
+    write_csv(evidence, [known[k] for k in sorted(known)], columns)
+    return {aid: '、'.join(ids_to_labels[c] for c in row['classification_ids'].split(',') if c)
+            or '无此两类标识' for aid, row in known.items()}
+
+
 def build_index(data):
     rows = [record(p) for group in GROUPS for p in sorted((data/group).glob('*.md'))]
+    labels = classification_labels({r['alpha_id'] for r in rows if r['alpha_id']}, data)
+    for row in rows:
+        row['platform_labels'] = labels.get(row['alpha_id'], '未核验')
     rows.sort(key=lambda r: r['updated'], reverse=True)
     keys = list(rows[0]) if rows else ['local_id','alpha_id','status','detail']
     write_csv(data/'alpha_registry.csv', rows, keys)
@@ -176,7 +209,9 @@ def build_index(data):
     lines = ['# Alpha 因子库', '', ' · '.join(f'{g} {counts[g]}' for g in groups), '',
              '[完整清单](data/alpha_registry.csv) · [失败记录](data/已归档/failed_alphas.csv) · [失败原因统计](reports/failed_stats.md)', '',
              '点击编号查看表达式和完整记录。日期取自详情的 Updated（UTC）。空缺用 — 表示。','']
-    base = [('ID','id'),('名称','name'),('类别','category'),('市场','region'),('股票池','universe'),('Delay','delay')]
+    lines += ['平台标识取自 BRAIN 分类快照。ATOM 对应 Single Data Set Alpha，Power Pool 对应 Power Pool Alpha。两种标识可以并存。','',
+              '[分类快照](data/alpha_classifications.csv) · [ATOM 专项研究](USA_D1_ATOM_PROGRESS_20261216.md) · [Power Pool 专项研究](ASI_D1_POWER_POOL_20261209.md)','']
+    base = [('ID','id'),('名称','name'),('平台标识','platform_labels'),('类别','category'),('市场','region'),('股票池','universe'),('Delay','delay')]
     metrics = [('Sharpe','sharpe'),('Fitness','fitness'),('收益率','returns'),('换手率','turnover'),('回撤','drawdown'),('Self Corr','self_corr')]
     for group in groups[:-1]:
         lines += [f'## {group}（{counts[group]}）','']
