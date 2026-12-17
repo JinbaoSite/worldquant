@@ -35,13 +35,18 @@ function detailLink(row) {
   return url.href;
 }
 function table(rows, compact=false) {
-  const headers = ['名称 / ID','状态','平台标识','市场', 'Sharpe','Fitness',...(compact ? [] : ['数据类别','股票池','Delay','收益率','换手率','回撤']),'更新日期'];
+  const headers = compact
+    ? ['名称 / ID','状态','平台标识','市场','Sharpe','Fitness','更新日期']
+    : ['名称 / ID','数据类别','市场','Delay','股票池','Sharpe','Fitness','收益率','换手率','回撤','平台标识','状态','更新日期'];
   return '<div class="scroll" tabindex="0"><table><thead><tr>'+headers.map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>{
     const href = esc(detailLink(r));
     const label = ['未核验','无此两类标识'].includes(r.platform_labels) ? 'quiet' : 'badge';
-    const cells = [`<a class="name" href="${href}">${esc(r.name)}<span class="sub">${esc(r.alpha_id || r.local_id)}</span></a>`,
-      esc(r.status),`<span class="${label}">${esc(r.platform_labels)}</span>`,...[r.region,r.sharpe,r.fitness].map(esc)];
-    if (!compact) cells.push(categoryCell(r), ...[r.universe,r.delay,percent(r.returns),percent(r.turnover),percent(r.drawdown)].map(esc));
+    const name = `<a class="name" href="${href}">${esc(r.name)}<span class="sub">${esc(r.alpha_id || r.local_id)}</span></a>`;
+    const badge = `<span class="${label}">${esc(r.platform_labels)}</span>`;
+    const cells = compact
+      ? [name, esc(r.status), badge, esc(r.region), esc(r.sharpe), esc(r.fitness)]
+      : [name, categoryCell(r), esc(r.region), esc(r.delay), esc(r.universe), esc(r.sharpe),
+         esc(r.fitness), percent(r.returns), percent(r.turnover), percent(r.drawdown), badge, esc(r.status)];
     cells.push(esc(r.updated.slice(0,10)));
     return '<tr>'+cells.map(v=>'<td>'+v+'</td>').join('')+'</tr>';
   }).join('')+'</tbody></table></div>';
