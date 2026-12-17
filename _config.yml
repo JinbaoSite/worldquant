@@ -1,0 +1,15 @@
+lang: zh-CN
+title: WorldQuant 研究台
+defaults:
+  - scope:
+      path: "alpha.md"
+    values:
+      layout: catalog
+  - scope:
+      path: "data"
+      type: pages
+    values:
+      layout: factor
+
+titles_from_headings:
+  strip_title: false

@@ -1,0 +1,92 @@
+'use strict';
+const root = new URL(document.body.dataset.root, location.href);
+const listURL = new URL('alpha.html', root);
+const params = new URLSearchParams(location.search);
+const size = 25;
+const states = ['已提交','待提交','待优化','待回测','已归档'];
+const colors = ['#6db290','#85aabd','#d7ad65','#aaa1cc','#839590'];
+const el = id => document.getElementById(id);
+const esc = value => String(value || '—').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const percent = v => v && Number.isFinite(Number(v)) ? (100 * Number(v)).toFixed(2) + '%' : '—';
+function listLink(values) {
+  const url = new URL(listURL);
+  for (const [key,value] of Object.entries(values)) if (value) url.searchParams.set(key,value);
+  return url.href;
+}
+function table(rows, compact=false) {
+  const headers = ['名称 / ID','状态','平台标识','市场', 'Sharpe','Fitness',...(compact ? [] : ['类别','股票池','Delay','收益率','换手率','回撤','Self Corr']),'更新日期'];
+  return '<div class="scroll" tabindex="0"><table><thead><tr>'+headers.map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>{
+    const url = new URL(r.detail.replace(/\.md$/,'.html'),root);
+    if (el('filters')) url.search = location.search;
+    const label = ['未核验','无此两类标识'].includes(r.platform_labels) ? 'quiet' : 'badge';
+    const cells = [`<a class="name" href="${esc(url.href)}">${esc(r.name)}</a><span class="sub">${esc(r.alpha_id || r.local_id)}</span>`,
+      esc(r.status),`<span class="${label}">${esc(r.platform_labels)}</span>`,...[r.region,r.sharpe,r.fitness].map(esc)];
+    if (!compact) cells.push(...[r.category,r.universe,r.delay,percent(r.returns),percent(r.turnover),percent(r.drawdown),r.self_corr].map(esc));
+    cells.push(esc(r.updated.slice(0,10)));
+    return '<tr>'+cells.map(v=>'<td>'+v+'</td>').join('')+'</tr>';
+  }).join('')+'</tbody></table></div>';
+}
+function home(rows) {
+  el('total').textContent = rows.length.toLocaleString();
+  states.forEach((s,i)=>{
+    const count = rows.filter(r=>r.status===s).length;
+    const card = document.createElement('a');
+    card.href = listLink({status:s});
+    card.style.setProperty('--accent',colors[i]);
+    card.innerHTML = s+'<strong>'+count+'</strong>';
+    el('counts').append(card);
+    if (count) {
+      const segment = document.createElement('i');
+      segment.style.cssText = 'flex:'+count+';background:'+colors[i];
+      el('distribution').append(segment);
+    }
+  });
+  el('latest').innerHTML = table(rows.filter(r=>r.status!=='已归档').slice(0,5),true);
+}
+function catalog(rows) {
+  const form = el('filters');
+  for (const control of form.querySelectorAll('[name]')) control.value=params.get(control.name)||'';
+  const values = ()=>Object.fromEntries(new FormData(form));
+  form.onsubmit = event=>{event.preventDefault();location.assign(listLink(values()));};
+  form.querySelectorAll('select').forEach(select=>select.onchange=()=>form.requestSubmit());
+  const {q,status,tag} = values();
+  const query = q.trim().toLowerCase();
+  const hits = rows.filter(r=>(status ? status==='全部' || r.status===status : r.status!=='已归档')
+    && (!tag || r.platform_labels.includes(tag))
+    && [r.name,r.alpha_id,r.local_id].some(v=>v.toLowerCase().includes(query)));
+  const pages = Math.ceil(hits.length/size);
+  if (!pages) {
+    el('summary').textContent='0 条结果';
+    el('results').innerHTML='<p class="empty">没有符合条件的 Alpha。<a href="alpha.html">清除筛选</a></p>';
+    return;
+  }
+  const page = Math.max(1,Math.min(pages,parseInt(params.get('page'),10)||1));
+  const start=(page-1)*size;
+  el('summary').textContent=`共 ${hits.length} 条 · 显示 ${start+1}–${Math.min(start+size,hits.length)} 条 · 第 ${page} / ${pages} 页`;
+  el('results').innerHTML=table(hits.slice(start,start+size));
+  const link=(n,label)=>`<a href="${esc(listLink({...values(),page:n}))}">${label}</a>`;
+  const numbers=[...new Set([1,page-1,page,page+1,pages].filter(n=>n>=1 && n<=pages))].sort((a,b)=>a-b);
+  el('pages').innerHTML=(page>1?link(page-1,'上一页'):'')+numbers.map((n,i)=>
+    (i && n-numbers[i-1]>1?' … ':'')+(n===page?`<strong aria-current="page">${n}</strong>`:link(n,n))).join('')+(page<pages?link(page+1,'下一页'):'');
+}
+function detail(rows) {
+  el('back').href=listURL.href+location.search;
+  const slug=decodeURIComponent(location.pathname.split('/').pop()).replace(/\.html$/,'');
+  const row=rows.find(r=>r.local_id===slug);
+  if (!row) return;
+  const title=el('factor').querySelector('h1');
+  if (!title) return;
+  title.insertAdjacentHTML('afterend','<p>'+esc(row.alpha_id||row.local_id)+' · '+esc(row.status)+' · '+esc(row.platform_labels)+'</p><div class="metrics">'+
+    [['Sharpe',row.sharpe],['Fitness',row.fitness],['换手率',percent(row.turnover)],['回撤',percent(row.drawdown)]].map(([label,v])=>'<span>'+label+'<b>'+esc(v)+'</b></span>').join('')+'</div>');
+  const titles={Alpha:'因子表达式',Settings:'回测参数',Result:'回测结果',Preperties:'研究记录'};
+  for (const h of el('factor').querySelectorAll('h2')) if (titles[h.textContent.trim()]) h.textContent=titles[h.textContent.trim()];
+}
+async function start() {
+  const response=await fetch(new URL('assets/catalog.json',root));
+  if (!response.ok) throw Error('catalog');
+  const rows=await response.json();
+  if(el('filters')) catalog(rows);
+  else if(el('factor')) detail(rows);
+  else home(rows);
+}
+start().catch(()=>{const target=el('summary')||el('latest');if(target)target.textContent='因子清单加载失败，请刷新重试。';});

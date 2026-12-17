@@ -193,6 +193,14 @@ def build_index(data):
     rows.sort(key=lambda r: r['updated'], reverse=True)
     keys = list(rows[0]) if rows else ['local_id','alpha_id','status','detail']
     write_csv(data/'alpha_registry.csv', rows, keys)
+    web_fields = ('local_id', 'alpha_id', 'name', 'status', 'platform_labels', 'region',
+                  'universe', 'delay', 'category', 'sharpe', 'fitness', 'returns',
+                  'turnover', 'drawdown', 'self_corr', 'updated', 'detail')
+    catalog = [{key: row[key] for key in web_fields} for row in rows]
+    assets = ROOT / 'assets'
+    assets.mkdir(exist_ok=True)
+    (assets / 'catalog.json').write_text(json.dumps(catalog, ensure_ascii=False,
+                                                   separators=(',', ':')), encoding='utf-8')
     failed = [r for r in rows if r['status'] in ('待优化','已归档')]
     archive = data/'已归档'
     archive.mkdir(exist_ok=True)
