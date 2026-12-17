@@ -8,7 +8,7 @@
 
 平台标识取自 BRAIN 分类快照。ATOM 对应 Single Data Set Alpha，Power Pool 对应 Power Pool Alpha。两种标识可以并存。
 
-[分类快照](data/alpha_classifications.csv) · [ATOM 专项研究](USA_D1_ATOM_PROGRESS_20261216.md) · [Power Pool 专项研究](ASI_D1_POWER_POOL_20261209.md)
+[分类快照](data/alpha_classifications.csv) · [ATOM 专项研究](reports/markets/20261216/USA_D1_ATOM_PROGRESS_20261216.md) · [Power Pool 专项研究](reports/markets/20261209/ASI_D1_POWER_POOL_20261209.md)
 
 ## 已提交（326）
 
