@@ -147,3 +147,5 @@ python backtest_only.py --correlation-filter --filter-only --correlation-thresho
 运行 `python organize_alphas.py` 可从详情卡、批次结果 CSV、提交日报和仓库内的快照摘要重建列表。平台 ID 相同的结果合并，尚未取得 ID 的历史详情卡按本地编号保留。配对相关性表中的对照 ID 不单独作为研究成果。多市场详情页列出对应的研究批次或文件名。
 
 拥有本地运行档案时，可先运行 `python research_inventory.py` 更新 `data/research_snapshots.csv`。该步骤只提取市场、股票池、Delay、分类、检查结果和绩效等列表字段。仅在已有公开清单提供表达式时，多市场详情页才展示表达式。
+
+列表的「BRAIN 数据类别」采用 BRAIN 数据目录里的类别名称。单数据集 Alpha 优先按已确认的数据集 ID 查询目录。其余因子按表达式中能与同市场字段目录匹配的输入字段归类，可同时属于多个类别。缺少证据时显示「未核验」，Other 专指平台分类 Other。更新本地字段或回测快照后，运行 `python brain_categories.py` 刷新分类依据，再运行 `python organize_alphas.py` 生成索引。

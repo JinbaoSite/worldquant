@@ -3,6 +3,7 @@ from pathlib import Path
 import re
 from collections import Counter
 import json
+from brain_categories import apply_categories
 from research_inventory import merge_research
 import csv
 import hashlib
@@ -192,6 +193,7 @@ def build_index(data):
     for row in rows:
         row['platform_labels'] = labels.get(row['alpha_id'], '未核验')
     merge_research(ROOT, rows)
+    apply_categories(ROOT, rows)
     rows.sort(key=lambda r: (r['updated'], r['local_id']), reverse=True)
     keys = list(rows[0]) if rows else ['local_id','alpha_id','status','detail']
     write_csv(data/'alpha_registry.csv', rows, keys)
@@ -221,7 +223,7 @@ def build_index(data):
              '点击编号查看表达式和完整记录。日期取自平台记录或研究批次。空缺用 — 表示。','']
     lines += ['平台标识取自 BRAIN 分类快照。ATOM 对应 Single Data Set Alpha，Power Pool 对应 Power Pool Alpha。两种标识可以并存。','',
               '[分类快照](data/alpha_classifications.csv) · [ATOM 专项研究](USA_D1_ATOM_PROGRESS_20261216.md) · [Power Pool 专项研究](ASI_D1_POWER_POOL_20261209.md)','']
-    base = [('ID','id'),('名称','name'),('平台标识','platform_labels'),('类别','category'),('市场','region'),('股票池','universe'),('Delay','delay')]
+    base = [('ID','id'),('名称','name'),('平台标识','platform_labels'),('数据类别','category'),('市场','region'),('股票池','universe'),('Delay','delay')]
     metrics = [('Sharpe','sharpe'),('Fitness','fitness'),('收益率','returns'),('换手率','turnover'),('回撤','drawdown')]
     for group in groups[:-1]:
         lines += [f'## {group}（{counts[group]}）','']

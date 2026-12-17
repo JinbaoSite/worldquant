@@ -14,7 +14,7 @@ function listLink(values) {
   return url.href;
 }
 function table(rows, compact=false) {
-  const headers = ['名称 / ID','状态','平台标识','市场', 'Sharpe','Fitness',...(compact ? [] : ['类别','股票池','Delay','收益率','换手率','回撤']),'更新日期'];
+  const headers = ['名称 / ID','状态','平台标识','市场', 'Sharpe','Fitness',...(compact ? [] : ['数据类别','股票池','Delay','收益率','换手率','回撤']),'更新日期'];
   return '<div class="scroll" tabindex="0"><table><thead><tr>'+headers.map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>{
     const url = new URL(r.detail.replace(/\.md$/,'.html'),root);
     if (el('filters')) {
@@ -57,7 +57,8 @@ function catalog(rows) {
   const form = el('filters');
   const fields = ['region', 'category', 'universe', 'delay'];
   for (const field of fields) {
-    const options = [...new Set(rows.map(row => row[field]).filter(Boolean))];
+    const values = rows.flatMap(row => field === 'category' ? row.category.split(' / ') : [row[field]]);
+    const options = [...new Set(values.filter(Boolean))];
     options.sort((a, b) => a.localeCompare(b, 'en', {numeric: true}));
     for (const value of options) form.elements[field].add(new Option(value, value));
   }
@@ -69,7 +70,8 @@ function catalog(rows) {
   const {q,status,tag} = filters;
   const query = q.trim().toLowerCase();
   const hits = rows.filter(r=>(status ? status==='全部' || r.status===status : r.status!=='已归档')
-    && fields.every(field => !filters[field] || r[field] === filters[field])
+    && fields.every(field => !filters[field] || (field === 'category'
+      ? r.category.split(' / ').includes(filters.category) : r[field] === filters[field]))
     && (!tag || r.platform_labels.includes(tag))
     && [r.name,r.alpha_id,r.local_id].some(v=>v.toLowerCase().includes(query)));
   const pages = Math.ceil(hits.length/size);
@@ -113,7 +115,7 @@ async function researchDetail(rows) {
   const response=await fetch(new URL('assets/research/'+aid[0].toLowerCase()+'.json',root));
   if (!response.ok) throw Error('research detail');
   const data=(await response.json())[aid];
-  const fields=[['市场',row.region],['类别',row.category],['股票池',row.universe],['Delay',row.delay],
+  const fields=[['市场',row.region],['数据类别',row.category],['股票池',row.universe],['Delay',row.delay],
     ['Sharpe',row.sharpe],['Fitness',row.fitness],['收益率',percent(row.returns)],['换手率',percent(row.turnover)],
     ['回撤',percent(row.drawdown)],['更新日期',row.updated.slice(0,10)]];
   section.innerHTML='<h1>'+esc(row.name)+'</h1><p>'+esc(aid)+' · '+esc(row.status)+' · '+esc(row.platform_labels)+'</p>'+

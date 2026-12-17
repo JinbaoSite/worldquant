@@ -13,6 +13,13 @@ BASIC = {'LOW_SHARPE', 'LOW_FITNESS', 'LOW_RETURNS', 'LOW_TURNOVER', 'HIGH_TURNO
          'CONCENTRATED_WEIGHT', 'LOW_SUB_UNIVERSE_SHARPE', 'IS_LADDER_SHARPE'}
 
 
+RUN_PATTERNS = ('*/original_backtests/*.json', 'cac50_d1/results/*.json',
+                'asi_pp_mining_*/results/*.json', 'glb_cluster_*/alpha_*.json',
+                'asi_power_pool_*/alpha_*.json', '*_topics_*/result_*.json',
+                'usa_d1_atom_*/result_*.json', '*_submit_*/active_*.json',
+                'usa_d1_atom_*/ACTIVE.json')
+
+
 def utc(value):
     if not value:
         return ''
@@ -32,12 +39,7 @@ def export_run_snapshots(root):
     """Extract only catalog metadata. The resulting CSV is sufficient for a public rebuild."""
     evidence = root/'data/research_snapshots.csv'
     best = {r['alpha_id']: r for r in read_rows(evidence)} if evidence.exists() else {}
-    patterns = ('*/original_backtests/*.json', 'cac50_d1/results/*.json',
-                'asi_pp_mining_*/results/*.json', 'glb_cluster_*/alpha_*.json',
-                'asi_power_pool_*/alpha_*.json', '*_topics_*/result_*.json',
-                'usa_d1_atom_*/result_*.json', '*_submit_*/active_*.json',
-                'usa_d1_atom_*/ACTIVE.json')
-    for pattern in patterns:
+    for pattern in RUN_PATTERNS:
         for path in sorted((root/'private').glob(pattern)):
             payload = json.loads(path.read_text())
             records = payload.values() if path.name == 'ACTIVE.json' else [payload.get('alpha', payload)]
