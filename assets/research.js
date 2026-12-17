@@ -85,6 +85,10 @@ function catalog(rows) {
   form.onsubmit = event=>{event.preventDefault();location.assign(listLink(values()));};
   form.querySelectorAll('select').forEach(select=>select.onchange=()=>form.requestSubmit());
   const filters = values();
+  el('clear-filters').hidden = !Object.values(filters).some(Boolean);
+  for (const select of form.querySelectorAll('select')) {
+    select.classList.toggle('applied', Boolean(select.value));
+  }
   const {q,status,tag} = filters;
   const query = q.trim().toLowerCase();
   const hits = rows.filter(r=>(status ? status==='全部' || r.status===status : r.status!=='已归档')
@@ -102,10 +106,20 @@ function catalog(rows) {
   const start=(page-1)*size;
   el('summary').textContent=`共 ${hits.length} 条 · 显示 ${start+1}–${Math.min(start+size,hits.length)} 条 · 第 ${page} / ${pages} 页`;
   el('results').innerHTML=table(hits.slice(start,start+size));
-  const link=(n,label)=>`<a href="${esc(listLink({...values(),page:n}))}">${label}</a>`;
-  const numbers=[...new Set([1,page-1,page,page+1,pages].filter(n=>n>=1 && n<=pages))].sort((a,b)=>a-b);
-  el('pages').innerHTML=(page>1?link(page-1,'上一页'):'')+numbers.map((n,i)=>
-    (i && n-numbers[i-1]>1?' … ':'')+(n===page?`<strong aria-current="page">${n}</strong>`:link(n,n))).join('')+(page<pages?link(page+1,'下一页'):'');
+  const pageHref = n => esc(listLink({...filters, page:n}));
+  const step = (n, label) => n >= 1 && n <= pages
+    ? `<a class="step" href="${pageHref(n)}">${label}</a>`
+    : `<span class="step disabled" aria-disabled="true">${label}</span>`;
+  const numbers = [...new Set([1,page-1,page,page+1,pages].filter(n=>n>=1 && n<=pages))].sort((a,b)=>a-b);
+  const buttons = numbers.map((n,i)=>{
+    const gap = i && n-numbers[i-1]>1 ? '<span class="gap" aria-hidden="true">…</span>' : '';
+    const item = n===page ? `<strong aria-current="page" aria-label="第 ${n} 页">${n}</strong>`
+      : `<a href="${pageHref(n)}" aria-label="第 ${n} 页">${n}</a>`;
+    return gap+item;
+  }).join('');
+  el('pages').innerHTML = `<span class="page-count">第 ${page} / ${pages} 页</span>
+    <div class="page-controls">${step(page-1,'上一页')}<div class="page-numbers">${buttons}</div>${step(page+1,'下一页')}</div>`;
+
 }
 function detail(rows) {
   el('back').href=listLink(listState());
