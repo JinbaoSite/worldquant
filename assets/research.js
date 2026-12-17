@@ -3,8 +3,8 @@ const root = new URL(document.body.dataset.root, location.href);
 const listURL = new URL('alpha.html', root);
 const params = new URLSearchParams(location.search);
 const size = 25;
-const states = ['已提交','待提交','待优化','待回测','已归档'];
-const colors = ['#6db290','#85aabd','#d7ad65','#aaa1cc','#839590'];
+const states = ['已提交','已回测','待提交','待优化','待回测','已归档'];
+const colors = ['#6db290','#97c9bc','#85aabd','#d7ad65','#aaa1cc','#839590'];
 const el = id => document.getElementById(id);
 const esc = value => String(value || '—').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const percent = v => v && Number.isFinite(Number(v)) ? (100 * Number(v)).toFixed(2) + '%' : '—';
@@ -17,7 +17,9 @@ function table(rows, compact=false) {
   const headers = ['名称 / ID','状态','平台标识','市场', 'Sharpe','Fitness',...(compact ? [] : ['类别','股票池','Delay','收益率','换手率','回撤']),'更新日期'];
   return '<div class="scroll" tabindex="0"><table><thead><tr>'+headers.map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>{
     const url = new URL(r.detail.replace(/\.md$/,'.html'),root);
-    if (el('filters')) url.search = location.search;
+    if (el('filters')) {
+      for (const [key,value] of params) if (key !== 'id') url.searchParams.set(key,value);
+    }
     const label = ['未核验','无此两类标识'].includes(r.platform_labels) ? 'quiet' : 'badge';
     const cells = [`<a class="name" href="${esc(url.href)}">${esc(r.name)}</a><span class="sub">${esc(r.alpha_id || r.local_id)}</span>`,
       esc(r.status),`<span class="${label}">${esc(r.platform_labels)}</span>`,...[r.region,r.sharpe,r.fitness].map(esc)];
@@ -41,6 +43,14 @@ function home(rows) {
       el('distribution').append(segment);
     }
   });
+  const markets=new Map();
+  for (const row of rows) markets.set(row.region,(markets.get(row.region)||0)+1);
+  for (const [region,count] of [...markets].sort((a,b)=>b[1]-a[1])) {
+    const a=document.createElement('a');
+    a.href=listLink({region,status:'全部'});
+    a.textContent=region+' · '+count.toLocaleString();
+    el('markets').append(a);
+  }
   el('latest').innerHTML = table(rows.filter(r=>r.status!=='已归档').slice(0,5),true);
 }
 function catalog(rows) {
@@ -89,12 +99,38 @@ function detail(rows) {
   const titles={Alpha:'因子表达式',Settings:'回测参数',Result:'回测结果',Preperties:'研究记录'};
   for (const h of el('factor').querySelectorAll('h2')) if (titles[h.textContent.trim()]) h.textContent=titles[h.textContent.trim()];
 }
+async function researchDetail(rows) {
+  const aid=params.get('id');
+  const row=rows.find(r=>r.alpha_id===aid && r.detail.startsWith('research.html?'));
+  const section=el('research-detail');
+  const backParams=new URLSearchParams(params);
+  backParams.delete('id');
+  el('back').href=listLink(Object.fromEntries(backParams));
+  if (!row) {
+    section.textContent='未找到这个 Alpha。';
+    return;
+  }
+  const response=await fetch(new URL('assets/research/'+aid[0].toLowerCase()+'.json',root));
+  if (!response.ok) throw Error('research detail');
+  const data=(await response.json())[aid];
+  const fields=[['市场',row.region],['类别',row.category],['股票池',row.universe],['Delay',row.delay],
+    ['Sharpe',row.sharpe],['Fitness',row.fitness],['收益率',percent(row.returns)],['换手率',percent(row.turnover)],
+    ['回撤',percent(row.drawdown)],['更新日期',row.updated.slice(0,10)]];
+  section.innerHTML='<h1>'+esc(row.name)+'</h1><p>'+esc(aid)+' · '+esc(row.status)+' · '+esc(row.platform_labels)+'</p>'+
+    '<table>'+fields.map(([label,v])=>'<tr><th>'+label+'</th><td>'+esc(v)+'</td></tr>').join('')+'</table>'+
+    (data.expression?'<h2>因子表达式</h2><pre>'+esc(data.expression)+'</pre>':'')+
+    (data.hypothesis?'<h2>研究逻辑</h2><p>'+esc(data.hypothesis)+'</p>':'')+
+    (data.fail_reason?'<h2>未通过检查</h2><p>'+esc(data.fail_reason)+'</p>':'')+
+    '<h2>记录来源</h2><ul>'+data.sources.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ul>';
+  document.title=aid+' · '+row.name;
+}
 async function start() {
   const response=await fetch(new URL('assets/catalog.json',root));
   if (!response.ok) throw Error('catalog');
   const rows=await response.json();
-  if(el('filters')) catalog(rows);
+  if(el('research-detail')) await researchDetail(rows);
+  else if(el('filters')) catalog(rows);
   else if(el('factor')) detail(rows);
   else home(rows);
 }
-start().catch(()=>{const target=el('summary')||el('latest');if(target)target.textContent='因子清单加载失败，请刷新重试。';});
+start().catch(()=>{const target=el('summary')||el('latest')||el('research-detail');if(target)target.textContent='因子清单加载失败，请刷新重试。';});

@@ -3,6 +3,7 @@ from pathlib import Path
 import re
 from collections import Counter
 import json
+from research_inventory import merge_research
 import csv
 import hashlib
 from io import StringIO
@@ -190,7 +191,8 @@ def build_index(data):
     labels = classification_labels({r['alpha_id'] for r in rows if r['alpha_id']}, data)
     for row in rows:
         row['platform_labels'] = labels.get(row['alpha_id'], '未核验')
-    rows.sort(key=lambda r: r['updated'], reverse=True)
+    merge_research(ROOT, rows)
+    rows.sort(key=lambda r: (r['updated'], r['local_id']), reverse=True)
     keys = list(rows[0]) if rows else ['local_id','alpha_id','status','detail']
     write_csv(data/'alpha_registry.csv', rows, keys)
     web_fields = ('local_id', 'alpha_id', 'name', 'status', 'platform_labels', 'region',
@@ -213,16 +215,19 @@ def build_index(data):
         f'共 {len(failed)} 条失败记录，其中 {counts["待优化"]} 条列入待优化。一条记录可以有多项失败原因。',
         '', '| 检查项 | 记录数 |', '| --- | ---: |',
         *(f'| {k} | {v} |' for k,v in stats.most_common()), '']))
-    groups = ('已提交','待提交','待优化','待回测','已归档')
+    groups = ('已提交','已回测','待提交','待优化','待回测','已归档')
     lines = ['# Alpha 因子库', '', ' · '.join(f'{g} {counts[g]}' for g in groups), '',
              '[完整清单](data/alpha_registry.csv) · [失败记录](data/已归档/failed_alphas.csv) · [失败原因统计](reports/failed_stats.md)', '',
-             '点击编号查看表达式和完整记录。日期取自详情的 Updated（UTC）。空缺用 — 表示。','']
+             '点击编号查看表达式和完整记录。日期取自平台记录或研究批次。空缺用 — 表示。','']
     lines += ['平台标识取自 BRAIN 分类快照。ATOM 对应 Single Data Set Alpha，Power Pool 对应 Power Pool Alpha。两种标识可以并存。','',
               '[分类快照](data/alpha_classifications.csv) · [ATOM 专项研究](USA_D1_ATOM_PROGRESS_20261216.md) · [Power Pool 专项研究](ASI_D1_POWER_POOL_20261209.md)','']
     base = [('ID','id'),('名称','name'),('平台标识','platform_labels'),('类别','category'),('市场','region'),('股票池','universe'),('Delay','delay')]
-    metrics = [('Sharpe','sharpe'),('Fitness','fitness'),('收益率','returns'),('换手率','turnover'),('回撤','drawdown'),('Self Corr','self_corr')]
+    metrics = [('Sharpe','sharpe'),('Fitness','fitness'),('收益率','returns'),('换手率','turnover'),('回撤','drawdown')]
     for group in groups[:-1]:
         lines += [f'## {group}（{counts[group]}）','']
+        if group == '已回测':
+            lines += ['[浏览已回测记录](https://dongjinbao.com/worldquant/alpha.html?status=已回测)', '']
+            continue
         columns = base.copy()
         if group == '待回测':
             columns.append(('研究逻辑','hypothesis'))
@@ -240,7 +245,10 @@ def build_index(data):
             for _,key in columns:
                 value = r.get(key,'') or '—'
                 if key == 'id':
-                    value = f"[{cell(r['alpha_id'] or r['local_id'])}]({r['detail']})"
+                    href = r['detail']
+                    if href.startswith('research.html?'):
+                        href = 'https://dongjinbao.com/worldquant/' + href
+                    value = f"[{cell(r['alpha_id'] or r['local_id'])}]({href})"
                 elif key in ('returns','turnover','drawdown') and value != '—':
                     value = f'{float(value):.2%}'
                 elif key == 'updated':
