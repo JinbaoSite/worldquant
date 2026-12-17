@@ -246,7 +246,9 @@ def build_index(data):
             values = []
             for _,key in columns:
                 value = r.get(key,'') or '—'
-                if key == 'id':
+                if key == 'category' and r[key] in ('', '未核验'):
+                    value = ''
+                elif key == 'id':
                     href = r['detail']
                     if href.startswith('research.html?'):
                         href = 'https://dongjinbao.com/worldquant/' + href

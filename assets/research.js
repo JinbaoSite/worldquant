@@ -23,7 +23,7 @@ function table(rows, compact=false) {
     const label = ['未核验','无此两类标识'].includes(r.platform_labels) ? 'quiet' : 'badge';
     const cells = [`<a class="name" href="${esc(url.href)}">${esc(r.name)}</a><span class="sub">${esc(r.alpha_id || r.local_id)}</span>`,
       esc(r.status),`<span class="${label}">${esc(r.platform_labels)}</span>`,...[r.region,r.sharpe,r.fitness].map(esc)];
-    if (!compact) cells.push(...[r.category,r.universe,r.delay,percent(r.returns),percent(r.turnover),percent(r.drawdown)].map(esc));
+    if (!compact) cells.push(r.category && r.category !== '未核验' ? esc(r.category) : '', ...[r.universe,r.delay,percent(r.returns),percent(r.turnover),percent(r.drawdown)].map(esc));
     cells.push(esc(r.updated.slice(0,10)));
     return '<tr>'+cells.map(v=>'<td>'+v+'</td>').join('')+'</tr>';
   }).join('')+'</tbody></table></div>';
