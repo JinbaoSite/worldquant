@@ -14,14 +14,14 @@ function listLink(values) {
   return url.href;
 }
 function table(rows, compact=false) {
-  const headers = ['名称 / ID','状态','平台标识','市场', 'Sharpe','Fitness',...(compact ? [] : ['类别','股票池','Delay','收益率','换手率','回撤','Self Corr']),'更新日期'];
+  const headers = ['名称 / ID','状态','平台标识','市场', 'Sharpe','Fitness',...(compact ? [] : ['类别','股票池','Delay','收益率','换手率','回撤']),'更新日期'];
   return '<div class="scroll" tabindex="0"><table><thead><tr>'+headers.map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>{
     const url = new URL(r.detail.replace(/\.md$/,'.html'),root);
     if (el('filters')) url.search = location.search;
     const label = ['未核验','无此两类标识'].includes(r.platform_labels) ? 'quiet' : 'badge';
     const cells = [`<a class="name" href="${esc(url.href)}">${esc(r.name)}</a><span class="sub">${esc(r.alpha_id || r.local_id)}</span>`,
       esc(r.status),`<span class="${label}">${esc(r.platform_labels)}</span>`,...[r.region,r.sharpe,r.fitness].map(esc)];
-    if (!compact) cells.push(...[r.category,r.universe,r.delay,percent(r.returns),percent(r.turnover),percent(r.drawdown),r.self_corr].map(esc));
+    if (!compact) cells.push(...[r.category,r.universe,r.delay,percent(r.returns),percent(r.turnover),percent(r.drawdown)].map(esc));
     cells.push(esc(r.updated.slice(0,10)));
     return '<tr>'+cells.map(v=>'<td>'+v+'</td>').join('')+'</tr>';
   }).join('')+'</tbody></table></div>';
@@ -45,13 +45,21 @@ function home(rows) {
 }
 function catalog(rows) {
   const form = el('filters');
+  const fields = ['region', 'category', 'universe', 'delay'];
+  for (const field of fields) {
+    const options = [...new Set(rows.map(row => row[field]).filter(Boolean))];
+    options.sort((a, b) => a.localeCompare(b, 'en', {numeric: true}));
+    for (const value of options) form.elements[field].add(new Option(value, value));
+  }
   for (const control of form.querySelectorAll('[name]')) control.value=params.get(control.name)||'';
   const values = ()=>Object.fromEntries(new FormData(form));
   form.onsubmit = event=>{event.preventDefault();location.assign(listLink(values()));};
   form.querySelectorAll('select').forEach(select=>select.onchange=()=>form.requestSubmit());
-  const {q,status,tag} = values();
+  const filters = values();
+  const {q,status,tag} = filters;
   const query = q.trim().toLowerCase();
   const hits = rows.filter(r=>(status ? status==='全部' || r.status===status : r.status!=='已归档')
+    && fields.every(field => !filters[field] || r[field] === filters[field])
     && (!tag || r.platform_labels.includes(tag))
     && [r.name,r.alpha_id,r.local_id].some(v=>v.toLowerCase().includes(query)));
   const pages = Math.ceil(hits.length/size);
