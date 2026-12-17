@@ -13,17 +13,35 @@ function listLink(values) {
   for (const [key,value] of Object.entries(values)) if (value) url.searchParams.set(key,value);
   return url.href;
 }
+const listKeys = ['q', 'status', 'tag', 'region', 'category', 'universe', 'delay', 'page'];
+function listState() {
+  return Object.fromEntries(listKeys.filter(key=>params.has(key)).map(key=>[key,params.get(key)]));
+}
+function categoryNames(value) {
+  return [...new Set((value || '').split('/').map(name=>name.trim()).filter(Boolean))];
+}
+function categoryCell(row) {
+  return categoryNames(row.category).filter(name=>name!=='未核验').map(name=>{
+    const href=listLink({...listState(), category:name, page:''});
+    return `<a class="category-choice" href="${esc(href)}">${esc(name)}</a>`;
+  }).join(' ');
+}
+function detailLink(row) {
+  const url=new URL('research.html',root);
+  url.searchParams.set(row.alpha_id ? 'id' : 'local',row.alpha_id || row.local_id);
+  if (el('filters')) {
+    for (const [key,value] of Object.entries(listState())) url.searchParams.set(key,value);
+  }
+  return url.href;
+}
 function table(rows, compact=false) {
   const headers = ['名称 / ID','状态','平台标识','市场', 'Sharpe','Fitness',...(compact ? [] : ['数据类别','股票池','Delay','收益率','换手率','回撤']),'更新日期'];
   return '<div class="scroll" tabindex="0"><table><thead><tr>'+headers.map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>{
-    const url = new URL(r.detail.replace(/\.md$/,'.html'),root);
-    if (el('filters')) {
-      for (const [key,value] of params) if (key !== 'id') url.searchParams.set(key,value);
-    }
+    const href = esc(detailLink(r));
     const label = ['未核验','无此两类标识'].includes(r.platform_labels) ? 'quiet' : 'badge';
-    const cells = [`<a class="name" href="${esc(url.href)}">${esc(r.name)}</a><span class="sub">${esc(r.alpha_id || r.local_id)}</span>`,
+    const cells = [`<a class="name" href="${href}">${esc(r.name)}<span class="sub">${esc(r.alpha_id || r.local_id)}</span></a>`,
       esc(r.status),`<span class="${label}">${esc(r.platform_labels)}</span>`,...[r.region,r.sharpe,r.fitness].map(esc)];
-    if (!compact) cells.push(r.category && r.category !== '未核验' ? esc(r.category) : '', ...[r.universe,r.delay,percent(r.returns),percent(r.turnover),percent(r.drawdown)].map(esc));
+    if (!compact) cells.push(categoryCell(r), ...[r.universe,r.delay,percent(r.returns),percent(r.turnover),percent(r.drawdown)].map(esc));
     cells.push(esc(r.updated.slice(0,10)));
     return '<tr>'+cells.map(v=>'<td>'+v+'</td>').join('')+'</tr>';
   }).join('')+'</tbody></table></div>';
@@ -57,7 +75,7 @@ function catalog(rows) {
   const form = el('filters');
   const fields = ['region', 'category', 'universe', 'delay'];
   for (const field of fields) {
-    const values = rows.flatMap(row => field === 'category' ? row.category.split(' / ') : [row[field]]);
+    const values = rows.flatMap(row => field === 'category' ? categoryNames(row.category) : [row[field]]);
     const options = [...new Set(values.filter(Boolean))];
     options.sort((a, b) => a.localeCompare(b, 'en', {numeric: true}));
     for (const value of options) form.elements[field].add(new Option(value, value));
@@ -71,7 +89,7 @@ function catalog(rows) {
   const query = q.trim().toLowerCase();
   const hits = rows.filter(r=>(status ? status==='全部' || r.status===status : r.status!=='已归档')
     && fields.every(field => !filters[field] || (field === 'category'
-      ? r.category.split(' / ').includes(filters.category) : r[field] === filters[field]))
+      ? categoryNames(r.category).includes(filters.category) : r[field] === filters[field]))
     && (!tag || r.platform_labels.includes(tag))
     && [r.name,r.alpha_id,r.local_id].some(v=>v.toLowerCase().includes(query)));
   const pages = Math.ceil(hits.length/size);
@@ -90,7 +108,7 @@ function catalog(rows) {
     (i && n-numbers[i-1]>1?' … ':'')+(n===page?`<strong aria-current="page">${n}</strong>`:link(n,n))).join('')+(page<pages?link(page+1,'下一页'):'');
 }
 function detail(rows) {
-  el('back').href=listURL.href+location.search;
+  el('back').href=listLink(listState());
   const slug=decodeURIComponent(location.pathname.split('/').pop()).replace(/\.html$/,'');
   const row=rows.find(r=>r.local_id===slug);
   if (!row) return;
@@ -103,13 +121,18 @@ function detail(rows) {
 }
 async function researchDetail(rows) {
   const aid=params.get('id');
-  const row=rows.find(r=>r.alpha_id===aid && r.detail.startsWith('research.html?'));
+  const local=params.get('local');
+  const row=aid ? rows.find(r=>r.alpha_id===aid) : rows.find(r=>local && r.local_id===local);
   const section=el('research-detail');
-  const backParams=new URLSearchParams(params);
-  backParams.delete('id');
-  el('back').href=listLink(Object.fromEntries(backParams));
+  el('back').href=listLink(listState());
   if (!row) {
     section.textContent='未找到这个 Alpha。';
+    return;
+  }
+  if (row.detail.endsWith('.md')) {
+    const card=new URL(row.detail.replace(/\.md$/,'.html'),root);
+    card.search=new URLSearchParams(listState()).toString();
+    location.replace(card.href);
     return;
   }
   const response=await fetch(new URL('assets/research/'+aid[0].toLowerCase()+'.json',root));
