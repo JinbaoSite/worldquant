@@ -1,6 +1,6 @@
 # Alpha 因子库
 
-已提交 326 · 已回测 3018 · 待提交 0 · 待优化 563 · 待回测 107 · 已归档 12129
+已提交 339 · 已回测 3568 · 待提交 0 · 待优化 563 · 待回测 107 · 已归档 12129
 
 [完整清单](data/alpha_registry.csv) · [失败记录](data/已归档/failed_alphas.csv) · [失败原因统计](reports/failed_stats.md)
 
@@ -10,10 +10,23 @@
 
 [分类快照](data/alpha_classifications.csv) · [ATOM 专项研究](reports/markets/20261216/USA_D1_ATOM_PROGRESS_20261216.md) · [Power Pool 专项研究](reports/markets/20261209/ASI_D1_POWER_POOL_20261209.md)
 
-## 已提交（326）
+## 已提交（339）
 
 | ID | 名称 | 平台标识 | 数据类别 | 市场 | 股票池 | Delay | Sharpe | Fitness | 收益率 | 换手率 | 回撤 | 更新日期 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [1YlJGnQm](https://dongjinbao.com/worldquant/research.html?id=1YlJGnQm) | CHN · Alpha | ATOM | Fundamental | CHN | TOP2000U | 1 | 2.23 | 1.23 | 9.93% | 32.77% | 14.64% | 2026-12-19 |
+| [0mNzGWLr](https://dongjinbao.com/worldquant/research.html?id=0mNzGWLr) | CHN · Alpha | ATOM | Analyst | CHN | TOP2000U | 1 | 2.35 | 1.32 | 10.11% | 32.28% | 5.91% | 2026-12-19 |
+| [2rXJ5n0w](https://dongjinbao.com/worldquant/research.html?id=2rXJ5n0w) | CHN · Alpha | ATOM | Risk | CHN | TOP2000U | 1 | 3.35 | 2.82 | 15.16% | 21.36% | 5.84% | 2026-12-19 |
+| [omRAEpxb](https://dongjinbao.com/worldquant/research.html?id=omRAEpxb) | USA · 量价+基本面+分析师 | 无此两类标识 | Analyst / Fundamental / Price Volume | USA | TOP3000 | 1 | 1.87 | 1.12 | 4.48% | 9.40% | 3.03% | 2026-12-19 |
+| [mL0qZg3X](https://dongjinbao.com/worldquant/research.html?id=mL0qZg3X) | USA · Super Alpha | 无此两类标识 |  | USA | TOP3000 | 1 | 2.57 | 1.43 | 5.45% | 17.49% | 2.26% | 2026-12-19 |
+| [JjW5V9Q2](https://dongjinbao.com/worldquant/research.html?id=JjW5V9Q2) | CHN · Alpha | ATOM | Model | CHN | TOP2000U | 1 | 2.27 | 1.87 | 8.51% | 8.75% | 17.53% | 2026-12-18 |
+| [O0M51Mdb](https://dongjinbao.com/worldquant/research.html?id=O0M51Mdb) | CHN · Alpha | ATOM | Macro | CHN | TOP2000U | 1 | 2.72 | 1.86 | 12.85% | 27.54% | 7.71% | 2026-12-18 |
+| [KP5wKeex](https://dongjinbao.com/worldquant/research.html?id=KP5wKeex) | CHN · Alpha | ATOM | Risk | CHN | TOP2000U | 1 | 2.30 | 1.34 | 9.60% | 28.40% | 8.64% | 2026-12-18 |
+| [QPNqxvZg](https://dongjinbao.com/worldquant/research.html?id=QPNqxvZg) | USA · Super Alpha | 无此两类标识 |  | USA | TOP1000 | 1 | 2.75 | 1.79 | 8.90% | 20.90% | 1.99% | 2026-12-18 |
+| [gJg72MRM](https://dongjinbao.com/worldquant/research.html?id=gJg72MRM) | USA · Alpha | ATOM | Sentiment | USA | TOP3000 | 1 | 1.86 | 1.14 | 4.72% | 11.95% | 3.16% | 2026-12-17 |
+| [le5JeYK8](https://dongjinbao.com/worldquant/research.html?id=le5JeYK8) | CHN · Alpha | ATOM | Model | CHN | TOP2000U | 1 | 2.08 | 1.69 | 8.29% | 8.21% | 13.95% | 2026-12-17 |
+| [d53e2jPX](https://dongjinbao.com/worldquant/research.html?id=d53e2jPX) | CHN · Alpha | ATOM | Macro | CHN | TOP2000U | 1 | 2.30 | 1.55 | 9.93% | 21.94% | 7.60% | 2026-12-17 |
+| [MPe9jLPa](https://dongjinbao.com/worldquant/research.html?id=MPe9jLPa) | CHN · Alpha | ATOM | Risk | CHN | TOP2000U | 1 | 2.47 | 1.62 | 11.87% | 27.68% | 7.71% | 2026-12-17 |
 | [2rXkj5Gw](https://dongjinbao.com/worldquant/research.html?id=2rXkj5Gw) | USA · Super Alpha | 未核验 |  | USA | TOP2000 | 1 | 2.69 | 1.59 | 6.84% | 19.56% | 2.69% | 2026-12-17 |
 | [MPeWwk7z](https://dongjinbao.com/worldquant/research.html?id=MPeWwk7z) | USA · Super Alpha | 无此两类标识 |  | USA | TOP1000 | 1 | 3.21 | 2.85 | 13.94% | 17.74% | 2.42% | 2026-12-16 |
 | [pwMr9voq](https://dongjinbao.com/worldquant/research.html?id=pwMr9voq) | CHN · Alpha | 未核验 |  | CHN | — | 1 | 3.00 | 2.51 | — | — | — | 2026-12-16 |
@@ -341,7 +354,7 @@
 | [1YjQaVYz](data/已提交/quality_intraday_reversal.md) | 盈利质量与日内反转混合 | 无此两类标识 | Fundamental / Price Volume | USA | TOP3000 | 1 | 2.61 | 1.54 | 13.14% | 37.80% | 3.50% | 2026-10-15 |
 | [LL5AgaRM](data/已提交/earnings_yield_trend_126.md) | 预期盈利收益率趋势 | 无此两类标识 | Analyst / Price Volume | USA | TOP3000 | 1 | 1.61 | 1.12 | 6.33% | 13.07% | 4.11% | 2026-10-15 |
 
-## 已回测（3018）
+## 已回测（3568）
 
 [浏览已回测记录](https://dongjinbao.com/worldquant/alpha.html?status=已回测)
 

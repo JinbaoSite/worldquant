@@ -136,6 +136,8 @@ def merge_research(root, rows):
         for r in read_rows(evidence):
             aid=r.pop('alpha_id')
             batch=r.pop('batch')
+            if batch.startswith('Super Alpha / '):
+                r['name'] = f"{r['region']} · Super Alpha"
             add(aid,r,'平台快照 / '+batch)
 
     for path in sorted([*root.glob('SUPER_ALPHA*.json'), *(root/'reports/super').rglob('SUPER_ALPHA*.json')], key=lambda p:p.name):
