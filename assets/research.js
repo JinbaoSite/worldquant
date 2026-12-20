@@ -3,8 +3,6 @@ const root = new URL(document.body.dataset.root, location.href);
 const listURL = new URL('alpha.html', root);
 const params = new URLSearchParams(location.search);
 const size = 25;
-const states = ['已提交','已回测','待提交','待优化','待回测','已归档'];
-const colors = ['#6db290','#97c9bc','#85aabd','#d7ad65','#aaa1cc','#839590'];
 const el = id => document.getElementById(id);
 const esc = value => String(value || '—').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const percent = v => v && Number.isFinite(Number(v)) ? (100 * Number(v)).toFixed(2) + '%' : '—';
@@ -13,7 +11,7 @@ function listLink(values) {
   for (const [key,value] of Object.entries(values)) if (value) url.searchParams.set(key,value);
   return url.href;
 }
-const listKeys = ['q', 'status', 'tag', 'region', 'category', 'universe', 'delay', 'page'];
+const listKeys = ['q', 'tag', 'region', 'category', 'universe', 'delay', 'page'];
 function listState() {
   return Object.fromEntries(listKeys.filter(key=>params.has(key)).map(key=>[key,params.get(key)]));
 }
@@ -28,7 +26,7 @@ function categoryCell(row) {
 }
 function detailLink(row) {
   const url=new URL('research.html',root);
-  url.searchParams.set(row.alpha_id ? 'id' : 'local',row.alpha_id || row.local_id);
+  url.searchParams.set('id',row.alpha_id);
   if (el('filters')) {
     for (const [key,value] of Object.entries(listState())) url.searchParams.set(key,value);
   }
@@ -36,45 +34,33 @@ function detailLink(row) {
 }
 function table(rows, compact=false) {
   const headers = compact
-    ? ['名称 / ID','状态','平台标识','市场','Sharpe','Fitness','更新日期']
-    : ['名称 / ID','数据类别','市场','Delay','股票池','Sharpe','Fitness','收益率','换手率','回撤','平台标识','状态','更新日期'];
+    ? ['名称 / ID','平台标识','市场','Sharpe','Fitness','更新日期']
+    : ['名称 / ID','数据类别','市场','Delay','股票池','Sharpe','Fitness','收益率','换手率','回撤','平台标识','更新日期'];
   return '<div class="scroll" tabindex="0"><table><thead><tr>'+headers.map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>{
     const href = esc(detailLink(r));
     const label = ['未核验','无此两类标识'].includes(r.platform_labels) ? 'quiet' : 'badge';
     const name = `<a class="name" href="${href}">${esc(r.name)}<span class="sub">${esc(r.alpha_id || r.local_id)}</span></a>`;
     const badge = `<span class="${label}">${esc(r.platform_labels)}</span>`;
     const cells = compact
-      ? [name, esc(r.status), badge, esc(r.region), esc(r.sharpe), esc(r.fitness)]
+      ? [name, badge, esc(r.region), esc(r.sharpe), esc(r.fitness)]
       : [name, categoryCell(r), esc(r.region), esc(r.delay), esc(r.universe), esc(r.sharpe),
-         esc(r.fitness), percent(r.returns), percent(r.turnover), percent(r.drawdown), badge, esc(r.status)];
+         esc(r.fitness), percent(r.returns), percent(r.turnover), percent(r.drawdown), badge];
     cells.push(esc(r.updated.slice(0,10)));
     return '<tr>'+cells.map(v=>'<td>'+v+'</td>').join('')+'</tr>';
   }).join('')+'</tbody></table></div>';
 }
 function home(rows) {
   el('total').textContent = rows.length.toLocaleString();
-  states.forEach((s,i)=>{
-    const count = rows.filter(r=>r.status===s).length;
-    const card = document.createElement('a');
-    card.href = listLink({status:s});
-    card.style.setProperty('--accent',colors[i]);
-    card.innerHTML = s+'<strong>'+count+'</strong>';
-    el('counts').append(card);
-    if (count) {
-      const segment = document.createElement('i');
-      segment.style.cssText = 'flex:'+count+';background:'+colors[i];
-      el('distribution').append(segment);
-    }
-  });
   const markets=new Map();
   for (const row of rows) markets.set(row.region,(markets.get(row.region)||0)+1);
+  el('coverage').textContent = '覆盖 '+markets.size+' 个市场';
   for (const [region,count] of [...markets].sort((a,b)=>b[1]-a[1])) {
     const a=document.createElement('a');
-    a.href=listLink({region,status:'全部'});
+    a.href=listLink({region});
     a.textContent=region+' · '+count.toLocaleString();
     el('markets').append(a);
   }
-  el('latest').innerHTML = table(rows.filter(r=>r.status!=='已归档').slice(0,5),true);
+  el('latest').innerHTML = table(rows.slice(0,5),true);
 }
 function catalog(rows) {
   const form = el('filters');
@@ -94,10 +80,9 @@ function catalog(rows) {
   for (const select of form.querySelectorAll('select')) {
     select.classList.toggle('applied', Boolean(select.value));
   }
-  const {q,status,tag} = filters;
+  const {q,tag} = filters;
   const query = q.trim().toLowerCase();
-  const hits = rows.filter(r=>(status ? status==='全部' || r.status===status : r.status!=='已归档')
-    && fields.every(field => !filters[field] || (field === 'category'
+  const hits = rows.filter(r=>fields.every(field => !filters[field] || (field === 'category'
       ? categoryNames(r.category).includes(filters.category) : r[field] === filters[field]))
     && (!tag || r.platform_labels.includes(tag))
     && [r.name,r.alpha_id,r.local_id].some(v=>v.toLowerCase().includes(query)));
@@ -139,15 +124,16 @@ function detail(rows) {
   for (const h of el('factor').querySelectorAll('h2')) if (titles[h.textContent.trim()]) h.textContent=titles[h.textContent.trim()];
 }
 async function researchDetail(rows) {
-  const aid=params.get('id');
+  const id=params.get('id');
   const local=params.get('local');
-  const row=aid ? rows.find(r=>r.alpha_id===aid) : rows.find(r=>local && r.local_id===local);
+  const row=id ? rows.find(r=>r.alpha_id===id) : rows.find(r=>local && r.local_id===local);
   const section=el('research-detail');
   el('back').href=listLink(listState());
   if (!row) {
-    section.textContent='未找到这个 Alpha。';
+    section.textContent='已提交的因子库中未找到这个 Alpha。';
     return;
   }
+  const aid=row.alpha_id;
   if (row.detail.endsWith('.md')) {
     const card=new URL(row.detail.replace(/\.md$/,'.html'),root);
     card.search=new URLSearchParams(listState()).toString();
@@ -164,14 +150,13 @@ async function researchDetail(rows) {
     '<table>'+fields.map(([label,v])=>'<tr><th>'+label+'</th><td>'+esc(v)+'</td></tr>').join('')+'</table>'+
     (data.expression?'<h2>因子表达式</h2><pre>'+esc(data.expression)+'</pre>':'')+
     (data.hypothesis?'<h2>研究逻辑</h2><p>'+esc(data.hypothesis)+'</p>':'')+
-    (data.fail_reason?'<h2>未通过检查</h2><p>'+esc(data.fail_reason)+'</p>':'')+
     '<h2>记录来源</h2><ul>'+data.sources.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ul>';
   document.title=aid+' · '+row.name;
 }
 async function start() {
   const response=await fetch(new URL('assets/catalog.json',root));
   if (!response.ok) throw Error('catalog');
-  const rows=await response.json();
+  const rows=(await response.json()).filter(r=>r.status==='已提交' && r.alpha_id);
   if(el('research-detail')) await researchDetail(rows);
   else if(el('filters')) catalog(rows);
   else if(el('factor')) detail(rows);

@@ -1,0 +1,345 @@
+﻿local_id,alpha_id,name,status,platform_labels,region,universe,delay,category,sharpe,fitness,returns,turnover,drawdown,self_corr,updated,detail
+N1JRPEgw,N1JRPEgw,CHN · Alpha,已提交,ATOM,CHN,TOP2000U,1,Fundamental,2.34,1.66,0.0937,0.1864,0.072,,2026-12-20T05:55:09+00:00,research.html?id=N1JRPEgw
+LLmd8PY6,LLmd8PY6,CHN · Alpha,已提交,ATOM,CHN,TOP2000U,1,Macro,2.17,1.77,0.1038,0.1562,0.1073,,2026-12-20T05:50:45+00:00,research.html?id=LLmd8PY6
+gJg9Pjpv,gJg9Pjpv,USA · Alpha,已提交,ATOM,USA,TOP3000,1,Institutions,2.19,1.11,0.0465,0.1806,0.0316,,2026-12-20T05:29:23+00:00,research.html?id=gJg9Pjpv
+xA2dYWjl,xA2dYWjl,CHN · Alpha,已提交,ATOM,CHN,TOP2000U,1,Model,2.69,2.37,0.0974,0.0975,0.1068,,2026-12-20T05:11:09+00:00,research.html?id=xA2dYWjl
+0mNE10Ar,0mNE10Ar,USA · Super Alpha,已提交,无此两类标识,USA,TOP2000,1,未核验,2.96,1.89,0.0752,0.1841,0.0333,,2026-12-20T01:11:26+00:00,research.html?id=0mNE10Ar
+1YlJGnQm,1YlJGnQm,CHN · Alpha,已提交,ATOM,CHN,TOP2000U,1,Fundamental,2.23,1.23,0.0993,0.3277,0.1464,,2026-12-19T08:42:12+00:00,research.html?id=1YlJGnQm
+0mNzGWLr,0mNzGWLr,CHN · Alpha,已提交,ATOM,CHN,TOP2000U,1,Analyst,2.35,1.32,0.1011,0.3228,0.0591,,2026-12-19T08:32:54+00:00,research.html?id=0mNzGWLr
+2rXJ5n0w,2rXJ5n0w,CHN · Alpha,已提交,ATOM,CHN,TOP2000U,1,Risk,3.35,2.82,0.1516,0.2136,0.0584,,2026-12-19T08:26:59+00:00,research.html?id=2rXJ5n0w
+omRAEpxb,omRAEpxb,USA · 量价+基本面+分析师,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,1.87,1.12,0.0448,0.094,0.0303,,2026-12-19T03:02:06+00:00,research.html?id=omRAEpxb
+mL0qZg3X,mL0qZg3X,USA · Super Alpha,已提交,无此两类标识,USA,TOP3000,1,未核验,2.57,1.43,0.0545,0.1749,0.0226,,2026-12-19T01:17:23+00:00,research.html?id=mL0qZg3X
+JjW5V9Q2,JjW5V9Q2,CHN · Alpha,已提交,ATOM,CHN,TOP2000U,1,Model,2.27,1.87,0.0851,0.0875,0.1753,,2026-12-18T12:11:20+00:00,research.html?id=JjW5V9Q2
+O0M51Mdb,O0M51Mdb,CHN · Alpha,已提交,ATOM,CHN,TOP2000U,1,Macro,2.72,1.86,0.1285,0.2754,0.0771,,2026-12-18T12:09:48+00:00,research.html?id=O0M51Mdb
+KP5wKeex,KP5wKeex,CHN · Alpha,已提交,ATOM,CHN,TOP2000U,1,Risk,2.30,1.34,0.096,0.284,0.0864,,2026-12-18T12:03:00+00:00,research.html?id=KP5wKeex
+QPNqxvZg,QPNqxvZg,USA · Super Alpha,已提交,无此两类标识,USA,TOP1000,1,未核验,2.75,1.79,0.089,0.209,0.0199,,2026-12-18T01:13:51+00:00,research.html?id=QPNqxvZg
+gJg72MRM,gJg72MRM,USA · Alpha,已提交,ATOM,USA,TOP3000,1,Sentiment,1.86,1.14,0.0472,0.1195,0.0316,,2026-12-17T13:52:07+00:00,research.html?id=gJg72MRM
+le5JeYK8,le5JeYK8,CHN · Alpha,已提交,ATOM,CHN,TOP2000U,1,Model,2.08,1.69,0.0829,0.0821,0.1395,,2026-12-17T09:17:55+00:00,research.html?id=le5JeYK8
+d53e2jPX,d53e2jPX,CHN · Alpha,已提交,ATOM,CHN,TOP2000U,1,Macro,2.30,1.55,0.0993,0.2194,0.076,,2026-12-17T09:08:30+00:00,research.html?id=d53e2jPX
+MPe9jLPa,MPe9jLPa,CHN · Alpha,已提交,ATOM,CHN,TOP2000U,1,Risk,2.47,1.62,0.1187,0.2768,0.0771,,2026-12-17T09:07:38+00:00,research.html?id=MPe9jLPa
+2rXkj5Gw,2rXkj5Gw,USA · Super Alpha,已提交,未核验,USA,TOP2000,1,未核验,2.69,1.59,0.0684,0.1956,0.0269,,2026-12-17T01:35:35+00:00,research.html?id=2rXkj5Gw
+MPeWwk7z,MPeWwk7z,USA · Super Alpha,已提交,无此两类标识,USA,TOP1000,1,未核验,3.21,2.85,0.1394,0.1774,0.0242,,2026-12-16T01:42:49+00:00,research.html?id=MPeWwk7z
+pwMr9voq,pwMr9voq,CHN · Alpha,已提交,未核验,CHN,,1,未核验,3.00,2.51,,,,,2026-12-16,research.html?id=pwMr9voq
+pwMAw6kx,pwMAw6kx,CHN · Alpha,已提交,未核验,CHN,,1,未核验,2.83,2.29,,,,,2026-12-16,research.html?id=pwMAw6kx
+XgvQ3AZx,XgvQ3AZx,CHN · Alpha,已提交,未核验,CHN,,1,未核验,2.73,2.82,,,,,2026-12-16,research.html?id=XgvQ3AZx
+6XoVkaQY,6XoVkaQY,CHN · Alpha,已提交,未核验,CHN,,1,未核验,3.15,2.71,,,,,2026-12-16,research.html?id=6XoVkaQY
+3qkq6x2N,3qkq6x2N,CHN · Alpha,已提交,无此两类标识,CHN,TOP2000U,1,Analyst / Other / Price Volume,2.27,2.24,0.122,0.0982,0.1233,,2026-12-15T10:44:54+00:00,research.html?id=3qkq6x2N
+58A869J6,58A869J6,CHN · Alpha,已提交,无此两类标识,CHN,TOP2000U,1,Analyst / Model / Other / Price Volume / Risk,2.43,1.85,0.09,0.1556,0.0486,,2026-12-15T10:44:53+00:00,research.html?id=58A869J6
+P0YJmG1x,P0YJmG1x,CHN · Analyst,已提交,无此两类标识,CHN,TOP2000U,1,Analyst / Model / Price Volume,2.76,2.75,0.1237,0.0722,0.0763,,2026-12-15T08:47:05+00:00,research.html?id=P0YJmG1x
+vRpKLvpd,vRpKLvpd,USA · Analyst,已提交,无此两类标识,USA,TOP3000,0,Analyst / Price Volume,4.25,2.72,0.0974,0.2381,0.0208,,2026-12-15T06:46:16+00:00,research.html?id=vRpKLvpd
+j2oqPjAE,j2oqPjAE,USA · Alpha,已提交,无此两类标识,USA,TOP3000,1,Price Volume / Sentiment,1.80,1.01,0.0395,0.1169,0.0211,,2026-12-15T03:03:55+00:00,research.html?id=j2oqPjAE
+xAVe5a2l,xAVe5a2l,USA · Super Alpha,已提交,无此两类标识,USA,TOP2000,1,未核验,2.77,1.65,0.0641,0.1799,0.0174,,2026-12-15T02:38:17+00:00,research.html?id=xAVe5a2l
+omReNpLJ,omReNpLJ,USA · 量价+基本面,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.18,1.39,0.0615,0.1523,0.0295,,2026-12-15T02:38:17+00:00,research.html?id=omReNpLJ
+RR9w36Eg,RR9w36Eg,USA · Super Alpha,已提交,无此两类标识,USA,TOP2000,1,未核验,2.99,2.77,0.1071,0.1251,0.0241,,2026-12-15T02:38:17+00:00,research.html?id=RR9w36Eg
+58rVENrz,58rVENrz,USA · 量价+基本面,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,1.82,1.03,0.054,0.1694,0.0332,,2026-12-15T02:38:17+00:00,research.html?id=58rVENrz
+vRZxYJq3,vRZxYJq3,USA · 量价+基本面+分析师,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Option / Price Volume,1.91,1.16,0.0561,0.151,0.0264,,2026-12-15T02:38:16+00:00,research.html?id=vRZxYJq3
+kqvPed6O,kqvPed6O,USA · Alpha,已提交,ATOM、Power Pool,USA,TOP1000,1,Price Volume,1.59,0.82,0.0701,0.2664,0.0946,,2026-12-15T02:38:16+00:00,research.html?id=kqvPed6O
+P0xWplZM,P0xWplZM,USA · 量价+基本面,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,1.88,1.13,0.0589,0.1643,0.0555,,2026-12-15T02:38:16+00:00,research.html?id=P0xWplZM
+npmpJpOd,npmpJpOd,USA · Super Alpha,已提交,无此两类标识,USA,TOP3000,1,未核验,3.2,1.77,0.1182,0.3849,0.0265,,2026-12-15T02:38:15+00:00,research.html?id=npmpJpOd
+6XZblLJP,6XZblLJP,USA · 量价+基本面,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Model / Price Volume,2.57,2.07,0.0841,0.1298,0.0282,,2026-12-15T02:38:15+00:00,research.html?id=6XZblLJP
+6XZbAK9p,6XZbAK9p,USA · 量价+基本面,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume / Social Media,1.93,1.29,0.0577,0.129,0.039,,2026-12-15T02:38:15+00:00,research.html?id=6XZbAK9p
+YP8kJYwo,YP8kJYwo,CHN · Alpha,已提交,无此两类标识,CHN,TOP2000U,1,Other / Price Volume,2.64,2.77,0.138,0.1249,0.19,,2026-12-15T02:32:11+00:00,research.html?id=YP8kJYwo
+O0RmXnKq,O0RmXnKq,CHN · Alpha,已提交,无此两类标识,CHN,TOP2000U,1,Other / Price Volume,3.15,3.23,0.1587,0.1511,0.0777,,2026-12-15T02:32:11+00:00,research.html?id=O0RmXnKq
+1YOnqKRR,1YOnqKRR,CHN · Alpha,已提交,无此两类标识,CHN,TOP2000U,1,Model / Other / Price Volume,2.82,3.08,0.1488,0.1085,0.0598,,2026-12-15T02:32:11+00:00,research.html?id=1YOnqKRR
+j2od5GKo,j2od5GKo,CHN · Alpha,已提交,无此两类标识,CHN,TOP2000U,1,Model / Price Volume,2.85,2.84,0.124,0.0724,0.0774,,2026-12-15T02:32:10+00:00,research.html?id=j2od5GKo
+RR9kRgYd,RR9kRgYd,CHN · Alpha,已提交,无此两类标识,CHN,TOP2000U,1,Model / Other / Price Volume,2.99,3.15,0.1389,0.0939,0.1272,,2026-12-15T02:32:10+00:00,research.html?id=RR9kRgYd
+88V6WxZ7,88V6WxZ7,CHN · Alpha,已提交,无此两类标识,CHN,TOP2000U,1,Model / Price Volume,3.23,3.55,0.1513,0.0655,0.0959,,2026-12-15T02:32:10+00:00,research.html?id=88V6WxZ7
+npmO12W8,npmO12W8,CHN · Alpha,已提交,无此两类标识,CHN,TOP2000U,1,Model / Other / Price Volume,3.03,2.81,0.1215,0.1413,0.0491,,2026-12-15T02:32:09+00:00,research.html?id=npmO12W8
+kqvLx0X6,kqvLx0X6,CHN · Alpha,已提交,无此两类标识,CHN,TOP2000U,1,Model / Other / Price Volume,3.65,4.30,0.1737,0.0846,0.1131,,2026-12-15T02:32:09+00:00,research.html?id=kqvLx0X6
+P0xXJz8K,P0xXJz8K,CHN · Alpha,已提交,无此两类标识,CHN,TOP2000U,1,Model / Other / Price Volume,3.84,4.44,0.1673,0.0616,0.0403,,2026-12-15T02:32:09+00:00,research.html?id=P0xXJz8K
+RR9kJ8kb,RR9kJ8kb,CHN · Alpha,已提交,无此两类标识,CHN,TOP2000U,1,Model / Other / Price Volume,3.08,3.08,0.1251,0.0615,0.0751,,2026-12-15T02:32:08+00:00,research.html?id=RR9kJ8kb
+6XZYn9EO,6XZYn9EO,CHN · Alpha,已提交,无此两类标识,CHN,TOP2000U,1,Model / Other / Price Volume,3.04,2.92,0.1154,0.082,0.0535,,2026-12-15T02:32:08+00:00,research.html?id=6XZYn9EO
+LLEKLYQe,LLEKLYQe,USA · Super Alpha,已提交,无此两类标识,USA,TOP1000,1,未核验,3.08,2.57,0.1167,0.1678,0.0351,,2026-12-15T02:32:05+00:00,research.html?id=LLEKLYQe
+e7NnvXod,e7NnvXod,USA · Alpha,已提交,无此两类标识,USA,TOP3000,1,未核验,3.46,2.71,0.0795,0.13,0.0187,,2026-12-15T02:28:21+00:00,research.html?id=e7NnvXod
+3q1vbzz6,3q1vbzz6,USA · Super Alpha,已提交,无此两类标识,USA,TOP1000,1,未核验,2.48,1.64,0.0878,0.1999,0.0244,,2026-12-14T01:40:50+00:00,research.html?id=3q1vbzz6
+P0xzgNN7,P0xzgNN7,USA · Super Alpha,已提交,无此两类标识,USA,TOP1000,1,未核验,3.16,2.89,0.1385,0.1652,0.0299,,2026-12-13T01:40:29+00:00,research.html?id=P0xzgNN7
+omRel17v,omRel17v,USA · 量价+基本面,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume / Social Media,1.74,1.00,0.0415,0.091,0.0259,,2026-12-12,research.html?id=omRel17v
+xAV6n0Eq,xAV6n0Eq,USA · 量价+基本面+分析师,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,1.97,1.35,0.061,0.1299,0.0315,,2026-12-11,research.html?id=xAV6n0Eq
+QPOdGJYr,QPOdGJYr,USA · 量价+基本面,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.10,1.50,0.0667,0.1299,0.0378,,2026-12-11,research.html?id=QPOdGJYr
+58rbqYxz,58rbqYxz,USA · 量价+基本面,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.01,1.45,0.0652,0.1177,0.0417,,2026-12-11,research.html?id=58rbqYxz
+1YOVLekM,1YOVLekM,GLB · Alpha,已提交,ATOM、Power Pool,GLB,TOP3000,1,Other,2.86,1.68,0.0846,0.2453,0.0474,,2026-12-10T08:21:52+00:00,research.html?id=1YOVLekM
+vRZ5bvQz,vRZ5bvQz,ASI · Alpha,已提交,Power Pool,ASI,MINVOL1M,1,Analyst / Other,3.40,2.07,0.0988,0.2661,0.0246,,2026-12-10T07:56:51+00:00,research.html?id=vRZ5bvQz
+j2onOL5o,j2onOL5o,USA · Alpha,已提交,无此两类标识,USA,TOP2000,1,未核验,3.2,2.73,0.0988,0.1362,0.0229,,2026-12-09T01:28:41+00:00,research.html?id=j2onOL5o
+xAl5bkLw,xAl5bkLw,USA · 量价+基本面,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.10,1.35,0.0545,0.1318,0.0459,,2026-12-09,research.html?id=xAl5bkLw
+pwWe2rp3,pwWe2rp3,USA · 量价+基本面+分析师,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.19,1.65,0.071,0.1215,0.0399,,2026-12-09,research.html?id=pwWe2rp3
+A1LExEkE,A1LExEkE,USA · 量价+基本面,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Model / Option / Price Volume / Social Media,1.99,1.40,0.0619,0.103,0.0621,,2026-12-09,research.html?id=A1LExEkE
+e7NK9w8N,e7NK9w8N,ASI · Alpha,已提交,Power Pool,ASI,MINVOL10M,1,Model / Other,2.64,2.23,0.1123,0.158,0.0423,,2026-12-08T01:25:19+00:00,research.html?id=e7NK9w8N
+d5YmjXpJ,d5YmjXpJ,USA · Alpha,已提交,无此两类标识,USA,TOP3000,1,未核验,3.59,2.38,0.1221,0.2775,0.0242,,2026-12-08T01:12:02+00:00,research.html?id=d5YmjXpJ
+vRZxOkwA,vRZxOkwA,USA · 量价+基本面+期权,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,1.60,1.09,0.0583,0.0652,0.0506,,2026-12-08,research.html?id=vRZxOkwA
+ZYgqQObZ,ZYgqQObZ,USA · 量价+基本面+期权,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Model / Option / Price Volume,1.89,1.24,0.0557,0.129,0.0417,,2026-12-08,research.html?id=ZYgqQObZ
+XgVwnroa,XgVwnroa,GLB · Alpha,已提交,无此两类标识,GLB,TOP3000,1,Model / Other,2.68,1.55,0.0832,0.2494,0.0376,,2026-12-07T12:46:29+00:00,research.html?id=XgVwnroa
+XgVq1GRz,XgVq1GRz,USA · Alpha,已提交,无此两类标识,USA,TOP3000,1,未核验,3.42,2.87,0.091,0.1293,0.0287,,2026-12-07T01:12:35+00:00,research.html?id=XgVq1GRz
+88VqzkVW,88VqzkVW,USA · 量价+基本面,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Model / Price Volume,2.16,1.41,0.0534,0.0839,0.0335,,2026-12-07,research.html?id=88VqzkVW
+0mxW7kNq,0mxW7kNq,USA · 量价+基本面,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.07,1.53,0.0682,0.0859,0.0526,,2026-12-07,research.html?id=0mxW7kNq
+N1L1wgpg,N1L1wgpg,USA · Super Alpha,已提交,无此两类标识,USA,TOP3000,1,未核验,3.14,2.23,0.0669,0.1332,0.0156,,2026-12-06T01:02:55+00:00,research.html?id=N1L1wgpg
+zqgMP3QO,zqgMP3QO,USA · 量价+基本面,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Model / Price Volume,2.25,1.55,0.0592,0.1189,0.03,,2026-12-06,research.html?id=zqgMP3QO
+vRZqm36Q,vRZqm36Q,USA · 量价+基本面,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.14,1.51,0.0624,0.1249,0.0267,,2026-12-06,research.html?id=vRZqm36Q
+YP8rkkdl,YP8rkkdl,USA · 量价+基本面,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Model / Price Volume,2.08,1.30,0.049,0.0785,0.0265,,2026-12-06,research.html?id=YP8rkkdl
+XgVrK5Ob,XgVrK5Ob,USA · 量价+基本面+分析师,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,1.83,1.13,0.0553,0.146,0.0389,,2026-12-06,research.html?id=XgVrK5Ob
+e7Nlg0od,e7Nlg0od,USA · 量价+基本面,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Model / Price Volume,2.10,1.48,0.0625,0.12,0.0281,,2026-12-05,research.html?id=e7Nlg0od
+A1eRKrvR,A1eRKrvR,USA · 量价+基本面+期权,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.36,1.72,0.0665,0.1209,0.0311,,2026-12-05,research.html?id=A1eRKrvR
+MPgvnbZr,MPgvnbZr,USA · Super Alpha,已提交,无此两类标识,USA,TOP3000,1,未核验,2.27,1.36,0.0446,0.078,0.0298,,2026-12-04T01:06:21+00:00,research.html?id=MPgvnbZr
+KPVZVYV1,KPVZVYV1,USA · 量价+基本面,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,1.91,1.26,0.0543,0.0867,0.0551,,2026-12-03T02:43:46+00:00,research.html?id=KPVZVYV1
+6XGNMWZ7,6XGNMWZ7,USA · 量价+基本面,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,1.97,1.45,0.0677,0.1255,0.0531,,2026-12-03T02:40:25+00:00,research.html?id=6XGNMWZ7
+E5mxQxqR,E5mxQxqR,USA · 量价+基本面,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,1.98,1.42,0.0642,0.1247,0.0702,,2026-12-03T02:39:08+00:00,research.html?id=E5mxQxqR
+78GlzmNL,78GlzmNL,USA · 量价+基本面,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,1.87,1.17,0.0489,0.0672,0.0347,,2026-12-03T01:21:55+00:00,research.html?id=78GlzmNL
+zqA21ZQG,zqA21ZQG,USA · Alpha,已提交,无此两类标识,USA,TOP3000,1,未核验,3.57,2.48,0.0779,0.1614,0.018,,2026-12-02T07:51:04+00:00,research.html?id=zqA21ZQG
+wpN3XMpx,wpN3XMpx,USA · Alpha,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Option / Price Volume,2.10,1.41,0.0653,0.1441,0.0273,,2026-12-02T02:56:26+00:00,research.html?id=wpN3XMpx
+WjY3mwJZ,WjY3mwJZ,USA · Alpha,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.08,1.47,0.0703,0.1414,0.0358,,2026-12-02T02:36:04+00:00,research.html?id=WjY3mwJZ
+e71NpLe6,e71NpLe6,HKG · Alpha,已提交,无此两类标识,HKG,TOP800,1,Model / Price Volume,2.18,2.21,0.1384,0.1345,0.0898,,2026-12-02T01:53:53+00:00,research.html?id=e71NpLe6
+lowcorr_r264_09,j2V8AO79,低相关多源组合 R264-09,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.41,1.5,0.0776,0.2004,0.0235,,2026-12-01T03:03:04.230241+00:00,data/已提交/lowcorr_r264_09.md
+lowcorr_r265_24,88GPNLxo,低相关多源组合 R265-24,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume / Social Media,2.41,1.66,0.1043,0.2207,0.0326,,2026-12-01T03:03:04.229433+00:00,data/已提交/lowcorr_r265_24.md
+lowcorr_r265_01,vRY2knPA,低相关多源组合 R265-01,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Price Volume,2.45,1.32,0.1178,0.4061,0.0762,,2026-12-01T03:03:04.228616+00:00,data/已提交/lowcorr_r265_01.md
+lowcorr_r267_16,QPWKY32X,低相关多源组合 R267-16,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Price Volume,2.54,2.0,0.084,0.1355,0.0302,,2026-12-01T03:03:04.227752+00:00,data/已提交/lowcorr_r267_16.md
+lowcorr_r264_01,np6PKkdx,低相关多源组合 R264-01,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.67,2.34,0.0959,0.1189,0.0247,,2026-12-01T03:03:04.226605+00:00,data/已提交/lowcorr_r264_01.md
+lowcorr_r233_02,1YWGR0jX,低相关多源组合 R233-02,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.4,1.94,0.0818,0.1089,0.0325,,2026-11-30T03:03:25.147090+00:00,data/已提交/lowcorr_r233_02.md
+lowcorr_r233_07,wpoNkmV6,低相关多源组合 R233-07,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Price Volume,2.4,1.98,0.0855,0.119,0.0252,,2026-11-30T03:03:25.146129+00:00,data/已提交/lowcorr_r233_07.md
+lowcorr_r233_09,vRAYX8AG,低相关多源组合 R233-09,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume / Social Media,2.41,1.56,0.0782,0.1875,0.0315,,2026-11-30T03:03:25.145213+00:00,data/已提交/lowcorr_r233_09.md
+lowcorr_r251_03,6XGxoZ6Y,低相关多源组合 R251-03,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.41,2.05,0.0905,0.1129,0.0273,,2026-11-30T03:03:25.099837+00:00,data/已提交/lowcorr_r251_03.md
+lowcorr_r262_01,qM5NM2Gv,低相关多源组合 R262-01,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.77,2.16,0.1202,0.1968,0.0469,,2026-11-30T03:03:25.097372+00:00,data/已提交/lowcorr_r262_01.md
+lowcorr_r232_05,9qlEvaxq,低相关多源组合 R232-05,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Price Volume,2.41,2.08,0.0933,0.0393,0.0291,,2026-11-29T03:02:34.014183+00:00,data/已提交/lowcorr_r232_05.md
+lowcorr_r238_20,leaml5Yn,低相关多源组合 R238-20,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.41,2.15,0.0996,0.1169,0.028,,2026-11-29T03:02:34.012912+00:00,data/已提交/lowcorr_r238_20.md
+lowcorr_r257_04,2rGJmVaY,低相关多源组合 R257-04,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Option / Price Volume,2.45,1.88,0.1063,0.1801,0.0319,,2026-11-29T03:02:34.011626+00:00,data/已提交/lowcorr_r257_04.md
+lowcorr_r256_24,58GMr7ao,低相关多源组合 R256-24,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.49,1.74,0.0852,0.1751,0.0321,,2026-11-29T03:02:34.008610+00:00,data/已提交/lowcorr_r256_24.md
+lowcorr_r257_12,LL8kMEx9,低相关多源组合 R257-12,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.5,1.97,0.0865,0.1388,0.0304,,2026-11-29T03:02:34.006770+00:00,data/已提交/lowcorr_r257_12.md
+lowcorr_r232_04,P05MWX0K,低相关多源组合 R232-04,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Model / Price Volume,2.42,1.45,0.0851,0.2369,0.0245,,2026-11-28T03:02:17.530921+00:00,data/已提交/lowcorr_r232_04.md
+lowcorr_r253_02,ZYXlZdrd,低相关多源组合 R253-02,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.43,1.5,0.113,0.2947,0.0371,,2026-11-28T03:02:17.530000+00:00,data/已提交/lowcorr_r253_02.md
+lowcorr_r248_05,O06ezM9v,低相关多源组合 R248-05,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume / Social Media,2.44,1.98,0.084,0.1275,0.0349,,2026-11-28T03:02:17.529150+00:00,data/已提交/lowcorr_r248_05.md
+lowcorr_r250_09,legx9Zxn,低相关多源组合 R250-09,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Price Volume,2.45,1.65,0.084,0.1851,0.0335,,2026-11-28T03:02:17.528291+00:00,data/已提交/lowcorr_r250_09.md
+lowcorr_r252_01,akRPJ199,低相关多源组合 R252-01,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.6,1.62,0.0933,0.2393,0.0558,,2026-11-28T03:02:17.526542+00:00,data/已提交/lowcorr_r252_01.md
+lowcorr_r238_16,1YWMdmYK,低相关多源组合 R238-16,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.45,1.76,0.091,0.177,0.0504,,2026-11-27T03:01:55.567294+00:00,data/已提交/lowcorr_r238_16.md
+lowcorr_r249_05,d59qzkkj,低相关多源组合 R249-05,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.45,1.96,0.0959,0.1504,0.045,,2026-11-27T03:01:55.566512+00:00,data/已提交/lowcorr_r249_05.md
+lowcorr_r247_01,pwWrvO5X,低相关多源组合 R247-01,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.45,2.04,0.0864,0.0921,0.0293,,2026-11-27T03:01:55.565660+00:00,data/已提交/lowcorr_r247_01.md
+lowcorr_r250_01,legx5xEO,低相关多源组合 R250-01,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.58,1.95,0.0863,0.1508,0.0268,,2026-11-27T03:01:55.564470+00:00,data/已提交/lowcorr_r250_01.md
+lowcorr_r248_04,GrQVK7N5,低相关多源组合 R248-04,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.58,2.02,0.0765,0.0985,0.0277,,2026-11-27T03:01:55.563593+00:00,data/已提交/lowcorr_r248_04.md
+lowcorr_r239_16,0mPJEeXG,低相关多源组合 R239-16,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.46,1.37,0.1052,0.3382,0.0304,,2026-11-26T13:53:32.987646+00:00,data/已提交/lowcorr_r239_16.md
+lowcorr_r240_05,A1LjdGgW,低相关多源组合 R240-05,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Model / Price Volume,2.46,2.03,0.0853,0.1063,0.0248,,2026-11-26T13:53:32.986788+00:00,data/已提交/lowcorr_r240_05.md
+lowcorr_r244_01,wpNx9mxv,低相关多源组合 R244-01,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.48,1.82,0.1046,0.1943,0.0472,,2026-11-26T13:53:32.985935+00:00,data/已提交/lowcorr_r244_01.md
+lowcorr_r245_02,1YGbjE0W,低相关多源组合 R245-02,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Model / Price Volume,2.49,2.02,0.082,0.0509,0.0356,,2026-11-26T13:53:32.985041+00:00,data/已提交/lowcorr_r245_02.md
+lowcorr_r241_12,zqAKXX3O,低相关多源组合 R241-12,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.5,1.79,0.0822,0.1598,0.0347,,2026-11-26T13:53:32.984087+00:00,data/已提交/lowcorr_r241_12.md
+lowcorr_r239_02,qM7RAo11,低相关多源组合 R239-02,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Option / Price Volume,2.53,1.66,0.0779,0.1802,0.0311,,2026-11-25T02:18:25.351936+00:00,data/已提交/lowcorr_r239_02.md
+lowcorr_r241_15,akRjXm2x,低相关多源组合 R241-15,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.54,2.18,0.0917,0.1069,0.0341,,2026-11-25T02:18:25.351111+00:00,data/已提交/lowcorr_r241_15.md
+lowcorr_r240_01,QPWZXY3G,低相关多源组合 R240-01,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.56,2.38,0.1124,0.1303,0.0479,,2026-11-25T02:18:25.350275+00:00,data/已提交/lowcorr_r240_01.md
+lowcorr_r241_01,1YGkEGxk,低相关多源组合 R241-01,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Model / Option / Price Volume,2.57,2.06,0.0806,0.086,0.0201,,2026-11-25T02:18:25.349432+00:00,data/已提交/lowcorr_r241_01.md
+lowcorr_r237_01,1YWM7eRM,低相关多源组合 R237-01,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Price Volume,2.76,1.91,0.1499,0.3141,0.0518,,2026-11-25T02:18:25.347501+00:00,data/已提交/lowcorr_r237_01.md
+lowcorr_r624_37,KPg1bAKz,低相关多源组合 R624-37,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,1.68,1.13,0.0567,0.0813,0.043,,2026-11-24T04:26:17.238054+00:00,data/已提交/lowcorr_r624_37.md
+lowcorr_r624_36,omadKraJ,低相关多源组合 R624-36,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,1.75,1.06,0.0552,0.1504,0.0529,,2026-11-24T04:26:17.237190+00:00,data/已提交/lowcorr_r624_36.md
+lowcorr_r624_27,0mPJ7Rg2,低相关多源组合 R624-27,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Price Volume,1.86,1.2,0.0521,0.1048,0.0373,,2026-11-24T04:26:17.236378+00:00,data/已提交/lowcorr_r624_27.md
+lowcorr_r624_14,GrmRwYb3,低相关多源组合 R624-14,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Option / Price Volume,1.81,1.15,0.0619,0.1525,0.0382,,2026-11-24T04:26:17.235545+00:00,data/已提交/lowcorr_r624_14.md
+lowcorr_r624_10,kqaA3Egg,低相关多源组合 R624-10,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,1.91,1.15,0.0683,0.187,0.0279,,2026-11-24T04:26:17.234612+00:00,data/已提交/lowcorr_r624_10.md
+lowcorr_r624_09,88NwL08X,低相关多源组合 R624-09,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,1.96,1.29,0.0888,0.204,0.0482,,2026-11-24T04:26:17.233716+00:00,data/已提交/lowcorr_r624_09.md
+lowcorr_r624_07,akapO9mW,低相关多源组合 R624-07,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Price Volume,1.98,1.37,0.0888,0.1855,0.0374,,2026-11-24T04:26:17.232851+00:00,data/已提交/lowcorr_r624_07.md
+lowcorr_r624_05,LLKQRzGe,低相关多源组合 R624-05,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Model / Price Volume,1.92,1.35,0.0621,0.0624,0.0296,,2026-11-24T04:26:17.231997+00:00,data/已提交/lowcorr_r624_05.md
+lowcorr_r624_04,2r5YKWvw,低相关多源组合 R624-04,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.1,1.55,0.0937,0.1723,0.0493,,2026-11-24T04:26:17.231122+00:00,data/已提交/lowcorr_r624_04.md
+lowcorr_r624_01,rK7xW0Lo,低相关多源组合 R624-01,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,1.96,1.25,0.075,0.1849,0.0396,,2026-11-24T04:26:17.230041+00:00,data/已提交/lowcorr_r624_01.md
+lowcorr_r232_09,A1xQWlGl,低相关多源组合 R232-09,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.43,1.71,0.0773,0.1565,0.026,,2026-11-24T03:58:24.983262+00:00,data/已提交/lowcorr_r232_09.md
+lowcorr_r232_11,O0WJYWq1,低相关多源组合 R232-11,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.48,2.03,0.0942,0.141,0.0294,,2026-11-24T03:58:24.789132+00:00,data/已提交/lowcorr_r232_11.md
+lowcorr_r233_05,rK70wxg8,低相关多源组合 R233-05,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.49,1.72,0.0968,0.2028,0.0336,,2026-11-24T03:52:45.964160+00:00,data/已提交/lowcorr_r233_05.md
+lowcorr_r233_06,wpoNAr5Q,低相关多源组合 R233-06,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.65,1.65,0.0778,0.2015,0.0363,,2026-11-24T03:52:45.963392+00:00,data/已提交/lowcorr_r233_06.md
+lowcorr_r233_03,58JG12oz,低相关多源组合 R233-03,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.65,2.29,0.1094,0.1466,0.0287,,2026-11-24T03:52:45.962516+00:00,data/已提交/lowcorr_r233_03.md
+lowcorr_r233_04,mLaKNGdx,低相关多源组合 R233-04,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.65,2.38,0.1007,0.1223,0.0316,,2026-11-24T03:52:45.961632+00:00,data/已提交/lowcorr_r233_04.md
+lowcorr_r233_01,j2aVJxWE,低相关多源组合 R233-01,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume / Social Media,2.72,2.11,0.098,0.1626,0.025,,2026-11-24T03:52:45.960390+00:00,data/已提交/lowcorr_r233_01.md
+lowcorr_r230_19,npa2bg8d,低相关多源组合 R230-19,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.41,2.01,0.0976,0.1403,0.031,,2026-11-19T08:41:25.468962+00:00,data/已提交/lowcorr_r230_19.md
+lowcorr_r220_07,RRedkO70,低相关多源组合 R220-07,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.42,1.65,0.0643,0.139,0.0272,,2026-11-19T08:41:25.468148+00:00,data/已提交/lowcorr_r220_07.md
+lowcorr_r221_07,78YJadex,低相关多源组合 R221-07,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.44,1.69,0.0975,0.2031,0.0589,,2026-11-19T08:41:25.467193+00:00,data/已提交/lowcorr_r221_07.md
+lowcorr_r230_02,zqdmp8A1,低相关多源组合 R230-02,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.5,1.73,0.0793,0.166,0.0373,,2026-11-19T08:41:25.465272+00:00,data/已提交/lowcorr_r230_02.md
+lowcorr_r221_04,A1xkgqbw,低相关多源组合 R221-04,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.51,2.15,0.0914,0.0982,0.0367,,2026-11-19T08:41:25.464522+00:00,data/已提交/lowcorr_r221_04.md
+lowcorr_r231_02,O0W7GJ2Y,低相关多源组合 R231-02,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.54,1.67,0.072,0.1663,0.0288,,2026-11-19T08:41:25.463743+00:00,data/已提交/lowcorr_r231_02.md
+lowcorr_r230_06,lealX9E8,低相关多源组合 R230-06,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Model / Price Volume,2.56,2.24,0.0953,0.0981,0.0266,,2026-11-19T08:41:25.462935+00:00,data/已提交/lowcorr_r230_06.md
+lowcorr_r221_01,e7aLdmON,低相关多源组合 R221-01,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Price Volume,2.59,2.08,0.11,0.1701,0.031,,2026-11-19T08:41:25.462093+00:00,data/已提交/lowcorr_r221_01.md
+lowcorr_r231_07,9qlXp27e,低相关多源组合 R231-07,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.61,2.17,0.0966,0.1396,0.0487,,2026-11-19T08:41:25.461257+00:00,data/已提交/lowcorr_r231_07.md
+lowcorr_r231_03,Wjl7Ae3O,低相关多源组合 R231-03,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Model / News / Option / Price Volume,2.73,1.88,0.0995,0.21,0.0332,,2026-11-19T08:41:25.460095+00:00,data/已提交/lowcorr_r231_03.md
+lowcorr_r214_02,YPaQq3rA,低相关多源组合 R214-02,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.26,1.92,0.099,0.1369,0.0318,,2026-11-17T02:23:19.838418+00:00,data/已提交/lowcorr_r214_02.md
+lowcorr_r214_09,Xga1EqKx,低相关多源组合 R214-09,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.5,2.12,0.1198,0.1667,0.0686,,2026-11-17T02:23:19.837274+00:00,data/已提交/lowcorr_r214_09.md
+lowcorr_r214_07,qM7gZMdK,低相关多源组合 R214-07,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.53,2.1,0.1354,0.1971,0.0504,,2026-11-17T02:23:19.836168+00:00,data/已提交/lowcorr_r214_07.md
+lowcorr_r214_04,VkNOJr3G,低相关多源组合 R214-04,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.63,2.37,0.1028,0.1262,0.0338,,2026-11-17T02:23:19.834976+00:00,data/已提交/lowcorr_r214_04.md
+lowcorr_r214_01,mLaZ9WLp,低相关多源组合 R214-01,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,3.1,2.8,0.1017,0.1067,0.0294,,2026-11-17T02:23:19.833784+00:00,data/已提交/lowcorr_r214_01.md
+option_leverage_market_r22,A1xZmzYX,市场中性期权与杠杆风险,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option,1.42,1.3,0.1054,0.0457,0.0678,,2026-11-17T02:23:19.797579+00:00,data/已提交/option_leverage_market_r22.md
+leverage_quality_intraday_top500_r22,E5QWzWR0,大盘杠杆质量日内,已提交,无此两类标识,USA,TOP500,1,Fundamental / Price Volume,1.58,1.21,0.0731,0.1036,0.048,,2026-11-17T02:23:19.795901+00:00,data/已提交/leverage_quality_intraday_top500_r22.md
+diversified_sources_r212_12,N1PmJ6qw,多源风险分散组合 R212-12,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Option / Price Volume,1.6,1.1,0.0586,0.1229,0.0343,,2026-11-17T02:23:19.795065+00:00,data/已提交/diversified_sources_r212_12.md
+diversified_sources_r203_05,E5QWzeGm,多源风险分散组合 R203-05,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Price Volume,1.61,1.2,0.0734,0.1314,0.0682,,2026-11-17T02:23:19.794236+00:00,data/已提交/diversified_sources_r203_05.md
+mine50_20261115_0179,VkNq0bxb,多源信号平滑3日-0179,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Option / Price Volume,2.38,2.0,0.1001,0.1421,0.0384,,2026-11-17T02:23:19.618106+00:00,data/已提交/mine50_20261115_0179.md
+bl6JnwON,bl6JnwON,USA · Alpha,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.37,1.8,0.0874,0.1523,0.0341,,2026-11-06T11:21:58+00:00,research.html?id=bl6JnwON
+diversified_sources_r212_11,JjeQMo1O,多源风险分散组合 R212-11,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Option / Price Volume,1.89,1.14,0.0735,0.2006,0.0374,,2026-11-04T11:42:09.549223+00:00,data/已提交/diversified_sources_r212_11.md
+diversified_sources_r212_09,JjeQMpqE,多源风险分散组合 R212-09,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Option / Price Volume,1.69,1.07,0.058,0.1459,0.0341,,2026-11-04T11:42:09.394335+00:00,data/已提交/diversified_sources_r212_09.md
+diversified_sources_r212_07,A1Vvjqxd,多源风险分散组合 R212-07,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,1.84,1.3,0.0669,0.1336,0.0426,,2026-11-04T11:42:09.229989+00:00,data/已提交/diversified_sources_r212_07.md
+diversified_sources_r212_04,6XdKXEv5,多源风险分散组合 R212-04,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Option / Price Volume,2.11,1.44,0.0806,0.1734,0.0352,,2026-11-04T11:42:09.062910+00:00,data/已提交/diversified_sources_r212_04.md
+diversified_sources_r212_01,N1NV1Vvo,多源风险分散组合 R212-01,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Option / Price Volume,2.7,2.36,0.0971,0.1267,0.0264,,2026-11-04T11:42:08.907174+00:00,data/已提交/diversified_sources_r212_01.md
+diversified_sources_r211_06,qML0MKbP,多源风险分散组合 R211-06,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Price Volume,2.28,1.54,0.1024,0.2251,0.0757,,2026-11-04T11:42:08.582738+00:00,data/已提交/diversified_sources_r211_06.md
+diversified_sources_r211_02,0mYrbXLK,多源风险分散组合 R211-02,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.67,1.92,0.1019,0.1979,0.0376,,2026-11-04T11:42:08.410735+00:00,data/已提交/diversified_sources_r211_02.md
+diversified_sources_r210_09,wpQb8R5l,多源风险分散组合 R210-09,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,1.76,1.13,0.0613,0.1493,0.0431,,2026-11-04T11:42:08.273357+00:00,data/已提交/diversified_sources_r210_09.md
+diversified_sources_r210_08,j2Y85Xgo,多源风险分散组合 R210-08,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,1.76,1.02,0.07,0.2082,0.0655,,2026-11-04T11:42:08.121996+00:00,data/已提交/diversified_sources_r210_08.md
+diversified_sources_r210_03,GrWbZjaP,多源风险分散组合 R210-03,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.07,1.35,0.082,0.1914,0.0433,,2026-11-04T11:42:07.950592+00:00,data/已提交/diversified_sources_r210_03.md
+diversified_sources_r203_02,JjepYWNm,多源风险分散组合 R203-02,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Option / Price Volume,1.65,1.05,0.066,0.1639,0.0463,,2026-11-02T03:48:39.659458+00:00,data/已提交/diversified_sources_r203_02.md
+diversified_sources_r202_06,Xg9pwOml,多源风险分散组合 R202-06,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,1.91,1.3,0.0581,0.0904,0.0252,,2026-11-02T03:48:39.527017+00:00,data/已提交/diversified_sources_r202_06.md
+diversified_sources_r201_08,78LwqdG5,多源风险分散组合 R201-08,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,1.73,1.03,0.0447,0.1105,0.0297,,2026-11-02T03:48:39.397317+00:00,data/已提交/diversified_sources_r201_08.md
+diversified_sources_r201_07,KPJbYYdj,多源风险分散组合 R201-07,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Price Volume,1.93,1.28,0.0742,0.17,0.0487,,2026-11-02T03:48:39.256059+00:00,data/已提交/diversified_sources_r201_07.md
+diversified_sources_r201_05,78LwqVE2,多源风险分散组合 R201-05,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,1.92,1.01,0.0827,0.299,0.056,,2026-11-02T03:48:39.133281+00:00,data/已提交/diversified_sources_r201_05.md
+diversified_sources_r201_02,N1NpkEmX,多源风险分散组合 R201-02,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.42,1.72,0.0944,0.1877,0.0424,,2026-11-02T03:48:38.988303+00:00,data/已提交/diversified_sources_r201_02.md
+diversified_sources_r200_04,LLMpOzge,多源风险分散组合 R200-04,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Price Volume,1.85,1.14,0.0702,0.186,0.0357,,2026-11-02T03:48:38.854735+00:00,data/已提交/diversified_sources_r200_04.md
+diversified_sources_r200_03,O0ApK8gd,多源风险分散组合 R200-03,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,1.85,1.14,0.0687,0.1809,0.0399,,2026-11-02T03:48:38.723490+00:00,data/已提交/diversified_sources_r200_03.md
+diversified_sources_r200_02,j2YZNGvW,多源风险分散组合 R200-02,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.26,1.62,0.0641,0.1122,0.0235,,2026-11-02T03:48:38.580060+00:00,data/已提交/diversified_sources_r200_02.md
+diversified_sources_r200_01,O0ApK8jd,多源风险分散组合 R200-01,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Option / Price Volume,2.3,1.71,0.0761,0.1384,0.0241,,2026-11-02T03:48:38.443490+00:00,data/已提交/diversified_sources_r200_01.md
+diversified_sources_r192_10,GrW0RwzO,多源风险分散组合 R192-10,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,1.73,1.02,0.0638,0.1834,0.0324,,2026-10-30T07:10:41.905538+00:00,data/已提交/diversified_sources_r192_10.md
+diversified_sources_r192_08,1YNVMQAM,多源风险分散组合 R192-08,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.14,1.37,0.0947,0.2316,0.0327,,2026-10-30T07:10:41.683849+00:00,data/已提交/diversified_sources_r192_08.md
+diversified_sources_r192_07,MPYlEl6M,多源风险分散组合 R192-07,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Option / Price Volume,1.79,1.26,0.0617,0.1197,0.0375,,2026-10-30T07:10:41.412553+00:00,data/已提交/diversified_sources_r192_07.md
+diversified_sources_r192_02,zq3wxYQ1,多源风险分散组合 R192-02,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.9,2.3,0.1108,0.1761,0.0284,,2026-10-30T07:10:41.170455+00:00,data/已提交/diversified_sources_r192_02.md
+diversified_sources_r192_01,N1NWdRKp,多源风险分散组合 R192-01,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.76,2.04,0.0963,0.1762,0.029,,2026-10-30T07:10:40.952604+00:00,data/已提交/diversified_sources_r192_01.md
+diversified_sources_r191_11,pwdJ2z6b,多源风险分散组合 R191-11,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.15,1.54,0.1058,0.2071,0.0466,,2026-10-30T07:10:40.735158+00:00,data/已提交/diversified_sources_r191_11.md
+diversified_sources_r191_10,pwdJ2Qlb,多源风险分散组合 R191-10,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.28,1.69,0.0948,0.1722,0.034,,2026-10-30T07:10:40.515963+00:00,data/已提交/diversified_sources_r191_10.md
+diversified_sources_r191_06,j2Ylp58k,多源风险分散组合 R191-06,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Option / Price Volume,2.61,1.79,0.0855,0.1819,0.0329,,2026-10-30T07:10:40.113683+00:00,data/已提交/diversified_sources_r191_06.md
+diversified_sources_r191_04,xArwL0eW,多源风险分散组合 R191-04,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.62,2.08,0.0976,0.155,0.0315,,2026-10-30T07:10:39.882928+00:00,data/已提交/diversified_sources_r191_04.md
+diversified_sources_r190_10,O0AwdZjq,多源风险分散组合 R190-10,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,1.86,1.32,0.0631,0.1027,0.0316,,2026-10-30T07:10:39.660795+00:00,data/已提交/diversified_sources_r190_10.md
+diversified_sources_r186_02,A1VZXZAl,多源风险分散组合 R186-02,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Option / Price Volume,1.81,1.23,0.0604,0.1306,0.0367,,2026-10-28T07:39:31.055184+00:00,data/已提交/diversified_sources_r186_02.md
+diversified_sources_r182_06,zq360ad8,多源风险分散组合 R182-06,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Price Volume,1.75,1.19,0.0582,0.1116,0.0329,,2026-10-28T07:39:30.841548+00:00,data/已提交/diversified_sources_r182_06.md
+diversified_sources_r182_05,rKRgVXN8,多源风险分散组合 R182-05,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,1.86,1.14,0.0714,0.1909,0.0315,,2026-10-28T07:39:30.672917+00:00,data/已提交/diversified_sources_r182_05.md
+diversified_sources_r181_09,gJeOGjGK,多源风险分散组合 R181-09,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,1.56,1.01,0.0526,0.1242,0.0623,,2026-10-28T07:39:30.458430+00:00,data/已提交/diversified_sources_r181_09.md
+diversified_sources_r181_08,RREQzm6j,多源风险分散组合 R181-08,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Option / Price Volume,1.76,1.15,0.0532,0.1247,0.0259,,2026-10-28T07:39:30.254975+00:00,data/已提交/diversified_sources_r181_08.md
+diversified_sources_r181_05,N1Nmz5bL,多源风险分散组合 R181-05,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Price Volume,1.73,1.19,0.0593,0.1005,0.0341,,2026-10-28T07:39:30.043405+00:00,data/已提交/diversified_sources_r181_05.md
+diversified_sources_r180_08,MPYRebw8,多源风险分散组合 R180-08,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Option / Price Volume,1.9,1.35,0.0635,0.1198,0.0338,,2026-10-28T07:39:29.848907+00:00,data/已提交/diversified_sources_r180_08.md
+diversified_sources_r180_07,3qorkaRg,多源风险分散组合 R180-07,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Option / Price Volume,1.71,1.25,0.0759,0.1414,0.0488,,2026-10-28T07:39:29.664843+00:00,data/已提交/diversified_sources_r180_07.md
+diversified_sources_r180_05,9qx1do3o,多源风险分散组合 R180-05,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,1.9,1.17,0.0748,0.1986,0.0285,,2026-10-28T07:39:29.437754+00:00,data/已提交/diversified_sources_r180_05.md
+diversified_sources_r180_03,P0oaY0KL,多源风险分散组合 R180-03,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,1.89,1.31,0.0727,0.1509,0.0511,,2026-10-28T07:39:29.274195+00:00,data/已提交/diversified_sources_r180_03.md
+diversified_sources_r172_10,YP1LKXzq,多源风险分散组合 R172-10,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,1.91,1.28,0.093,0.2074,0.0393,,2026-10-27T01:44:29.042422+00:00,data/已提交/diversified_sources_r172_10.md
+diversified_sources_r172_09,akKjZJPw,多源风险分散组合 R172-09,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,1.87,1.37,0.0851,0.1578,0.0376,,2026-10-27T01:44:28.870781+00:00,data/已提交/diversified_sources_r172_09.md
+diversified_sources_r172_06,P0oQWk5w,多源风险分散组合 R172-06,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,1.83,1.15,0.066,0.1661,0.0427,,2026-10-27T01:44:28.696857+00:00,data/已提交/diversified_sources_r172_06.md
+diversified_sources_r172_05,6Xdm85dY,多源风险分散组合 R172-05,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Price Volume,1.97,1.48,0.0709,0.1228,0.0565,,2026-10-27T01:44:28.496038+00:00,data/已提交/diversified_sources_r172_05.md
+diversified_sources_r172_04,pwdYX9p6,多源风险分散组合 R172-04,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Option / Price Volume,1.81,1.16,0.0789,0.1927,0.0602,,2026-10-27T01:44:28.321339+00:00,data/已提交/diversified_sources_r172_04.md
+diversified_sources_r171_10,P0oQWgzw,多源风险分散组合 R171-10,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,1.92,1.28,0.0558,0.0988,0.0212,,2026-10-27T01:44:28.155245+00:00,data/已提交/diversified_sources_r171_10.md
+diversified_sources_r171_08,MPYMWLP9,多源风险分散组合 R171-08,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,1.86,1.06,0.0722,0.2205,0.0433,,2026-10-27T01:44:27.986876+00:00,data/已提交/diversified_sources_r171_08.md
+diversified_sources_r171_05,xArO6n1w,多源风险分散组合 R171-05,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,1.87,1.31,0.0613,0.1044,0.045,,2026-10-27T01:44:27.820216+00:00,data/已提交/diversified_sources_r171_05.md
+diversified_sources_r170_07,GrW1argQ,多源风险分散组合 R170-07,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Option / Price Volume,1.55,1.05,0.0657,0.1419,0.0416,,2026-10-27T01:44:27.666110+00:00,data/已提交/diversified_sources_r170_07.md
+diversified_sources_r170_01,1YNkeKNm,多源风险分散组合 R170-01,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,1.9,1.38,0.0711,0.1347,0.0354,,2026-10-27T01:44:27.488171+00:00,data/已提交/diversified_sources_r170_01.md
+diversified_sources_r166_02,A1QozxXE,多源风险分散组合 R166-02,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,1.89,1.13,0.0574,0.1602,0.026,,2026-10-26T07:25:36.882569+00:00,data/已提交/diversified_sources_r166_02.md
+diversified_sources_r162_02,P0MkYaqM,多源风险分散组合 R162-02,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,1.79,1.19,0.0558,0.1253,0.0474,,2026-10-26T07:25:36.690926+00:00,data/已提交/diversified_sources_r162_02.md
+diversified_sources_r161_08,WjLv3l3o,多源风险分散组合 R161-08,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,1.97,1.38,0.0751,0.1521,0.0453,,2026-10-26T07:25:36.515339+00:00,data/已提交/diversified_sources_r161_08.md
+diversified_sources_r161_05,9qEN8R5o,多源风险分散组合 R161-05,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.09,1.27,0.0976,0.2634,0.0656,,2026-10-26T07:25:36.332179+00:00,data/已提交/diversified_sources_r161_05.md
+diversified_sources_r161_01,xA1JVX5n,多源风险分散组合 R161-01,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.0,1.27,0.0815,0.2011,0.0292,,2026-10-26T07:25:36.118144+00:00,data/已提交/diversified_sources_r161_01.md
+diversified_sources_r160_12,1YjrGM6M,多源风险分散组合 R160-12,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,1.89,1.34,0.0788,0.1566,0.0503,,2026-10-26T07:25:35.895336+00:00,data/已提交/diversified_sources_r160_12.md
+diversified_sources_r160_08,rKdZ00wm,多源风险分散组合 R160-08,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Option / Price Volume,1.69,1.05,0.0635,0.1651,0.0281,,2026-10-26T07:25:35.690226+00:00,data/已提交/diversified_sources_r160_08.md
+diversified_sources_r160_07,gJWnraL0,多源风险分散组合 R160-07,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Option / Price Volume,2.01,1.32,0.077,0.1777,0.044,,2026-10-26T07:25:35.468939+00:00,data/已提交/diversified_sources_r160_07.md
+diversified_sources_r160_05,1YjrG70K,多源风险分散组合 R160-05,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.02,1.15,0.0832,0.256,0.058,,2026-10-26T07:25:35.279717+00:00,data/已提交/diversified_sources_r160_05.md
+diversified_sources_r160_01,KPmWVqoE,多源风险分散组合 R160-01,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Option / Price Volume,1.88,1.19,0.076,0.1888,0.0448,,2026-10-26T07:25:35.078415+00:00,data/已提交/diversified_sources_r160_01.md
+diversified_sources_r151_06,GrgRNM9G,多源风险分散组合 R151-06,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Price Volume,1.96,1.49,0.0876,0.1521,0.041,,2026-10-25T23:28:00.979993+00:00,data/已提交/diversified_sources_r151_06.md
+diversified_sources_r151_03,88vwZ9Vz,多源风险分散组合 R151-03,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,1.72,1.03,0.0527,0.1465,0.0313,,2026-10-25T23:28:00.818844+00:00,data/已提交/diversified_sources_r151_03.md
+diversified_sources_r151_02,omodX5en,多源风险分散组合 R151-02,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Option / Price Volume,1.98,1.16,0.0765,0.2241,0.0338,,2026-10-25T23:28:00.672385+00:00,data/已提交/diversified_sources_r151_02.md
+diversified_sources_r150_12,akVp8ro9,多源风险分散组合 R150-12,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,1.89,1.23,0.0914,0.2152,0.0329,,2026-10-25T23:28:00.494710+00:00,data/已提交/diversified_sources_r150_12.md
+diversified_sources_r150_11,A1QA2XvW,多源风险分散组合 R150-11,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Price Volume,2.04,1.55,0.0717,0.1081,0.0302,,2026-10-25T23:28:00.331077+00:00,data/已提交/diversified_sources_r150_11.md
+diversified_sources_r150_10,2rjY2YQ5,多源风险分散组合 R150-10,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.13,1.38,0.117,0.2804,0.0723,,2026-10-25T23:28:00.155672+00:00,data/已提交/diversified_sources_r150_10.md
+diversified_sources_r150_09,zqrVLxvV,多源风险分散组合 R150-09,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.12,1.37,0.0653,0.1562,0.0235,,2026-10-25T23:28:00.010981+00:00,data/已提交/diversified_sources_r150_09.md
+diversified_sources_r150_06,9qEn28K1,多源风险分散组合 R150-06,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.08,1.44,0.0619,0.1291,0.0326,,2026-10-25T23:27:59.828003+00:00,data/已提交/diversified_sources_r150_06.md
+diversified_sources_r150_05,A1QA2rEW,多源风险分散组合 R150-05,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Option / Price Volume,2.0,1.47,0.0678,0.1135,0.0436,,2026-10-25T23:27:59.661506+00:00,data/已提交/diversified_sources_r150_05.md
+diversified_sources_r150_02,58jX2jnn,多源风险分散组合 R150-02,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Option / Price Volume,2.26,1.27,0.0778,0.2453,0.0331,,2026-10-25T23:27:59.502430+00:00,data/已提交/diversified_sources_r150_02.md
+diversified_sources_r141_04,3qjvVK26,多源风险分散组合 R141-04,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,1.88,1.2,0.064,0.1565,0.0395,,2026-10-24T23:52:15.351789+00:00,data/已提交/diversified_sources_r141_04.md
+diversified_sources_r141_03,YPxoMVMv,多源风险分散组合 R141-03,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.04,1.17,0.0671,0.2053,0.0275,,2026-10-24T23:52:15.223079+00:00,data/已提交/diversified_sources_r141_03.md
+diversified_sources_r140_12,1YjAZlwm,多源风险分散组合 R140-12,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,1.9,1.18,0.0784,0.2034,0.0323,,2026-10-24T23:52:15.082500+00:00,data/已提交/diversified_sources_r140_12.md
+diversified_sources_r140_11,ZYmvAgw1,多源风险分散组合 R140-11,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,1.9,1.19,0.0726,0.1848,0.0328,,2026-10-24T23:52:14.944317+00:00,data/已提交/diversified_sources_r140_11.md
+diversified_sources_r140_10,Grg5OKe5,多源风险分散组合 R140-10,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Price Volume,1.88,1.33,0.074,0.1487,0.0315,,2026-10-24T23:52:14.821191+00:00,data/已提交/diversified_sources_r140_10.md
+diversified_sources_r140_09,YPxoM11w,多源风险分散组合 R140-09,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.09,1.53,0.0972,0.1823,0.0432,,2026-10-24T23:52:14.701223+00:00,data/已提交/diversified_sources_r140_09.md
+diversified_sources_r140_08,0mj2rjLq,多源风险分散组合 R140-08,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.21,1.52,0.0718,0.1517,0.0322,,2026-10-24T23:52:14.570885+00:00,data/已提交/diversified_sources_r140_08.md
+diversified_sources_r140_06,rKdMe5V9,多源风险分散组合 R140-06,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Option / Price Volume,2.12,1.45,0.0586,0.1137,0.029,,2026-10-24T23:52:14.438922+00:00,data/已提交/diversified_sources_r140_06.md
+diversified_sources_r140_05,ZYmvAboY,多源风险分散组合 R140-05,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.27,1.93,0.0906,0.0897,0.0427,,2026-10-24T23:52:14.302454+00:00,data/已提交/diversified_sources_r140_05.md
+diversified_sources_r140_03,e76ZQ0Pl,多源风险分散组合 R140-03,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Price Volume,2.4,1.71,0.082,0.1616,0.0351,,2026-10-24T23:52:14.151280+00:00,data/已提交/diversified_sources_r140_03.md
+diversified_sources_r130_10,P0MzWaGJ,多源风险分散组合 R130-10,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Option / Price Volume,2.32,1.81,0.0798,0.1304,0.0276,,2026-10-23T08:03:40.100763+00:00,data/已提交/diversified_sources_r130_10.md
+diversified_sources_r130_09,j2eGEzNk,多源风险分散组合 R130-09,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Option / Price Volume,1.84,1.01,0.0699,0.2342,0.0456,,2026-10-23T08:03:39.907783+00:00,data/已提交/diversified_sources_r130_09.md
+diversified_sources_r130_08,A1Qz9zoX,多源风险分散组合 R130-08,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.44,1.62,0.0938,0.2125,0.0415,,2026-10-23T08:03:39.717298+00:00,data/已提交/diversified_sources_r130_08.md
+diversified_sources_r130_07,78omWvbv,多源风险分散组合 R130-07,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.39,2.1,0.0964,0.103,0.0608,,2026-10-23T08:03:39.458783+00:00,data/已提交/diversified_sources_r130_07.md
+diversified_sources_r130_06,YPxz6voo,多源风险分散组合 R130-06,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.4,1.94,0.0818,0.1181,0.0303,,2026-10-23T08:03:39.245896+00:00,data/已提交/diversified_sources_r130_06.md
+diversified_sources_r130_05,j2eGvrwe,多源风险分散组合 R130-05,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.55,2.07,0.0911,0.1376,0.0426,,2026-10-23T08:03:39.076725+00:00,data/已提交/diversified_sources_r130_05.md
+diversified_sources_r130_04,j2eGvxQj,多源风险分散组合 R130-04,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.47,1.51,0.0717,0.1916,0.0355,,2026-10-23T08:03:38.900246+00:00,data/已提交/diversified_sources_r130_04.md
+diversified_sources_r130_03,WjLzMkXx,多源风险分散组合 R130-03,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Price Volume,2.57,2.11,0.1234,0.1824,0.051,,2026-10-23T08:03:38.717967+00:00,data/已提交/diversified_sources_r130_03.md
+diversified_sources_r130_02,vROG8ad3,多源风险分散组合 R130-02,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.35,1.58,0.0891,0.1976,0.0294,,2026-10-23T08:03:38.515501+00:00,data/已提交/diversified_sources_r130_02.md
+diversified_sources_r130_01,e76Gmgjl,多源风险分散组合 R130-01,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.36,1.48,0.0971,0.2483,0.0356,,2026-10-23T08:03:38.288418+00:00,data/已提交/diversified_sources_r130_01.md
+diversified_sources_r121_07,E5V8AzgJ,多源风险分散组合 R121-07,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Price Volume,2.4,1.72,0.0905,0.1765,0.0288,,2026-10-23T03:17:41.429316+00:00,data/已提交/diversified_sources_r121_07.md
+diversified_sources_r121_06,RRAlLEXg,多源风险分散组合 R121-06,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Price Volume,2.56,2.22,0.0943,0.1225,0.0283,,2026-10-23T03:17:41.294696+00:00,data/已提交/diversified_sources_r121_06.md
+diversified_sources_r121_05,d5K3wWwK,多源风险分散组合 R121-05,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.52,2.08,0.101,0.1489,0.0272,,2026-10-23T03:17:41.154289+00:00,data/已提交/diversified_sources_r121_05.md
+diversified_sources_r121_03,zqr2zNWX,多源风险分散组合 R121-03,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Price Volume,2.72,1.87,0.1038,0.219,0.0207,,2026-10-23T03:17:41.002508+00:00,data/已提交/diversified_sources_r121_03.md
+diversified_sources_r121_02,WjLomANG,多源风险分散组合 R121-02,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Option / Price Volume,3.05,2.78,0.1107,0.1333,0.0288,,2026-10-23T03:17:40.857666+00:00,data/已提交/diversified_sources_r121_02.md
+diversified_sources_r121_01,YPxEdp9w,多源风险分散组合 R121-01,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.95,2.5,0.0901,0.1136,0.0219,,2026-10-23T03:17:40.724213+00:00,data/已提交/diversified_sources_r121_01.md
+diversified_sources_r120_12,WjLo1Xkj,多源风险分散组合 R120-12,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.25,1.46,0.0797,0.1888,0.0329,,2026-10-23T03:17:40.588159+00:00,data/已提交/diversified_sources_r120_12.md
+diversified_sources_r120_08,d5K3kANY,多源风险分散组合 R120-08,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,1.87,1.3,0.0608,0.1203,0.0495,,2026-10-23T03:17:40.440923+00:00,data/已提交/diversified_sources_r120_08.md
+diversified_sources_r120_07,ZYmdPLZZ,多源风险分散组合 R120-07,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.23,1.61,0.0895,0.1727,0.0286,,2026-10-23T03:17:40.293622+00:00,data/已提交/diversified_sources_r120_07.md
+diversified_sources_r120_05,2rjX88Wb,多源风险分散组合 R120-05,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Option / Price Volume,2.18,1.5,0.0758,0.1596,0.0335,,2026-10-23T03:17:40.170086+00:00,data/已提交/diversified_sources_r120_05.md
+diversified_sources_r111_10,0mjr9W3G,多源风险分散组合 R111-10,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.2,1.6,0.0664,0.1174,0.0305,,2026-10-21T08:06:34.320212+00:00,data/已提交/diversified_sources_r111_10.md
+diversified_sources_r111_09,xA1bwZ1g,多源风险分散组合 R111-09,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.05,1.4,0.0869,0.1859,0.0337,,2026-10-21T08:06:34.095891+00:00,data/已提交/diversified_sources_r111_09.md
+diversified_sources_r111_08,P0Mgrbq7,多源风险分散组合 R111-08,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Option / Price Volume,2.47,1.85,0.094,0.1673,0.045,,2026-10-21T08:06:32.907672+00:00,data/已提交/diversified_sources_r111_08.md
+diversified_sources_r111_07,N1eVWERp,多源风险分散组合 R111-07,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.13,1.39,0.0609,0.1437,0.0265,,2026-10-21T08:06:32.706124+00:00,data/已提交/diversified_sources_r111_07.md
+diversified_sources_r111_04,YPxMwxjA,多源风险分散组合 R111-04,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.38,2.06,0.0963,0.1291,0.0371,,2026-10-21T08:06:32.466635+00:00,data/已提交/diversified_sources_r111_04.md
+diversified_sources_r111_03,3qjVYn90,多源风险分散组合 R111-03,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.62,1.97,0.0905,0.1604,0.0288,,2026-10-21T08:06:32.204468+00:00,data/已提交/diversified_sources_r111_03.md
+diversified_sources_r111_01,0mjrkKA6,多源风险分散组合 R111-01,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Option / Price Volume,2.48,2.06,0.0866,0.1223,0.0287,,2026-10-21T08:06:31.968213+00:00,data/已提交/diversified_sources_r111_01.md
+diversified_sources_r110_12,LL5ZO0GM,多源风险分散组合 R110-12,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Price Volume,2.09,1.73,0.107,0.1569,0.0544,,2026-10-21T08:06:31.772714+00:00,data/已提交/diversified_sources_r110_12.md
+diversified_sources_r110_08,A1Qvqv0Y,多源风险分散组合 R110-08,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.08,1.4,0.0861,0.1913,0.0338,,2026-10-21T08:06:31.562567+00:00,data/已提交/diversified_sources_r110_08.md
+diversified_sources_r110_07,leMKJjJx,多源风险分散组合 R110-07,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Option / Price Volume,2.09,1.48,0.0629,0.1064,0.0288,,2026-10-21T08:06:31.356126+00:00,data/已提交/diversified_sources_r110_07.md
+diversified_sources_r101_06,npAPRZ7M,多源风险分散组合 R101-06,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.33,1.35,0.0822,0.2455,0.0267,,2026-10-21T07:22:33.616563+00:00,data/已提交/diversified_sources_r101_06.md
+diversified_sources_r101_04,KPmrd0Pz,多源风险分散组合 R101-04,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.36,1.9,0.0922,0.1426,0.0526,,2026-10-21T07:22:33.452685+00:00,data/已提交/diversified_sources_r101_04.md
+diversified_sources_r101_02,P0MgWbWp,多源风险分散组合 R101-02,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Option / Price Volume,1.93,1.33,0.0801,0.1682,0.036,,2026-10-21T07:22:33.304153+00:00,data/已提交/diversified_sources_r101_02.md
+diversified_sources_r101_01,LL5ZjYJ2,多源风险分散组合 R101-01,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Price Volume,3.05,2.19,0.0973,0.1895,0.026,,2026-10-21T07:22:33.144443+00:00,data/已提交/diversified_sources_r101_01.md
+diversified_sources_r100_01,A1QvW3OR,多源风险分散组合 R100-01,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.3,1.69,0.0782,0.1455,0.0284,,2026-10-21T07:22:32.982040+00:00,data/已提交/diversified_sources_r100_01.md
+diversified_sources_r90_06,N1ebZgZE,多源风险分散组合 R90-06,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Price Volume,1.72,1.13,0.0589,0.1363,0.0391,,2026-10-20T08:13:14.694958+00:00,data/已提交/diversified_sources_r90_06.md
+diversified_sources_r90_05,kqJPALO8,多源风险分散组合 R90-05,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,1.99,1.24,0.0707,0.1833,0.0364,,2026-10-20T08:13:14.554360+00:00,data/已提交/diversified_sources_r90_05.md
+diversified_sources_r90_04,QPYG8qKK,多源风险分散组合 R90-04,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,1.99,1.61,0.0835,0.1272,0.0355,,2026-10-20T08:13:14.391325+00:00,data/已提交/diversified_sources_r90_04.md
+diversified_sources_r90_03,j2e67E9j,多源风险分散组合 R90-03,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Option / Price Volume,1.81,1.15,0.0768,0.191,0.0343,,2026-10-20T08:13:14.228702+00:00,data/已提交/diversified_sources_r90_03.md
+diversified_sources_r90_02,6XApknNY,多源风险分散组合 R90-02,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.22,1.72,0.0831,0.1378,0.0353,,2026-10-20T08:13:14.065400+00:00,data/已提交/diversified_sources_r90_02.md
+diversified_sources_r81_07,xA1xkYNb,多源风险分散组合 R81-07,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.1,1.3,0.1127,0.2922,0.0469,,2026-10-19T07:47:55.862858+00:00,data/已提交/diversified_sources_r81_07.md
+diversified_sources_r81_05,E5VwEaoL,多源风险分散组合 R81-05,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Option / Price Volume,2.43,1.72,0.0881,0.1757,0.027,,2026-10-19T07:47:55.727004+00:00,data/已提交/diversified_sources_r81_05.md
+diversified_sources_r81_04,zqr9mjLG,多源风险分散组合 R81-04,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.4,1.58,0.0833,0.1913,0.0501,,2026-10-19T07:47:55.579594+00:00,data/已提交/diversified_sources_r81_04.md
+diversified_sources_r81_03,LL5p1Pd9,多源风险分散组合 R81-03,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.36,1.57,0.0887,0.2015,0.0406,,2026-10-19T07:47:55.425666+00:00,data/已提交/diversified_sources_r81_03.md
+diversified_sources_r81_01,ZYmpnRpn,多源风险分散组合 R81-01,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Price Volume,2.92,2.45,0.1135,0.1608,0.0346,,2026-10-19T07:47:55.250755+00:00,data/已提交/diversified_sources_r81_01.md
+diversified_sources_r71_03,XgRkq30z,多源风险分散组合 R71-03,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,1.89,1.29,0.0578,0.1218,0.0406,,2026-10-18T08:19:16.111013+00:00,data/已提交/diversified_sources_r71_03.md
+diversified_sources_r71_02,2rjvEWR6,多源风险分散组合 R71-02,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Option / Price Volume,2.02,1.46,0.0797,0.152,0.0499,,2026-10-18T08:19:15.951147+00:00,data/已提交/diversified_sources_r71_02.md
+diversified_sources_r70_08,9qE9oRGd,多源风险分散组合 R70-08,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,1.77,1.21,0.0581,0.1118,0.0498,,2026-10-18T08:19:15.796904+00:00,data/已提交/diversified_sources_r70_08.md
+diversified_sources_r70_07,A1Qn6wjw,多源风险分散组合 R70-07,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,1.93,1.27,0.08,0.186,0.05,,2026-10-18T08:19:15.640436+00:00,data/已提交/diversified_sources_r70_07.md
+diversified_sources_r70_01,npAnbEVd,多源风险分散组合 R70-01,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.25,1.86,0.0949,0.1383,0.0519,,2026-10-18T08:19:15.500052+00:00,data/已提交/diversified_sources_r70_01.md
+diversified_sources_r60_09,88vrJq0X,多源风险分散组合 R60-09,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Option / Price Volume,2.02,1.61,0.0855,0.1349,0.0584,,2026-10-17T07:46:12.523778+00:00,data/已提交/diversified_sources_r60_09.md
+diversified_sources_r60_08,1YjLKEOJ,多源风险分散组合 R60-08,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Option / Price Volume,1.68,1.08,0.0754,0.1835,0.0711,,2026-10-17T07:46:12.411937+00:00,data/已提交/diversified_sources_r60_08.md
+diversified_sources_r60_07,0mjdgnq1,多源风险分散组合 R60-07,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Price Volume,2.01,1.16,0.0661,0.1973,0.0344,,2026-10-17T07:46:12.287913+00:00,data/已提交/diversified_sources_r60_07.md
+diversified_sources_r60_05,omovJjZn,多源风险分散组合 R60-05,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Option / Price Volume,2.08,1.49,0.0867,0.1679,0.0339,,2026-10-17T07:46:12.132376+00:00,data/已提交/diversified_sources_r60_05.md
+diversified_sources_r60_04,WjLdorbo,多源风险分散组合 R60-04,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.24,1.8,0.0954,0.147,0.0306,,2026-10-17T07:46:11.988252+00:00,data/已提交/diversified_sources_r60_04.md
+diversified_sources_r50_06,58jNag35,多源风险分散组合 R50-06,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Option / Price Volume,1.92,1.33,0.0683,0.1417,0.0348,,2026-10-16T07:10:41.370846+00:00,data/已提交/diversified_sources_r50_06.md
+diversified_sources_r50_05,xA1XPjvW,多源风险分散组合 R50-05,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.06,1.46,0.064,0.1267,0.0458,,2026-10-16T07:10:41.129397+00:00,data/已提交/diversified_sources_r50_05.md
+diversified_sources_r50_04,2rjPap1N,多源风险分散组合 R50-04,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.11,1.49,0.0792,0.1594,0.0355,,2026-10-16T07:10:40.982637+00:00,data/已提交/diversified_sources_r50_04.md
+diversified_sources_r50_02,d5KeEgbJ,多源风险分散组合 R50-02,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Price Volume,2.63,2.31,0.0995,0.1295,0.0402,,2026-10-16T07:10:40.832043+00:00,data/已提交/diversified_sources_r50_02.md
+diversified_sources_r50_01,P0MjwlqJ,多源风险分散组合 R50-01,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Option / Price Volume,2.45,2.02,0.0846,0.1145,0.0257,,2026-10-16T07:10:40.679057+00:00,data/已提交/diversified_sources_r50_01.md
+diversified_sources_r40_11,KPmao3lE,多源风险分散组合 R40-11,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.11,1.47,0.0732,0.1511,0.0259,,2026-10-16T07:05:28.974621+00:00,data/已提交/diversified_sources_r40_11.md
+diversified_sources_r40_10,qMEq25kj,多源风险分散组合 R40-10,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Price Volume,2.19,1.63,0.0812,0.147,0.0311,,2026-10-16T07:05:28.806787+00:00,data/已提交/diversified_sources_r40_10.md
+diversified_sources_r40_07,xA1g7XPb,多源风险分散组合 R40-07,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Price Volume,2.33,1.77,0.0844,0.1462,0.038,,2026-10-16T07:05:28.646504+00:00,data/已提交/diversified_sources_r40_07.md
+diversified_sources_r40_03,GrgJ5eY5,多源风险分散组合 R40-03,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Price Volume,2.74,2.08,0.1233,0.2149,0.0364,,2026-10-16T07:05:28.190124+00:00,data/已提交/diversified_sources_r40_03.md
+diversified_sources_r40_02,qMEqJN32,多源风险分散组合 R40-02,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Option / Price Volume,2.36,1.88,0.0832,0.1307,0.0238,,2026-10-16T07:05:28.024087+00:00,data/已提交/diversified_sources_r40_02.md
+YPxGkLzv,YPxGkLzv,USA · Alpha,已提交,ATOM,USA,TOP3000,1,Price Volume,1.57,1.0,0.1083,0.2647,0.0553,,2026-10-15T11:27:20+00:00,research.html?id=YPxGkLzv
+bt20_diversified_sources_r23_09,58jod9gJ,多源风险分散组合 09,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.44,1.58,0.1328,0.317,0.056,,2026-10-15T11:21:21.868103+00:00,data/已提交/bt20_diversified_sources_r23_09.md
+bt100_diverse_13,9qE0aW5d,5源组合：期权、效率、均价,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.67,2.28,0.1271,0.1749,0.0363,,2026-10-15T11:21:21.863435+00:00,data/已提交/bt100_diverse_13.md
+diversified_sources_r26_12,LL5A2nN2,多源风险分散组合 12,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.54,1.7,0.1194,0.2675,0.035,,2026-10-15T06:05:42.996236+00:00,data/已提交/diversified_sources_r26_12.md
+diversified_sources_r26_11,A1QM2YlR,多源风险分散组合 11,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Option / Price Volume,2.22,1.82,0.1117,0.167,0.0445,,2026-10-15T06:04:54.326459+00:00,data/已提交/diversified_sources_r26_11.md
+diversified_sources_r26_10,KPmj2YqN,多源风险分散组合 10,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Option / Price Volume,2.36,1.87,0.0783,0.1046,0.0281,,2026-10-15T06:04:38.641040+00:00,data/已提交/diversified_sources_r26_10.md
+diversified_sources_r26_09,QPYLoeeG,多源风险分散组合 09,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Price Volume,2.51,2.17,0.1367,0.1831,0.0458,,2026-10-15T06:04:19.924392+00:00,data/已提交/diversified_sources_r26_09.md
+diversified_sources_r26_08,E5VXx9NK,多源风险分散组合 08,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.0,1.41,0.0993,0.1985,0.045,,2026-10-15T06:02:55.410518+00:00,data/已提交/diversified_sources_r26_08.md
+diversified_sources_r26_07,88vdXwJl,多源风险分散组合 07,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Price Volume,2.45,1.9,0.1114,0.1847,0.0504,,2026-10-15T06:02:48.741722+00:00,data/已提交/diversified_sources_r26_07.md
+diversified_sources_r26_04,MP0oVzpn,多源风险分散组合 04,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Option / Price Volume,2.71,2.1,0.086,0.1431,0.0271,,2026-10-15T06:01:22.597849+00:00,data/已提交/diversified_sources_r26_04.md
+diversified_sources_r26_05,d5KAv3mX,多源风险分散组合 05,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Price Volume,2.72,2.07,0.1131,0.1958,0.0396,,2026-10-15T06:01:07.712106+00:00,data/已提交/diversified_sources_r26_05.md
+diversified_sources_r26_03,xA105lZm,多源风险分散组合 03,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Price Volume,2.8,2.12,0.0912,0.1589,0.0277,,2026-10-15T06:01:02.148820+00:00,data/已提交/diversified_sources_r26_03.md
+diversified_sources_r26_01,j2ebOrd5,多源风险分散组合 01,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Option / Price Volume,3.3,3.41,0.1481,0.1391,0.0376,,2026-10-15T05:59:24.387676+00:00,data/已提交/diversified_sources_r26_01.md
+diversified_sources_r26_02,KPmjZ9zp,多源风险分散组合 02,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / News / Option / Price Volume,2.87,2.22,0.1303,0.2173,0.0426,,2026-10-15T05:59:19.128656+00:00,data/已提交/diversified_sources_r26_02.md
+diversified_sources_r23_01,58jo5ZjJ,多源风险分散组合 01,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.92,2.53,0.1353,0.1803,0.0349,,2026-10-15T05:56:17.006382+00:00,data/已提交/diversified_sources_r23_01.md
+put_position_risk_intraday_r17,0mj066k6,看跌持仓风险补偿与intraday,已提交,无此两类标识,USA,TOP3000,1,Option / Price Volume,1.6,1.06,0.0627,0.1435,0.0677,,2026-10-15T05:56:16.817742+00:00,data/已提交/put_position_risk_intraday_r17.md
+short_squeeze_quality_r17,MP0oZp6r,空头拥挤回补风险与quality,已提交,无此两类标识,USA,TOP3000,1,Fundamental / News / Price Volume,2.38,1.85,0.0758,0.0581,0.0265,,2026-10-15T05:56:16.607291+00:00,data/已提交/short_squeeze_quality_r17.md
+cash_enterprise_zscore_r21,6XAvGLdG,经营现金流企业价值比季度标准化变化,已提交,ATOM,USA,TOP3000,1,Fundamental / Price Volume,1.71,1.19,0.0791,0.162,0.0522,,2026-10-15T05:56:16.402309+00:00,data/已提交/cash_enterprise_zscore_r21.md
+option_quality_market_r13,pwvAaGRb,期权质量—MARKET,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option,1.31,1.07,0.0833,0.059,0.0565,,2026-10-15T05:56:16.226974+00:00,data/已提交/option_quality_market_r13.md
+asset_turnover_quality_intraday_r15,58jojRr5,资产周转质量日内组合,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.17,1.96,0.1016,0.1237,0.0562,,2026-10-15T05:56:16.030414+00:00,data/已提交/asset_turnover_quality_intraday_r15.md
+leverage_quality_intraday_r11,A1QMGLOe,杠杆质量与日内压力,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.93,2.9,0.123,0.1259,0.0279,,2026-10-15T05:56:15.859625+00:00,data/已提交/leverage_quality_intraday_r11.md
+cash_value_intraday_r11,78oEzQVL,经营现金流价值与日内压力,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,1.36,1.22,0.1143,0.141,0.0922,,2026-10-15T05:56:15.664513+00:00,data/已提交/cash_value_intraday_r11.md
+asset_turnover_intraday_r11,XgR5oQ9x,资产周转与日内压力,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,1.95,1.55,0.0894,0.1421,0.0495,,2026-10-15T05:56:15.483912+00:00,data/已提交/asset_turnover_intraday_r11.md
+leverage_risk_quality,d5KA0xr2,杠杆风险与盈利质量,已提交,ATOM,USA,TOP3000,1,Fundamental / Price Volume,2.03,1.69,0.0863,0.0434,0.04,,2026-10-15T05:56:15.292883+00:00,data/已提交/leverage_risk_quality.md
+leverage_risk_intraday,e76o0OPJ,杠杆风险溢价与日内压力,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.39,2.11,0.1099,0.1411,0.0439,,2026-10-15T05:56:15.090036+00:00,data/已提交/leverage_risk_intraday.md
+quality_vwap_net_intraday_top1000,WjL6p0Jx,盈利质量与净日内均价压力（TOP1000）,已提交,无此两类标识,USA,TOP1000,1,Fundamental / Price Volume,1.65,1.1,0.0554,0.1236,0.03,,2026-10-15T05:56:14.898420+00:00,data/已提交/quality_vwap_net_intraday_top1000.md
+quality_earnings_top1000,xA10xm5J,高流动性盈利预期组合,已提交,无此两类标识,USA,TOP1000,1,Analyst / Fundamental / Price Volume,2.19,1.78,0.0923,0.1392,0.0318,,2026-10-15T05:56:14.711459+00:00,data/已提交/quality_earnings_top1000.md
+quality_intraday_top1000,JjPZpXOm,高流动性盈利日内组合,已提交,无此两类标识,USA,TOP1000,1,Fundamental / Price Volume,2.43,1.92,0.1172,0.1879,0.0369,,2026-10-15T05:56:14.539911+00:00,data/已提交/quality_intraday_top1000.md
+quality_vwap_cash_diversify,e76orVeM,盈利均价与现金流分散组合,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.45,1.76,0.0796,0.1537,0.0286,,2026-10-15T05:56:14.363049+00:00,data/已提交/quality_vwap_cash_diversify.md
+quality_vwap_net_intraday,JjPZd8GW,盈利质量与净日内均价压力,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,1.94,1.25,0.0571,0.1376,0.0283,,2026-10-15T05:56:14.160492+00:00,data/已提交/quality_vwap_net_intraday.md
+quality_earnings_intraday,rKdvW261,质量预期与日内三源组合,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.49,2.07,0.1017,0.1467,0.0383,,2026-10-15T05:56:13.967704+00:00,data/已提交/quality_earnings_intraday.md
+cashflow_intraday,vRO3m59d,现金流质量与日内反转,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,1.83,1.19,0.0662,0.1554,0.0395,,2026-10-15T05:56:13.783907+00:00,data/已提交/cashflow_intraday.md
+cashflow_value_intraday,O0JEoleg,现金流估值与日内反转,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,1.87,1.36,0.1013,0.1907,0.0674,,2026-10-15T05:56:13.581479+00:00,data/已提交/cashflow_value_intraday.md
+quality_earnings,VkdgO6b0,盈利质量与预期估值组合,已提交,无此两类标识,USA,TOP3000,1,Analyst / Fundamental / Price Volume,2.14,1.66,0.0756,0.1222,0.0363,,2026-10-15T05:56:13.415568+00:00,data/已提交/quality_earnings.md
+option_earnings_mix,gJWEmMVK,期权与盈利预期组合,已提交,无此两类标识,USA,TOP3000,1,Analyst / Option / Price Volume,1.9,1.48,0.0794,0.1311,0.0473,,2026-10-15T05:56:13.251472+00:00,data/已提交/option_earnings_mix.md
+option_quality_mix,VkdgXXa0,期权信息与盈利质量组合,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Option / Price Volume,2.03,1.47,0.0656,0.0958,0.0312,,2026-10-15T05:56:13.071128+00:00,data/已提交/option_quality_mix.md
+quality_intraday_reversal,1YjQaVYz,盈利质量与日内反转混合,已提交,无此两类标识,USA,TOP3000,1,Fundamental / Price Volume,2.61,1.54,0.1314,0.378,0.035,,2026-10-15T05:56:12.891719+00:00,data/已提交/quality_intraday_reversal.md
+earnings_yield_trend_126,LL5AgaRM,预期盈利收益率趋势,已提交,无此两类标识,USA,TOP3000,1,Analyst / Price Volume,1.61,1.12,0.0633,0.1307,0.0411,,2026-10-15T05:56:12.708977+00:00,data/已提交/earnings_yield_trend_126.md

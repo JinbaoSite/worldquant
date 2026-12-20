@@ -13,3 +13,25 @@ defaults:
 
 titles_from_headings:
   strip_title: false
+
+# Publish the submitted cards and generated catalog, keeping research inputs off Pages.
+exclude:
+  - data/alpha_registry.csv
+  - data/alpha_classifications.csv
+  - data/brain_field_categories.csv
+  - data/research_snapshots.csv
+  - data/research_submissions.csv
+  - data/catalogs
+  - data/未提交
+  - data/已失败
+  - data/已归档
+  - data/待回测
+  - reports
+  - archive
+  - private
+  - docs
+  - scripts
+  - tests
+  - worldquant
+  - requirements.txt
+  - README.md

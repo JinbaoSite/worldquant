@@ -179,20 +179,14 @@ def merge_research(root, rows):
         values={k:submission[k] for k in ('region','delay','sharpe','fitness','updated')}
         add(aid, values | {'status':'已提交'}, submission['source'])
 
-    shards={}
-    for aid,sources in origins.items():
+    for aid in origins:
         r=by_id[aid]
         if aid in legacy: continue
         if r['name']==aid: r['name']=f"{r['region']} · {r['category'] or 'Alpha'}"
         if r['expression']:
             r['expression_hash']=hashlib.sha256(r['expression'].encode()).hexdigest()
         if r['status']=='已提交': r['fail_reason']=''
-        shards.setdefault(aid[0].lower(),{})[aid]={k:r[k] for k in (
-            'expression','settings','hypothesis','fail_reason')} | {'sources':sorted(sources)}
-    target=root/'assets/research'
-    target.mkdir(parents=True,exist_ok=True)
-    for key,entries in shards.items():
-        (target/f'{key}.json').write_text(json.dumps(entries,ensure_ascii=False,separators=(',',':')))
+    return origins
 
 
 if __name__ == '__main__':

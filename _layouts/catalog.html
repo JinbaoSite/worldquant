@@ -1,7 +1,12 @@
 ---
 layout: research
 ---
-<small>RESEARCH / CATALOG</small><h1>Alpha 因子库</h1>
+<small>RESEARCH / CATALOG</small>
+<h1>Alpha 因子库</h1>
+<div class="sectionhead catalog-intro">
+  <span>仅收录已成功提交到 BRAIN 的 Alpha</span>
+  <a href="{{ '/assets/submitted.csv' | relative_url }}" download>下载清单（CSV）</a>
+</div>
 <form id="filters" role="search">
   <div class="catalog-search">
     <label class="search-field">
@@ -12,7 +17,6 @@ layout: research
     <button type="submit">搜索</button>
   </div>
   <div class="filter-grid">
-    <label>研究状态<select name="status"><option value="">主列表</option><option>已提交</option><option>已回测</option><option>待提交</option><option>待优化</option><option>待回测</option><option>已归档</option><option>全部</option></select></label>
     <label>平台标识<select name="tag"><option value="">全部</option><option>ATOM</option><option>Power Pool</option><option>未核验</option><option>无此两类标识</option></select></label>
     <label>市场<select name="region"><option value="">全部</option></select></label>
     <label>BRAIN 数据类别<select name="category"><option value="">全部</option></select></label>
@@ -22,4 +26,4 @@ layout: research
   <a id="clear-filters" hidden href="{{ '/alpha.html' | relative_url }}">清除筛选</a>
 </form>
 <p id="summary" role="status"></p><div id="results"></div><nav id="pages" aria-label="分页"></nav>
-<noscript>请启用 JavaScript 浏览分页列表，或<a href="{{ '/data/alpha_registry.csv' | relative_url }}">下载完整清单</a>。</noscript>
+<noscript>请启用 JavaScript 浏览分页列表，或下载上方的已提交清单。</noscript>
