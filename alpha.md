@@ -1,6 +1,6 @@
 # Alpha 因子库
 
-已提交 339 · 已回测 3568 · 待提交 0 · 待优化 563 · 待回测 107 · 已归档 12129
+已提交 344 · 已回测 3568 · 待提交 0 · 待优化 563 · 待回测 107 · 已归档 12129
 
 [完整清单](data/alpha_registry.csv) · [失败记录](data/已归档/failed_alphas.csv) · [失败原因统计](reports/failed_stats.md)
 
@@ -10,10 +10,15 @@
 
 [分类快照](data/alpha_classifications.csv) · [ATOM 专项研究](reports/markets/20261216/USA_D1_ATOM_PROGRESS_20261216.md) · [Power Pool 专项研究](reports/markets/20261209/ASI_D1_POWER_POOL_20261209.md)
 
-## 已提交（339）
+## 已提交（344）
 
 | ID | 名称 | 平台标识 | 数据类别 | 市场 | 股票池 | Delay | Sharpe | Fitness | 收益率 | 换手率 | 回撤 | 更新日期 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [N1JRPEgw](https://dongjinbao.com/worldquant/research.html?id=N1JRPEgw) | CHN · Alpha | ATOM | Fundamental | CHN | TOP2000U | 1 | 2.34 | 1.66 | 9.37% | 18.64% | 7.20% | 2026-12-20 |
+| [LLmd8PY6](https://dongjinbao.com/worldquant/research.html?id=LLmd8PY6) | CHN · Alpha | ATOM | Macro | CHN | TOP2000U | 1 | 2.17 | 1.77 | 10.38% | 15.62% | 10.73% | 2026-12-20 |
+| [gJg9Pjpv](https://dongjinbao.com/worldquant/research.html?id=gJg9Pjpv) | USA · Alpha | ATOM | Institutions | USA | TOP3000 | 1 | 2.19 | 1.11 | 4.65% | 18.06% | 3.16% | 2026-12-20 |
+| [xA2dYWjl](https://dongjinbao.com/worldquant/research.html?id=xA2dYWjl) | CHN · Alpha | ATOM | Model | CHN | TOP2000U | 1 | 2.69 | 2.37 | 9.74% | 9.75% | 10.68% | 2026-12-20 |
+| [0mNE10Ar](https://dongjinbao.com/worldquant/research.html?id=0mNE10Ar) | USA · Super Alpha | 无此两类标识 |  | USA | TOP2000 | 1 | 2.96 | 1.89 | 7.52% | 18.41% | 3.33% | 2026-12-20 |
 | [1YlJGnQm](https://dongjinbao.com/worldquant/research.html?id=1YlJGnQm) | CHN · Alpha | ATOM | Fundamental | CHN | TOP2000U | 1 | 2.23 | 1.23 | 9.93% | 32.77% | 14.64% | 2026-12-19 |
 | [0mNzGWLr](https://dongjinbao.com/worldquant/research.html?id=0mNzGWLr) | CHN · Alpha | ATOM | Analyst | CHN | TOP2000U | 1 | 2.35 | 1.32 | 10.11% | 32.28% | 5.91% | 2026-12-19 |
 | [2rXJ5n0w](https://dongjinbao.com/worldquant/research.html?id=2rXJ5n0w) | CHN · Alpha | ATOM | Risk | CHN | TOP2000U | 1 | 3.35 | 2.82 | 15.16% | 21.36% | 5.84% | 2026-12-19 |
