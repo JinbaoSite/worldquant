@@ -1,4 +1,8 @@
 ﻿local_id,alpha_id,name,category,region,universe,delay,sharpe,fitness,returns,turnover,drawdown,self_corr,status,updated,fail_reason,expression,expression_hash,settings,hypothesis,detail,platform_labels
+WjoO120G,WjoO120G,CHN · Alpha,Other,CHN,TOP2000U,1,3.44,2.87,0.087,0.0573,0.0259,,已提交,2026-12-21T13:09:39+00:00,,,,,,research.html?id=WjoO120G,ATOM
+A1r0bnvW,A1r0bnvW,USA · Alpha,Option,USA,TOP3000,1,2.13,1.32,0.0478,0.1136,0.0194,,已提交,2026-12-21T06:18:55+00:00,,,,,,research.html?id=A1r0bnvW,ATOM
+88EPK7Wl,88EPK7Wl,CHN · Alpha,Analyst,CHN,TOP2000U,1,2.38,1.84,0.0821,0.137,0.0272,,已提交,2026-12-21T06:02:16+00:00,,,,,,research.html?id=88EPK7Wl,ATOM
+omJ6nZel,omJ6nZel,CHN · Alpha,Fundamental,CHN,TOP2000U,1,2.44,1.8,0.0825,0.1513,0.0731,,已提交,2026-12-21T05:11:09+00:00,,,,,,research.html?id=omJ6nZel,ATOM
 xA233YOW,xA233YOW,USA · Super Alpha,未核验,USA,TOP3000,1,2.68,1.24,0.0607,0.2824,0.0226,,已提交,2026-12-21T01:27:20+00:00,,,,,,research.html?id=xA233YOW,无此两类标识
 N1JRPEgw,N1JRPEgw,CHN · Alpha,Fundamental,CHN,TOP2000U,1,2.34,1.66,0.0937,0.1864,0.072,,已提交,2026-12-20T05:55:09+00:00,,,,,,research.html?id=N1JRPEgw,ATOM
 LLmd8PY6,LLmd8PY6,CHN · Alpha,Macro,CHN,TOP2000U,1,2.17,1.77,0.1038,0.1562,0.1073,,已提交,2026-12-20T05:50:45+00:00,,,,,,research.html?id=LLmd8PY6,ATOM

@@ -2426,6 +2426,7 @@ record_id,categories
 88E9q7wX,Model / Price Volume
 88E9qoPv,News / Price Volume
 88EKv2o7,Short Interest
+88EPK7Wl,Analyst
 88Eg59qq,Model
 88EgwqVv,Sentiment
 88Em0jav,Model / Price Volume / Social Media
@@ -3340,6 +3341,7 @@ A1enoWOg,Model / Other
 A1enoYmW,Model / Other
 A1enoqAY,Model / Other
 A1ernjlX,Analyst / Fundamental / Option / Price Volume
+A1r0bnvW,Option
 A1r11Yxd,Model / Other / Price Volume / Social Media
 A1r11d5Y,Analyst / Model / Other / Price Volume
 A1r11dpl,Analyst / Model / Other / Price Volume
@@ -8478,6 +8480,7 @@ WjoK5alo,Sentiment
 WjoK5d0G,Sentiment
 WjoK5nek,Sentiment
 WjoKrOLG,Sentiment
+WjoO120G,Other
 WjoQ17Wj,Price Volume / Social Media
 WjoQ1dKN,Model / Price Volume
 WjoQ6ZMP,Model / Price Volume
@@ -13183,6 +13186,7 @@ omJ5mjpn,News / Price Volume
 omJ5mp2k,News / Price Volume
 omJ5pGvE,Price Volume / Social Media
 omJ5wnv2,Insiders / Price Volume
+omJ6nZel,Fundamental
 omJ91ORb,Risk
 omJ9EV1E,Fundamental
 omJ9LOkk,Short Interest
