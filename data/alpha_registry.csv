@@ -1,4 +1,5 @@
 ﻿local_id,alpha_id,name,category,region,universe,delay,sharpe,fitness,returns,turnover,drawdown,self_corr,status,updated,fail_reason,expression,expression_hash,settings,hypothesis,detail,platform_labels
+xA233YOW,xA233YOW,USA · Super Alpha,未核验,USA,TOP3000,1,2.68,1.24,0.0607,0.2824,0.0226,,已提交,2026-12-21T01:27:20+00:00,,,,,,research.html?id=xA233YOW,无此两类标识
 N1JRPEgw,N1JRPEgw,CHN · Alpha,Fundamental,CHN,TOP2000U,1,2.34,1.66,0.0937,0.1864,0.072,,已提交,2026-12-20T05:55:09+00:00,,,,,,research.html?id=N1JRPEgw,ATOM
 LLmd8PY6,LLmd8PY6,CHN · Alpha,Macro,CHN,TOP2000U,1,2.17,1.77,0.1038,0.1562,0.1073,,已提交,2026-12-20T05:50:45+00:00,,,,,,research.html?id=LLmd8PY6,ATOM
 gJg9Pjpv,gJg9Pjpv,USA · Alpha,Institutions,USA,TOP3000,1,2.19,1.11,0.0465,0.1806,0.0316,,已提交,2026-12-20T05:29:23+00:00,,,,,,research.html?id=gJg9Pjpv,ATOM
@@ -494,6 +495,7 @@ QPNX7jZQ,QPNX7jZQ,USA · Alpha,Fundamental / Price Volume,USA,TOP3000,1,1.93,1.1
 6XoOl1nY,6XoOl1nY,USA · Alpha,Analyst / Fundamental / Option / Price Volume,USA,TOP3000,1,1.96,1.24,0.0583,0.1464,0.0517,,已回测,2026-12-16T18:22:24+00:00,,,,,,research.html?id=6XoOl1nY,无此两类标识
 vRpgjxEA,vRpgjxEA,USA · Alpha,Fundamental / Model / Option / Price Volume,USA,TOP3000,1,1.9,1.3,0.0582,0.1027,0.0451,,已回测,2026-12-16T18:22:23+00:00,,,,,,research.html?id=vRpgjxEA,无此两类标识
 0mNvw9Jv,0mNvw9Jv,USA · Alpha,Fundamental / Option / Price Volume,USA,TOP3000,1,1.85,1.26,0.067,0.1451,0.024,,已回测,2026-12-16T18:22:23+00:00,,,,,,research.html?id=0mNvw9Jv,无此两类标识
+pwMAw6kx,pwMAw6kx,CHN · Alpha,Price Volume,CHN,TOP2000U,1,2.83,2.29,0.1026,0.1565,0.0515,,已提交,2026-12-16T11:02:04+00:00,,,,,,research.html?id=pwMAw6kx,ATOM
 wp2MKnEd,wp2MKnEd,CHN · Alpha,Other,CHN,TOP2000U,1,3.02,2.54,0.0886,0.0991,0.0296,,已回测,2026-12-16T10:59:58+00:00,,,,,,research.html?id=wp2MKnEd,ATOM
 1YlQk5pJ,1YlQk5pJ,CHN · Alpha,Price Volume,CHN,TOP2000U,1,2.3,1.51,0.0884,0.206,0.0791,,已回测,2026-12-16T10:58:43+00:00,,,,,,research.html?id=1YlQk5pJ,ATOM
 Vkmgkxa8,Vkmgkxa8,CHN · Alpha,Price Volume,CHN,TOP2000U,1,2.83,2.59,0.2171,0.2585,0.0932,,已回测,2026-12-16T10:55:13+00:00,,,,,,research.html?id=Vkmgkxa8,ATOM
@@ -505,6 +507,7 @@ N1Jv1pEE,N1Jv1pEE,CHN · Alpha,Price Volume,CHN,TOP2000U,1,2.56,1.92,0.0939,0.16
 vRp3RL8A,vRp3RL8A,CHN · Alpha,Price Volume,CHN,TOP2000U,1,2.32,2.36,0.1298,0.1217,0.1018,,已回测,2026-12-16T10:53:51+00:00,,,,,,research.html?id=vRp3RL8A,ATOM
 rKNvKoKa,rKNvKoKa,CHN · Alpha,Price Volume,CHN,TOP2000U,1,2.17,2.05,0.1145,0.1281,0.1465,,已回测,2026-12-16T10:53:51+00:00,,,,,,research.html?id=rKNvKoKa,ATOM
 zq21qWlK,zq21qWlK,CHN · Alpha,Price Volume,CHN,TOP2000U,1,2.29,2.14,0.1088,0.1158,0.1524,,已回测,2026-12-16T10:53:50+00:00,,,,,,research.html?id=zq21qWlK,ATOM
+pwMr9voq,pwMr9voq,CHN · Alpha,Other,CHN,TOP2000U,1,3.00,2.51,0.0874,0.0736,0.0311,,已提交,2026-12-16T10:43:03+00:00,,,,,,research.html?id=pwMr9voq,ATOM
 vRpMWOxr,vRpMWOxr,CHN · Alpha,Other,CHN,TOP2000U,1,2.79,2.23,0.0802,0.0686,0.0305,,已回测,2026-12-16T10:41:45+00:00,,,,,,research.html?id=vRpMWOxr,ATOM
 kqWrzJ58,kqWrzJ58,CHN · Alpha,Other,CHN,TOP2000U,1,3.18,2.77,0.0946,0.1072,0.0292,,已回测,2026-12-16T10:41:45+00:00,,,,,,research.html?id=kqWrzJ58,ATOM
 P0YakMep,P0YakMep,CHN · Alpha,Other,CHN,TOP2000U,1,2.95,2.44,0.0858,0.0875,0.0297,,已回测,2026-12-16T10:41:45+00:00,,,,,,research.html?id=P0YakMep,ATOM
@@ -515,8 +518,10 @@ WjoQv1gN,WjoQv1gN,CHN · Alpha,Price Volume,CHN,TOP2000U,1,2.82,2.51,0.1251,0.15
 LLma0Vp6,LLma0Vp6,CHN · Alpha,Price Volume,CHN,TOP2000U,1,2.66,2.87,0.1575,0.135,0.065,,已回测,2026-12-16T10:38:01+00:00,,,,,,research.html?id=LLma0Vp6,ATOM
 LLma0VRL,LLma0VRL,CHN · Alpha,Price Volume,CHN,TOP2000U,1,2.98,3.39,0.1815,0.1405,0.0493,,已回测,2026-12-16T10:38:01+00:00,,,,,,research.html?id=LLma0VRL,ATOM
 88E9M5n7,88E9M5n7,CHN · Alpha,Price Volume,CHN,TOP2000U,1,2.8,3.0,0.1431,0.1121,0.0449,,已回测,2026-12-16T10:38:01+00:00,,,,,,research.html?id=88E9M5n7,ATOM
+XgvQ3AZx,XgvQ3AZx,CHN · Alpha,Price Volume,CHN,TOP2000U,1,2.73,2.82,0.1331,0.0895,0.056,,已提交,2026-12-16T10:37:41+00:00,,,,,,research.html?id=XgvQ3AZx,ATOM
 e7VwjPmg,e7VwjPmg,CHN · Alpha,Other,CHN,TOP2000U,1,2.16,2.12,0.1202,0.058,0.0737,,已回测,2026-12-16T10:36:49+00:00,,,,,,research.html?id=e7VwjPmg,ATOM
 A1rZA5je,A1rZA5je,CHN · Alpha,Other,CHN,TOP2000U,1,2.33,2.38,0.1305,0.0846,0.0706,,已回测,2026-12-16T10:36:49+00:00,,,,,,research.html?id=A1rZA5je,ATOM
+6XoVkaQY,6XoVkaQY,CHN · Alpha,Price Volume,CHN,TOP2000U,1,3.15,2.71,0.1018,0.138,0.0858,,已提交,2026-12-16T10:35:18+00:00,,,,,,research.html?id=6XoVkaQY,ATOM
 vRpMQmRd,vRpMQmRd,CHN · Alpha,Price Volume,CHN,TOP2000U,1,2.38,2.04,0.1606,0.2192,0.1062,,已回测,2026-12-16T10:34:04+00:00,,,,,,research.html?id=vRpMQmRd,ATOM
 kqWrAQzO,kqWrAQzO,CHN · Alpha,Price Volume,CHN,TOP2000U,1,2.28,2.04,0.162,0.2033,0.1268,,已回测,2026-12-16T10:34:04+00:00,,,,,,research.html?id=kqWrAQzO,ATOM
 QPNk8QPK,QPNk8QPK,CHN · Alpha,Price Volume,CHN,TOP2000U,1,2.27,2.08,0.1746,0.2071,0.143,,已回测,2026-12-16T10:34:04+00:00,,,,,,research.html?id=QPNk8QPK,ATOM
@@ -7617,10 +7622,6 @@ LLmjeMAe,LLmjeMAe,USA · Option,Option,USA,TOP3000,1,0.43,0.1,0.0107,0.2068,0.07
 E587361R,E587361R,USA · Option,Option,USA,TOP3000,1,1.81,0.73,0.0402,0.2476,0.0243,,已归档,2026-12-16T01:42:22+00:00,"LOW_FITNESS, LOW_SUB_UNIVERSE_SHARPE","group_rank(ts_backfill(implied_volatility_call_90-implied_volatility_put_90,63),industry)",3f34874b4beb3b18d63aeb6934b8f190ce1470f1a76bfb3761de51e3fa87cd4b,"{""instrumentType"": ""EQUITY"", ""region"": ""USA"", ""universe"": ""TOP3000"", ""delay"": 1, ""decay"": 9, ""neutralization"": ""STATISTICAL"", ""truncation"": 0.015, ""pasteurization"": ""ON"", ""unitHandling"": ""VERIFY"", ""nanHandling"": ""OFF"", ""language"": ""FASTEXPR"", ""visualization"": false}",,research.html?id=E587361R,ATOM
 78vAOLbv,78vAOLbv,USA · Option,Option,USA,TOP3000,1,0.25,0.04,0.0082,0.2571,0.1759,,已归档,2026-12-16T01:42:22+00:00,"LOW_FITNESS, LOW_SHARPE, LOW_SUB_UNIVERSE_SHARPE","group_rank(ts_backfill(-historical_volatility_10,63),industry)",3f7a6203aa988dc26ac9669e39c7fa590e2611c3bbf57fce2a0724d0a74b05d5,"{""instrumentType"": ""EQUITY"", ""region"": ""USA"", ""universe"": ""TOP3000"", ""delay"": 1, ""decay"": 4, ""neutralization"": ""STATISTICAL"", ""truncation"": 0.015, ""pasteurization"": ""ON"", ""unitHandling"": ""VERIFY"", ""nanHandling"": ""OFF"", ""language"": ""FASTEXPR"", ""visualization"": false}",,research.html?id=78vAOLbv,ATOM
 Xgvrq9mX,Xgvrq9mX,USA · Option,Option,USA,TOP3000,1,1.77,0.52,0.0381,0.4459,0.0432,,已归档,2026-12-16T01:42:21+00:00,"LOW_FITNESS, LOW_SUB_UNIVERSE_SHARPE","group_rank(ts_backfill(implied_volatility_call_10-implied_volatility_put_10,63),industry)",93fcee587591f875df68d1db7c422da9e389254993d1c0adf0275b537761d8c9,"{""instrumentType"": ""EQUITY"", ""region"": ""USA"", ""universe"": ""TOP3000"", ""delay"": 1, ""decay"": 6, ""neutralization"": ""STATISTICAL"", ""truncation"": 0.015, ""pasteurization"": ""ON"", ""unitHandling"": ""VERIFY"", ""nanHandling"": ""OFF"", ""language"": ""FASTEXPR"", ""visualization"": false}",,research.html?id=Xgvrq9mX,ATOM
-pwMr9voq,pwMr9voq,CHN · Alpha,未核验,CHN,,1,3.00,2.51,,,,,已提交,2026-12-16,,,,,,research.html?id=pwMr9voq,未核验
-pwMAw6kx,pwMAw6kx,CHN · Alpha,未核验,CHN,,1,2.83,2.29,,,,,已提交,2026-12-16,,,,,,research.html?id=pwMAw6kx,未核验
-XgvQ3AZx,XgvQ3AZx,CHN · Alpha,未核验,CHN,,1,2.73,2.82,,,,,已提交,2026-12-16,,,,,,research.html?id=XgvQ3AZx,未核验
-6XoVkaQY,6XoVkaQY,CHN · Alpha,未核验,CHN,,1,3.15,2.71,,,,,已提交,2026-12-16,,,,,,research.html?id=6XoVkaQY,未核验
 rKNpqN5a,rKNpqN5a,USA · Alpha,Fundamental / Option / Price Volume,USA,TOP3000,1,1.54,0.94,0.0466,0.1228,0.0317,,已归档,2026-12-15T18:18:57+00:00,"IS_LADDER_SHARPE, LOW_FITNESS, LOW_SHARPE",,,,,research.html?id=rKNpqN5a,无此两类标识
 qMY9aYWv,qMY9aYWv,USA · Alpha,Fundamental / Price Volume,USA,TOP3000,1,1.24,0.7,0.0406,0.1287,0.0676,,已归档,2026-12-15T18:18:57+00:00,"LOW_FITNESS, LOW_SHARPE",,,,,research.html?id=qMY9aYWv,无此两类标识
 pwMY2MRV,pwMY2MRV,USA · Alpha,Fundamental / Model / Price Volume,USA,TOP3000,1,1.43,0.81,0.0465,0.1433,0.0493,,已归档,2026-12-15T18:18:57+00:00,"LOW_FITNESS, LOW_SHARPE",,,,,research.html?id=pwMY2MRV,无此两类标识

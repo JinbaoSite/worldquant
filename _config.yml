@@ -21,6 +21,7 @@ exclude:
   - data/brain_field_categories.csv
   - data/research_snapshots.csv
   - data/research_submissions.csv
+  - data/submitted_details.json
   - data/catalogs
   - data/未提交
   - data/已失败

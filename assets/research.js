@@ -4,8 +4,8 @@ const listURL = new URL('alpha.html', root);
 const params = new URLSearchParams(location.search);
 const size = 25;
 const el = id => document.getElementById(id);
-const esc = value => String(value || '—').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const percent = v => v && Number.isFinite(Number(v)) ? (100 * Number(v)).toFixed(2) + '%' : '—';
+const esc = value => String(value ?? '—').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const percent = v => v != null && v !== '' && Number.isFinite(Number(v)) ? (100 * Number(v)).toFixed(2) + '%' : '—';
 function listLink(values) {
   const url = new URL(listURL);
   for (const [key,value] of Object.entries(values)) if (value) url.searchParams.set(key,value);
@@ -111,47 +111,98 @@ function catalog(rows) {
     <div class="page-controls">${step(page-1,'上一页')}<div class="page-numbers">${buttons}</div>${step(page+1,'下一页')}</div>`;
 
 }
-function detail(rows) {
-  el('back').href=listLink(listState());
-  const slug=decodeURIComponent(location.pathname.split('/').pop()).replace(/\.html$/,'');
-  const row=rows.find(r=>r.local_id===slug);
-  if (!row) return;
-  const title=el('factor').querySelector('h1');
-  if (!title) return;
-  title.insertAdjacentHTML('afterend','<p>'+esc(row.alpha_id||row.local_id)+' · '+esc(row.status)+' · '+esc(row.platform_labels)+'</p><div class="metrics">'+
-    [['Sharpe',row.sharpe],['Fitness',row.fitness],['换手率',percent(row.turnover)],['回撤',percent(row.drawdown)]].map(([label,v])=>'<span>'+label+'<b>'+esc(v)+'</b></span>').join('')+'</div>');
-  const titles={Alpha:'因子表达式',Settings:'回测参数',Result:'回测结果',Preperties:'研究记录'};
-  for (const h of el('factor').querySelectorAll('h2')) if (titles[h.textContent.trim()]) h.textContent=titles[h.textContent.trim()];
+const parameterNames = {
+  region:'市场', universe:'股票池', instrumentType:'资产类型', delay:'Delay', decay:'Decay',
+  neutralization:'中性化', truncation:'截断比例', pasteurization:'净化处理', unitHandling:'单位处理',
+  nanHandling:'缺失值处理', maxTrade:'交易量限制', maxPosition:'持仓限制', language:'语言',
+  simulationMode:'模拟模式', visualization:'可视化', startDate:'开始日期', endDate:'结束日期',
+  testPeriod:'测试期', selectionLimit:'入选上限', selectionHandling:'筛选方式', componentActivation:'成分启用阶段'
+};
+const resultNames = {
+  sharpe:'Sharpe', fitness:'Fitness', returns:'收益率', turnover:'换手率', drawdown:'回撤',
+  margin:'Margin', longCount:'多头数量', shortCount:'空头数量', pnl:'盈亏', bookSize:'组合规模',
+  selfCorrelation:'自身相关性', prodCorrelation:'生产相关性', startDate:'样本内起始日'
+};
+const codeNames = {regular:'Regular · 因子表达式', selection:'Selection · 筛选条件', combo:'Combo · 组合权重'};
+function facts(values, labels) {
+  return '<dl class="facts">'+Object.entries(values).map(([key,v])=>{
+    let value=v;
+    if (['returns','turnover','drawdown','truncation'].includes(key)) value=percent(v);
+    else if (typeof v==='boolean') value=v?'开启':'关闭';
+    else if (typeof v==='number') value=v.toLocaleString('en-US',{maximumFractionDigits:10});
+    return '<div><dt>'+esc(labels[key] || key)+'</dt><dd>'+esc(value)+'</dd></div>';
+  }).join('')+'</dl>';
+}
+function sectionBlock(id, title, content) {
+  return '<section id="'+id+'"><h2>'+title+'</h2>'+content+'</section>';
+}
+function showDetail(row, data) {
+  const aid=row.alpha_id;
+  const description='<p>'+esc(data.description)+'</p><small>根据提交代码整理</small>';
+  const originals=Object.entries(data.original).map(([key,text])=>
+    '<h3>'+codeNames[key]+'</h3><p>'+esc(text)+'</p>').join('');
+  const notes=(originals?'<details><summary>BRAIN 原始描述</summary>'+originals+'</details>':'')+
+    (data.hypothesis?'<details><summary>原始研究假设</summary><p>'+esc(data.hypothesis)+'</p></details>':'');
+  const tags=data.tags.map(t=>'<span>'+esc(t)+'</span>').join('');
+  const code=Object.entries(data.code).map(([key,text])=>
+    '<div class="code-head"><h3>'+codeNames[key]+'</h3><button type="button" data-copy="'+key+'">复制代码</button></div>'+
+    '<pre><code>'+esc(text)+'</code></pre>').join('');
+  const checks=data.checks.length?'<details><summary>平台检查（'+data.checks.length+' 项）</summary>'+
+    '<p>检查结果取自 BRAIN 样本内快照，提交状态以 ACTIVE 记录为准。</p>'+
+    '<div class="scroll"><table><thead><tr><th>检查项</th><th>指标值</th><th>阈值</th><th>结果</th></tr></thead><tbody>'+
+    data.checks.map(c=>'<tr><td>'+esc(c.name)+'</td><td>'+esc(c.value)+'</td><td>'+esc(c.limit)+'</td><td>'+esc(c.result)+'</td></tr>').join('')+
+    '</tbody></table></div></details>':'';
+  const refs=['<a href="https://platform.worldquantbrain.com/alpha/'+aid+'">BRAIN · '+aid+' 因子详情</a>（需登录）',
+    '<a href="https://api.worldquantbrain.com/alphas/'+aid+'">BRAIN · 原始回测与提交记录</a>（需 API 授权）',
+    '<a href="https://github.com/JinbaoSite/worldquant/blob/main/data/submitted_details.json#L'+data.sourceLine+'">项目快照 · '+aid+' 的代码、参数与结果</a>'];
+  for (const source of data.sources) {
+    if (source.startsWith('data/已提交/')) {
+      refs.push('<a href="https://github.com/JinbaoSite/worldquant/blob/main/'+esc(encodeURI(source))+'">项目研究卡 · '+esc(source.split('/').pop())+'</a>');
+    } else refs.push(esc(source));
+  }
+  const section=el('research-detail');
+  section.innerHTML='<header class="alpha-head"><small>'+esc(aid)+'　·　已提交</small><h1>'+esc(row.name)+'</h1>'+
+    '<span>提交时间　'+esc(data.submitted.replace('T',' '))+'</span></header>'+
+    sectionBlock('description','描述',description+notes)+
+    sectionBlock('tags','标签','<div class="alpha-tags">'+tags+'</div>')+
+    sectionBlock('code','Code',code)+
+    sectionBlock('parameters','回测参数',facts(data.settings,parameterNames))+
+    sectionBlock('results','回测结果','<small>样本内 · IS</small>'+facts(data.results,resultNames)+checks)+
+    sectionBlock('references','参考资料','<ul><li>'+refs.join('</li><li>')+'</li></ul>');
+  for (const button of section.querySelectorAll('[data-copy]')) {
+    button.onclick=async()=>{
+      try {
+        await navigator.clipboard.writeText(data.code[button.dataset.copy]);
+        button.textContent='已复制';
+      } catch {
+        const range=document.createRange();
+        range.selectNodeContents(button.parentElement.nextElementSibling);
+        const selection=window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        button.textContent='已选中，请复制';
+      }
+      setTimeout(()=>{button.textContent='复制代码';},2400);
+    };
+  }
+  document.title=aid+' · '+row.name;
 }
 async function researchDetail(rows) {
-  const id=params.get('id');
-  const local=params.get('local');
-  const row=id ? rows.find(r=>r.alpha_id===id) : rows.find(r=>local && r.local_id===local);
   const section=el('research-detail');
+  const local=section.dataset.slug || params.get('local');
+  const id=section.dataset.slug ? section.dataset.alpha : params.get('id');
+  const row=section.dataset.slug
+    ? rows.find(r=>r.local_id===local) || rows.find(r=>r.alpha_id===id)
+    : rows.find(r=>id ? r.alpha_id===id : local && r.local_id===local);
   el('back').href=listLink(listState());
   if (!row) {
     section.textContent='已提交的因子库中未找到这个 Alpha。';
     return;
   }
   const aid=row.alpha_id;
-  if (row.detail.endsWith('.md')) {
-    const card=new URL(row.detail.replace(/\.md$/,'.html'),root);
-    card.search=new URLSearchParams(listState()).toString();
-    location.replace(card.href);
-    return;
-  }
   const response=await fetch(new URL('assets/research/'+aid[0].toLowerCase()+'.json',root));
   if (!response.ok) throw Error('research detail');
-  const data=(await response.json())[aid];
-  const fields=[['市场',row.region],['数据类别',row.category],['股票池',row.universe],['Delay',row.delay],
-    ['Sharpe',row.sharpe],['Fitness',row.fitness],['收益率',percent(row.returns)],['换手率',percent(row.turnover)],
-    ['回撤',percent(row.drawdown)],['更新日期',row.updated.slice(0,10)]];
-  section.innerHTML='<h1>'+esc(row.name)+'</h1><p>'+esc(aid)+' · '+esc(row.status)+' · '+esc(row.platform_labels)+'</p>'+
-    '<table>'+fields.map(([label,v])=>'<tr><th>'+label+'</th><td>'+esc(v)+'</td></tr>').join('')+'</table>'+
-    (data.expression?'<h2>因子表达式</h2><pre>'+esc(data.expression)+'</pre>':'')+
-    (data.hypothesis?'<h2>研究逻辑</h2><p>'+esc(data.hypothesis)+'</p>':'')+
-    '<h2>记录来源</h2><ul>'+data.sources.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ul>';
-  document.title=aid+' · '+row.name;
+  showDetail(row,(await response.json())[aid]);
 }
 async function start() {
   const response=await fetch(new URL('assets/catalog.json',root));
@@ -159,7 +210,6 @@ async function start() {
   const rows=(await response.json()).filter(r=>r.status==='已提交' && r.alpha_id);
   if(el('research-detail')) await researchDetail(rows);
   else if(el('filters')) catalog(rows);
-  else if(el('factor')) detail(rows);
   else home(rows);
 }
 start().catch(()=>{const target=el('summary')||el('latest')||el('research-detail');if(target)target.textContent='因子清单加载失败，请刷新重试。';});

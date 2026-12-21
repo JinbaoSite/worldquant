@@ -5,6 +5,7 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from scripts.catalog.organize_alphas import publish_catalog
+from scripts.catalog.submitted_details import extract, validate
 
 
 class SubmittedCatalogTest(unittest.TestCase):
@@ -25,6 +26,12 @@ class SubmittedCatalogTest(unittest.TestCase):
         with TemporaryDirectory() as tmp:
             root = Path(tmp)
             assets = root/'assets'
+            (root/'data').mkdir()
+            details = {aid: dict(type='REGULAR', submitted='2026-12-20', description='按收盘价排名',
+                                 code={'regular': 'rank(close)'}, settings=dict(region='USA',
+                                 universe='TOP3000', delay=1, decay=0, neutralization='NONE',
+                                 truncation=0.01), results=active) for aid in origins}
+            (root/'data/submitted_details.json').write_text(json.dumps(details))
             publish_catalog(root, [active, removed], origins)
             self.assertTrue((assets/'research/b.json').is_file())
             removed['status'] = '已回测'
@@ -39,3 +46,30 @@ class SubmittedCatalogTest(unittest.TestCase):
             self.assertIn('[a1234567]', index)
             for row in [removed, *others]:
                 self.assertNotIn(row['alpha_id'], index)
+
+    def test_all_submitted_details(self):
+        root = Path(__file__).resolve().parents[1]
+        rows = json.loads((root/'assets/catalog.json').read_text())
+        shards = {k: v for p in (root/'assets/research').glob('*.json')
+                  for k, v in json.loads(p.read_text()).items()}
+        self.assertEqual({row['alpha_id'] for row in rows}, set(shards))
+        source = (root/'data/submitted_details.json').read_text().splitlines()
+        for row in rows:
+            aid = row['alpha_id']
+            detail = shards[aid]
+            validate(aid, detail)
+            self.assertTrue(detail['tags'])
+            self.assertTrue(source[detail['sourceLine']-1].startswith(f'"{aid}":'))
+            self.assertEqual(row['status'], '已提交')
+            self.assertEqual(row['detail'], f'research.html?id={aid}')
+            for key in ('returns', 'drawdown', 'turnover', 'fitness', 'sharpe'):
+                self.assertEqual(float(row[key]), detail['results'][key])
+            for key in ('region', 'universe', 'delay'):
+                self.assertEqual(str(row[key]), str(detail['settings'][key]))
+
+    def test_incomplete_super_is_rejected(self):
+        with self.assertRaises(ValueError):
+            validate('a1234567', dict(type='SUPER', submitted='2026-12-20', description='选取成分',
+                                      code={'selection': '1'}, settings={}, results={}))
+        with self.assertRaises(ValueError):
+            extract({'id': 'a1234567', 'status': 'UNSUBMITTED'}, '仅回测')

@@ -5,6 +5,7 @@ from collections import Counter
 import json
 from scripts.catalog.brain_categories import apply_categories
 from scripts.catalog.research_inventory import ID, merge_research
+from scripts.catalog.submitted_details import validate
 import os
 import csv
 import hashlib
@@ -219,24 +220,48 @@ def build_index(data):
 def publish_catalog(root, records, origins):
     """Use one submitted-only selection for every GitHub Pages export."""
     rows = [r for r in records if r['status'] == '已提交' and ID.fullmatch(r['alpha_id'])]
+    details = json.loads((root/'data/submitted_details.json').read_text())
+    source_lines = {aid: n for n, aid in enumerate(details, start=2)}
+    shards = {}
+    catalog = []
     web_fields = ('local_id', 'alpha_id', 'name', 'status', 'platform_labels', 'region',
                   'universe', 'delay', 'category', 'sharpe', 'fitness', 'returns',
                   'turnover', 'drawdown', 'self_corr', 'updated', 'detail')
-    catalog = [{key: row[key] for key in web_fields} for row in rows]
+    for row in rows:
+        aid = row['alpha_id']
+        detail = details.get(aid, {})
+        validate(aid, detail)
+        settings = detail['settings']
+        tags = ['Super Alpha' if detail['type'] == 'SUPER' else 'Regular Alpha',
+                settings['region'], settings['universe'], f"Delay {settings['delay']}"]
+        tags += [t for t in row['category'].split(' / ') if t and t != '未核验']
+        tags += [t for t in row['platform_labels'].split('、') if t in ('ATOM', 'Power Pool')]
+        sources = sorted(origins.get(aid, []))
+        if row['detail'].endswith('.md'):
+            sources.insert(0, row['detail'])
+            tags += field((root/row['detail']).read_text(), 'Tags').split(', ')
+        labels = {'Single Data Set Alpha': 'ATOM', 'Power Pool Alpha': 'Power Pool'}
+        tags.extend(labels.get(t, t) for t in detail.pop('labels', []))
+        unique = {}
+        for tag in tags:
+            if tag:
+                unique.setdefault(tag.replace(' ', '').lower(), tag)
+        detail['tags'] = list(unique.values())
+        detail['sourceLine'] = source_lines[aid]
+        detail['sources'] = sources
+        if row.get('hypothesis'):
+            detail['hypothesis'] = row['hypothesis']
+        shards.setdefault(aid[0].lower(), {})[aid] = detail
+        entry = {key: row[key] for key in web_fields}
+        entry['detail'] = f'research.html?id={aid}'
+        if detail['type'] == 'SUPER':
+            entry['name'] = f"{settings['region']} · Super Alpha"
+        catalog.append(entry)
     assets = root / 'assets'
     assets.mkdir(exist_ok=True)
     (assets / 'catalog.json').write_text(json.dumps(catalog, ensure_ascii=False,
                                                    separators=(',', ':')), encoding='utf-8')
     write_csv(assets/'submitted.csv', catalog, web_fields)
-
-    shards = {}
-    for row in rows:
-        if row['detail'].endswith('.md'):
-            continue
-        aid = row['alpha_id']
-        detail = {k: row[k] for k in ('expression', 'settings', 'hypothesis')}
-        detail['sources'] = sorted(origins[aid])
-        shards.setdefault(aid[0].lower(), {})[aid] = detail
     target = assets/'research'
     target.mkdir(exist_ok=True)
     for key, entries in shards.items():
@@ -253,7 +278,7 @@ def publish_catalog(root, records, origins):
     metrics = [('Sharpe','sharpe'),('Fitness','fitness'),('收益率','returns'),('换手率','turnover'),('回撤','drawdown')]
     columns = base + metrics + [('更新日期','updated')]
     lines += ['| '+' | '.join(k for k,_ in columns)+' |','| '+' | '.join('---' for _ in columns)+' |']
-    for r in rows:
+    for r in catalog:
         values = []
         for _,key in columns:
             value = r.get(key,'') or '—'

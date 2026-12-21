@@ -2,4 +2,5 @@
 layout: research
 ---
 <a id="back" href="{{ '/alpha.html' | relative_url }}">← 返回因子库</a>
-<article id="factor" data-slug="{{ page.name | remove: '.md' | escape }}"><small>RESEARCH / ALPHA</small><div class="document">{{ content }}</div></article>
+{% assign source = page.content | split: '- Aplah ID: ' | last %}
+<article id="research-detail" data-slug="{{ page.name | remove: '.md' | escape }}" data-alpha="{{ source | slice: 0, 8 | escape }}" aria-live="polite">正在读取研究记录…</article>

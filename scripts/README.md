@@ -27,3 +27,15 @@ python -m worldquant.report_paths
 # 运行本地单元测试
 python -m unittest discover
 ```
+
+## 已提交 Alpha 详情
+
+因子库和历史详情链接共用同一份展示数据。更新登记表时，将新增 ACTIVE 因子的 BRAIN 记录和对应的中文说明分别保存为以 Alpha ID 为键的本地 JSON。原始响应保留在 `private/`。下面的命令只提取详情页所需字段，保留之前已整理的记录。
+
+```bash
+python -m scripts.catalog.submitted_details private/active.json private/descriptions.json
+python -m scripts.catalog.organize_alphas
+python -m unittest tests.test_submitted_catalog
+```
+
+普通 Alpha 需要 Regular 代码，Super Alpha 同时需要 Selection 和 Combo 代码。生成时会检查描述、提交时间、参数及样本内指标。参考资料中的行号对应 `data/submitted_details.json` 内每行一条的记录，更新该文件后请重建索引。
