@@ -1,4 +1,8 @@
 ﻿local_id,alpha_id,name,status,platform_labels,region,universe,delay,category,sharpe,fitness,returns,turnover,drawdown,self_corr,updated,detail
+KP5gjWJj,KP5gjWJj,USA · Alpha,已提交,ATOM,USA,TOP3000,1,Earnings,2.49,1.06,0.0678,0.3736,0.036,,2026-12-22T06:11:44+00:00,research.html?id=KP5gjWJj
+QPN0eXkw,QPN0eXkw,USA · Alpha,已提交,ATOM,USA,TOP3000,1,Model,3.25,1.19,0.0704,0.5211,0.0185,,2026-12-22T05:55:22+00:00,research.html?id=QPN0eXkw
+xA2vX0rW,xA2vX0rW,USA · Alpha,已提交,ATOM,USA,TOP3000,1,Risk,2.41,1.25,0.0725,0.2703,0.0318,,2026-12-22T05:42:21+00:00,research.html?id=xA2vX0rW
+vRpYWzqA,vRpYWzqA,CHN · Alpha,已提交,ATOM,CHN,TOP2000U,1,Analyst,2.58,1.32,0.0856,0.3267,0.0289,,2026-12-22T05:37:06+00:00,research.html?id=vRpYWzqA
 WjoO120G,WjoO120G,CHN · Alpha,已提交,ATOM,CHN,TOP2000U,1,Other,3.44,2.87,0.087,0.0573,0.0259,,2026-12-21T13:09:39+00:00,research.html?id=WjoO120G
 A1r0bnvW,A1r0bnvW,USA · Alpha,已提交,ATOM,USA,TOP3000,1,Option,2.13,1.32,0.0478,0.1136,0.0194,,2026-12-21T06:18:55+00:00,research.html?id=A1r0bnvW
 88EPK7Wl,88EPK7Wl,CHN · Alpha,已提交,ATOM,CHN,TOP2000U,1,Analyst,2.38,1.84,0.0821,0.137,0.0272,,2026-12-21T06:02:16+00:00,research.html?id=88EPK7Wl

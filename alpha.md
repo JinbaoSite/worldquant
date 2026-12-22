@@ -1,6 +1,6 @@
 # Alpha 因子库
 
-已成功提交 349 个 Alpha · [下载已提交清单](assets/submitted.csv)
+已成功提交 353 个 Alpha · [下载已提交清单](assets/submitted.csv)
 
 点击编号查看因子详情。日期取自平台记录或研究批次。空缺用 — 表示。
 
@@ -8,6 +8,10 @@
 
 | ID | 名称 | 平台标识 | 数据类别 | 市场 | 股票池 | Delay | Sharpe | Fitness | 收益率 | 换手率 | 回撤 | 更新日期 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [KP5gjWJj](https://dongjinbao.com/worldquant/research.html?id=KP5gjWJj) | USA · Alpha | ATOM | Earnings | USA | TOP3000 | 1 | 2.49 | 1.06 | 6.78% | 37.36% | 3.60% | 2026-12-22 |
+| [QPN0eXkw](https://dongjinbao.com/worldquant/research.html?id=QPN0eXkw) | USA · Alpha | ATOM | Model | USA | TOP3000 | 1 | 3.25 | 1.19 | 7.04% | 52.11% | 1.85% | 2026-12-22 |
+| [xA2vX0rW](https://dongjinbao.com/worldquant/research.html?id=xA2vX0rW) | USA · Alpha | ATOM | Risk | USA | TOP3000 | 1 | 2.41 | 1.25 | 7.25% | 27.03% | 3.18% | 2026-12-22 |
+| [vRpYWzqA](https://dongjinbao.com/worldquant/research.html?id=vRpYWzqA) | CHN · Alpha | ATOM | Analyst | CHN | TOP2000U | 1 | 2.58 | 1.32 | 8.56% | 32.67% | 2.89% | 2026-12-22 |
 | [WjoO120G](https://dongjinbao.com/worldquant/research.html?id=WjoO120G) | CHN · Alpha | ATOM | Other | CHN | TOP2000U | 1 | 3.44 | 2.87 | 8.70% | 5.73% | 2.59% | 2026-12-21 |
 | [A1r0bnvW](https://dongjinbao.com/worldquant/research.html?id=A1r0bnvW) | USA · Alpha | ATOM | Option | USA | TOP3000 | 1 | 2.13 | 1.32 | 4.78% | 11.36% | 1.94% | 2026-12-21 |
 | [88EPK7Wl](https://dongjinbao.com/worldquant/research.html?id=88EPK7Wl) | CHN · Alpha | ATOM | Analyst | CHN | TOP2000U | 1 | 2.38 | 1.84 | 8.21% | 13.70% | 2.72% | 2026-12-21 |
