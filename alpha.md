@@ -1,6 +1,6 @@
 # Alpha 因子库
 
-已成功提交 353 个 Alpha · [下载已提交清单](assets/submitted.csv)
+已成功提交 357 个 Alpha · [下载已提交清单](assets/submitted.csv)
 
 点击编号查看因子详情。空缺用 — 表示。
 
@@ -8,6 +8,10 @@
 
 | 名称 | ID | 类型 | 金字塔主题 | 市场 | 股票池 | Sharpe | Fitness | 收益率 | 换手率 | 回撤 | 平台标识 | 状态 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 期权期限结构与波动率偏斜 | [WjoxLxpj](https://dongjinbao.com/worldquant/research.html?id=WjoxLxpj) | Regular | USA/D1/OPTION | USA | TOP3000 | 1.75 | 1.21 | 5.96% | 10.72% | 5.55% | ATOM | ACTIVE |
+| 浏览热度与情绪 | [d53P9d5w](https://dongjinbao.com/worldquant/research.html?id=d53P9d5w) | Regular | USA/D1/SENTIMENT | USA | TOP3000 | 2.11 | 1.12 | 3.82% | 13.56% | 1.78% | ATOM | ACTIVE |
+| 盈利预期与波动率结构 | [xA2E3qLw](https://dongjinbao.com/worldquant/research.html?id=xA2E3qLw) | Regular | USA/D1/EARNINGS | USA | TOP2000 | 1.82 | 1.12 | 4.83% | 12.76% | 2.63% | ATOM | ACTIVE |
+| 搜索热度与设备差异 | [akQg725w](https://dongjinbao.com/worldquant/research.html?id=akQg725w) | Regular | CHN/D1/OTHER | CHN | TOP2000U | 2.07 | 1.77 | 9.13% | 7.48% | 6.40% | ATOM | ACTIVE |
 | 收益分位概率组合 | [KP5gjWJj](https://dongjinbao.com/worldquant/research.html?id=KP5gjWJj) | Regular | USA/D1/EARNINGS | USA | TOP3000 | 2.49 | 1.06 | 6.78% | 37.36% | 3.60% | ATOM | ACTIVE |
 | 开盘价与收盘价 | [QPN0eXkw](https://dongjinbao.com/worldquant/research.html?id=QPN0eXkw) | Regular | USA/D1/MODEL | USA | TOP3000 | 3.25 | 1.19 | 7.04% | 52.11% | 1.85% | ATOM | ACTIVE |
 | 短期动量组合 | [xA2vX0rW](https://dongjinbao.com/worldquant/research.html?id=xA2vX0rW) | Regular | USA/D1/RISK | USA | TOP3000 | 2.41 | 1.25 | 7.25% | 27.03% | 3.18% | ATOM | ACTIVE |
