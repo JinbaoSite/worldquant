@@ -13,6 +13,15 @@ from io import StringIO
 
 ROOT = Path(__file__).resolve().parents[2]
 GROUPS = ('已提交', '未提交', '已失败', '待回测')
+CATALOG_COLUMNS = (
+    ('Name', '名称', 'name'), ('ID', 'ID', 'alpha_id'), ('Type', '类型', 'type'),
+    ('Pyramid theme', '金字塔主题', 'pyramid_theme'), ('Region', '市场', 'region'),
+    ('Universe', '股票池', 'universe'), ('Sharpe', 'Sharpe', 'sharpe'),
+    ('Fitness', 'Fitness', 'fitness'), ('收益率', '收益率', 'returns'),
+    ('Turnover', '换手率', 'turnover'), ('Returns', '回撤', 'drawdown'),
+    ('Tag', '平台标识', 'tag'), ('Status', '状态', 'status'),
+)
+PERCENT_FIELDS = ('returns', 'turnover', 'drawdown')
 
 
 def field(text, name):
@@ -254,14 +263,12 @@ def publish_catalog(root, records, origins):
         shards.setdefault(aid[0].lower(), {})[aid] = detail
         entry = {key: row[key] for key in web_fields}
         entry['detail'] = f'research.html?id={aid}'
+        entry['type'] = detail['type'].title()
         if detail['type'] == 'SUPER':
             entry['name'] = f"{settings['region']} · Super Alpha"
         catalog.append(entry)
+    write_catalog_summary(root, catalog)
     assets = root / 'assets'
-    assets.mkdir(exist_ok=True)
-    (assets / 'catalog.json').write_text(json.dumps(catalog, ensure_ascii=False,
-                                                   separators=(',', ':')), encoding='utf-8')
-    write_csv(assets/'submitted.csv', catalog, web_fields)
     target = assets/'research'
     target.mkdir(exist_ok=True)
     for key, entries in shards.items():
@@ -271,33 +278,70 @@ def publish_catalog(root, records, origins):
         if path.stem not in shards:
             path.unlink()
 
-    lines = ['# Alpha 因子库', '', f'已成功提交 {len(rows)} 个 Alpha · [下载已提交清单](assets/submitted.csv)', '',
-             '点击编号查看因子详情。日期取自平台记录或研究批次。空缺用 — 表示。', '',
-             '平台标识取自 BRAIN 分类快照。ATOM 对应 Single Data Set Alpha，Power Pool 对应 Power Pool Alpha。两种标识可以并存。', '']
-    base = [('ID','id'),('名称','name'),('平台标识','platform_labels'),('数据类别','category'),('市场','region'),('股票池','universe'),('Delay','delay')]
-    metrics = [('Sharpe','sharpe'),('Fitness','fitness'),('收益率','returns'),('换手率','turnover'),('回撤','drawdown')]
-    columns = base + metrics + [('更新日期','updated')]
+
+def submitted_summary(root):
+    """Use the public extract on clean checkouts, plus any newer local ACTIVE rows."""
+    snapshot = {}
+    for filename in ('submitted_summary.json', 'alphas.json'):
+        path = root/'data'/filename
+        if path.exists():
+            for row in json.loads(path.read_text(encoding='utf-8')):
+                if row['Status'] == 'ACTIVE':
+                    snapshot[row['ID']] = row
+    return snapshot
+
+
+def write_catalog_summary(root, catalog):
+    """Enrich the submitted catalog with the BRAIN summary and write all list formats."""
+    snapshot = submitted_summary(root)
+    catalog = [dict(row) for row in catalog]
+    for row in catalog:
+        row['pyramid_theme'] = ''
+        label = row['platform_labels']
+        row['tag'] = label if label in ('ATOM', 'Power Pool') else ''
+        if source := snapshot.get(row['alpha_id']):
+            for heading, _, key in CATALOG_COLUMNS:
+                if key not in ('alpha_id', 'status'):
+                    row[key] = source[heading]
+
+    assets = root/'assets'
+    assets.mkdir(exist_ok=True)
+    (assets/'catalog.json').write_text(json.dumps(catalog, ensure_ascii=False,
+                                                  separators=(',', ':')), encoding='utf-8')
+    csv_rows = [{heading: 'ACTIVE' if key == 'status' else row[key]
+                 for heading, _, key in CATALOG_COLUMNS} for row in catalog]
+    write_csv(assets/'submitted.csv', csv_rows, [heading for heading, _, _ in CATALOG_COLUMNS])
+    if (root/'data/alphas.json').exists():
+        public = [row for row in csv_rows if row['ID'] in snapshot]
+        lines = [json.dumps(row, ensure_ascii=False, allow_nan=False) for row in public]
+        (root/'data/submitted_summary.json').write_text('[\n' + ',\n'.join(lines) + '\n]\n',
+                                                       encoding='utf-8')
+
+    lines = ['# Alpha 因子库', '', f'已成功提交 {len(catalog)} 个 Alpha · [下载已提交清单](assets/submitted.csv)', '',
+             '点击编号查看因子详情。空缺用 — 表示。', '',
+             '金字塔主题取 BRAIN 返回的首项。平台标识同时为 ATOM 和 Power Pool 时留空。', '']
+    columns = [(label, key) for _, label, key in CATALOG_COLUMNS]
     lines += ['| '+' | '.join(k for k,_ in columns)+' |','| '+' | '.join('---' for _ in columns)+' |']
     for r in catalog:
         values = []
         for _,key in columns:
-            value = r.get(key,'') or '—'
-            if key == 'category' and r[key] in ('', '未核验'):
-                value = ''
-            elif key == 'id':
+            value = r[key]
+            if key == 'alpha_id':
                 href = r['detail']
                 if href.startswith('research.html?'):
                     href = 'https://dongjinbao.com/worldquant/' + href
-                value = f"[{cell(r['alpha_id'] or r['local_id'])}]({href})"
-            elif key in ('returns','turnover','drawdown') and value != '—':
+                value = f"[{cell(value)}]({href})"
+            elif key == 'status':
+                value = 'ACTIVE'
+            elif value in (None, ''):
+                value = '' if key in ('pyramid_theme', 'tag') else '—'
+            elif key in PERCENT_FIELDS:
                 value = f'{float(value):.2%}'
-            elif key == 'updated':
-                value = value[:10]
             else:
-                value = cell(value)
+                value = cell(str(value))
             values.append(value)
         lines.append('| '+' | '.join(values)+' |')
-    (root/'alpha.md').write_text('\n'.join(lines)+'\n')
+    (root/'alpha.md').write_text('\n'.join(lines)+'\n', encoding='utf-8')
 
 
 if __name__ == '__main__':

@@ -11,18 +11,17 @@ function listLink(values) {
   for (const [key,value] of Object.entries(values)) if (value) url.searchParams.set(key,value);
   return url.href;
 }
-const listKeys = ['q', 'tag', 'region', 'category', 'universe', 'delay', 'page'];
+const listKeys = ['q', 'tag', 'type', 'pyramid_theme', 'region', 'category', 'universe', 'delay', 'page'];
 function listState() {
   return Object.fromEntries(listKeys.filter(key=>params.has(key)).map(key=>[key,params.get(key)]));
 }
 function categoryNames(value) {
   return [...new Set((value || '').split('/').map(name=>name.trim()).filter(Boolean))];
 }
-function categoryCell(row) {
-  return categoryNames(row.category).filter(name=>name!=='未核验').map(name=>{
-    const href=listLink({...listState(), category:name, page:''});
-    return `<a class="category-choice" href="${esc(href)}">${esc(name)}</a>`;
-  }).join(' ');
+function themeCell(theme) {
+  if (!theme) return '';
+  const href = listLink({...listState(), pyramid_theme: theme, page: ''});
+  return `<a class="category-choice" href="${esc(href)}">${esc(theme)}</a>`;
 }
 function detailLink(row) {
   const url=new URL('research.html',root);
@@ -34,18 +33,17 @@ function detailLink(row) {
 }
 function table(rows, compact=false) {
   const headers = compact
-    ? ['名称 / ID','平台标识','市场','Sharpe','Fitness','更新日期']
-    : ['名称 / ID','数据类别','市场','Delay','股票池','Sharpe','Fitness','收益率','换手率','回撤','平台标识','更新日期'];
+    ? ['名称 / ID','类型','金字塔主题','市场','Sharpe','Fitness','更新日期']
+    : ['名称 / ID','类型','金字塔主题','市场','股票池','Sharpe','Fitness','收益率','换手率','回撤','平台标识','状态'];
   return '<div class="scroll" tabindex="0"><table><thead><tr>'+headers.map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>{
     const href = esc(detailLink(r));
-    const label = ['未核验','无此两类标识'].includes(r.platform_labels) ? 'quiet' : 'badge';
     const name = `<a class="name" href="${href}">${esc(r.name)}<span class="sub">${esc(r.alpha_id || r.local_id)}</span></a>`;
-    const badge = `<span class="${label}">${esc(r.platform_labels)}</span>`;
+    const badge = r.tag ? `<span class="badge">${esc(r.tag)}</span>` : '';
+    const identity = [name, esc(r.type), themeCell(r.pyramid_theme), esc(r.region)];
     const cells = compact
-      ? [name, badge, esc(r.region), esc(r.sharpe), esc(r.fitness)]
-      : [name, categoryCell(r), esc(r.region), esc(r.delay), esc(r.universe), esc(r.sharpe),
-         esc(r.fitness), percent(r.returns), percent(r.turnover), percent(r.drawdown), badge];
-    cells.push(esc(r.updated.slice(0,10)));
+      ? [...identity, esc(r.sharpe), esc(r.fitness), esc(r.updated.slice(0,10))]
+      : [...identity, esc(r.universe), esc(r.sharpe), esc(r.fitness), percent(r.returns),
+         percent(r.turnover), percent(r.drawdown), badge, 'ACTIVE'];
     return '<tr>'+cells.map(v=>'<td>'+v+'</td>').join('')+'</tr>';
   }).join('')+'</tbody></table></div>';
 }
@@ -64,9 +62,9 @@ function home(rows) {
 }
 function catalog(rows) {
   const form = el('filters');
-  const fields = ['region', 'category', 'universe', 'delay'];
+  const fields = ['type', 'pyramid_theme', 'region', 'category', 'universe', 'delay'];
   for (const field of fields) {
-    const values = rows.flatMap(row => field === 'category' ? categoryNames(row.category) : [row[field]]);
+    const values = rows.flatMap(row => field === 'category' ? categoryNames(row.category) : [String(row[field] ?? '')]);
     const options = [...new Set(values.filter(Boolean))];
     options.sort((a, b) => a.localeCompare(b, 'en', {numeric: true}));
     for (const value of options) form.elements[field].add(new Option(value, value));
@@ -83,8 +81,8 @@ function catalog(rows) {
   const {q,tag} = filters;
   const query = q.trim().toLowerCase();
   const hits = rows.filter(r=>fields.every(field => !filters[field] || (field === 'category'
-      ? categoryNames(r.category).includes(filters.category) : r[field] === filters[field]))
-    && (!tag || r.platform_labels.includes(tag))
+      ? categoryNames(r.category).includes(filters.category) : String(r[field] ?? '') === filters[field]))
+    && (!tag || (tag === 'empty' ? !r.tag : r.tag === tag))
     && [r.name,r.alpha_id,r.local_id].some(v=>v.toLowerCase().includes(query)));
   const pages = Math.ceil(hits.length/size);
   if (!pages) {

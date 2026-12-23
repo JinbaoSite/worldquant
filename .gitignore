@@ -1,6 +1,7 @@
 .env
 credential.txt
 private/
+data/alphas.json
 __pycache__/
 *.pyc
 .venv/

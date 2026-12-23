@@ -39,3 +39,5 @@ python -m unittest tests.test_submitted_catalog
 ```
 
 普通 Alpha 需要 Regular 代码，Super Alpha 同时需要 Selection 和 Combo 代码。生成时会检查描述、提交时间、参数及样本内指标。参考资料中的行号对应 `data/submitted_details.json` 内每行一条的记录，更新该文件后请重建索引。
+
+因子库列表与下载清单按 ID 读取本地 `data/alphas.json` 中匹配的 ACTIVE 摘要。生成器将公开清单中的匹配项保存到 `data/submitted_summary.json`，供 GitHub 仓库独立重建。下载 CSV 沿用摘要字段名，`收益率` 为 BRAIN 的收益率，`Returns` 为回撤。

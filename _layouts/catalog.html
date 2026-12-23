@@ -17,10 +17,12 @@ layout: research
     <button type="submit">搜索</button>
   </div>
   <div class="filter-grid">
-    <label>平台标识<select name="tag"><option value="">全部</option><option>ATOM</option><option>Power Pool</option><option>未核验</option><option>无此两类标识</option></select></label>
+    <label>类型<select name="type"><option value="">全部</option></select></label>
+    <label>金字塔主题<select name="pyramid_theme"><option value="">全部</option></select></label>
     <label>市场<select name="region"><option value="">全部</option></select></label>
-    <label>BRAIN 数据类别<select name="category"><option value="">全部</option></select></label>
     <label>股票池<select name="universe"><option value="">全部</option></select></label>
+    <label>平台标识<select name="tag"><option value="">全部</option><option>ATOM</option><option>Power Pool</option><option value="empty">空白</option></select></label>
+    <label>BRAIN 数据类别<select name="category"><option value="">全部</option></select></label>
     <label>Delay<select name="delay"><option value="">全部</option></select></label>
   </div>
   <a id="clear-filters" hidden href="{{ '/alpha.html' | relative_url }}">清除筛选</a>

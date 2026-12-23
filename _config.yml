@@ -16,6 +16,8 @@ titles_from_headings:
 
 # Publish the submitted cards and generated catalog, keeping research inputs off Pages.
 exclude:
+  - data/alphas.json
+  - data/submitted_summary.json
   - data/alpha_registry.csv
   - data/alpha_classifications.csv
   - data/brain_field_categories.csv
